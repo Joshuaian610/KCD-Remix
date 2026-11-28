@@ -151,14 +151,11 @@ function onObjectSpawn(obj)
     obj.addContextMenuItem("Refresh Cards", refreshLine)
   end
 
-  -- meeting tile rotation button
+  -- meeting tile controls
   if obj.getName() == "Meeting Tile" then
-    if not obj.is_face_down then
-      initButtonMeetingTile(obj)
-    end
-    if obj.is_face_down then
-      obj.addContextMenuItem("Refresh", refreshMeetingTile)
-    end
+    obj.clearContextMenu()
+    obj.addContextMenuItem("Flip", flipMeetingFromMenu)
+    initButtonMeetingTile(obj)
   end
 
   -- focus tile rotation button
@@ -195,7 +192,14 @@ function onObjectSpawn(obj)
 end
 
 
+function onObjectPickUp(_, obj)
+  trackMarkerPickup(obj)
+end
+
+
 function onObjectDrop(_, obj)
+  trackMarkerDrop(obj)
+
   -- handle drop of initiate test cards
   -- wait a second to verify position of card, then, run actions
   Wait.time(function()

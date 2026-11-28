@@ -189,23 +189,20 @@ function initButtonMinus20(buttonObj)
 end
 
 
-function initButtonMeetingTile(buttonObj)
-
+function initButtonMeetingTile(buttonObj, faceDown)
   buttonObj.clearButtons()
 
-    local rotation = buttonObj.is_face_down and { 0.00, 180.00, 180.00 } or { 0.00, 180.00, 0.00 }
-    local position = buttonObj.is_face_down and { 0, -.04, 0 } or { 0, .04, 0 }
-
+  if faceDown == nil then faceDown = buttonObj.is_face_down end
   buttonObj.createButton({
     click_function = "rotateMeeting",
     function_owner = self,
     label          = "",
-    position       = { 0, .04, 0 },
-    rotation       = { 0, 180, 0 },
-    width          = 500,
-    height         = 500,
+    position       = faceDown and { 0, -.04, 0 } or { 0, .04, 0 },
+    rotation       = faceDown and { 0, 180, 180 } or { 0, 180, 0 },
+    width          = 1200,
+    height         = 1200,
     color          = { 1, 1, 1, 0 },
-    tooltip        = "Left Click To Rotate Meeting Tile Forwards\n\nRight Click To Rotate Meeting Tile Backwards",
+    tooltip        = "Left click to rotate the Meeting Tile. Right click to flip it.",
   })
 end
 
@@ -431,16 +428,9 @@ function cleanupTest(buttonObj, _, _)
     placeObject(foundCard, rotFaceup, posDiscard, true, false)
   end
 
-  --set meeting tile to grey, focus tile facedown
-  local meetingTile = getObjectbyNameAndNotes("Meeting Tile", playerColor)
+  -- set focus tile facedown
   local focusTile = getObjectbyNameAndNotes("Focus Tile", playerColor)
-  local rotMeeting = { 0.00, 180.00, 180.00 }
   local rotFocus = { 0.00, 180.00, 180.00 }
-  if meetingTile.hasTag("isMet") then
-    meetingTile.setRotationSmooth(rotMeeting, false, true)
-    meetingTile.addContextMenuItem("Refresh", refreshMeetingTile)
-    meetingTile.removeTag("isMet")
-  end
   focusTile.setRotationSmooth(rotFocus, false, true)
   Wait.time(function()
 
@@ -468,112 +458,106 @@ end
 
 
 function counterPlus5(buttonObj, _, _)
-  -- handle action of gaining 5 groschen to counter
-
-  local playerColor = buttonObj.getGMNotes()
-  local playerStr = getPlayerStr(playerColor)
-  local counterObj = getObjectbyNameAndNotes("Groschen Counter", playerColor)
-
-  local oldVal = counterObj.getVar("val")
-  local newVal = oldVal + 5
-
-  counterObj.call("setValue", newVal)
-
-  local broadcastStr = string.format("%s has Gained 5 Groschen (%d > %d)", playerStr, oldVal, newVal)
-  broadcastToAll(broadcastStr, "White")
+  modifyGroschen(buttonObj, 5)
 end
 
 
 function counterPlus10(buttonObj, _, _)
-  -- handle action of gaining 10 groschen to counter
-
-  local playerColor = buttonObj.getGMNotes()
-  local playerStr = getPlayerStr(playerColor)
-  local counterObj = getObjectbyNameAndNotes("Groschen Counter", playerColor)
-
-  local oldVal = counterObj.getVar("val")
-  local newVal = oldVal + 10
-
-  counterObj.call("setValue", newVal)
-
-  local broadcastStr = string.format("%s has Gained 10 Groschen (%d > %d)", playerStr, oldVal, newVal)
-  broadcastToAll(broadcastStr, "White")
-
+  modifyGroschen(buttonObj, 10)
 end
 
 
 function counterPlus20(buttonObj, _, _)
-  -- handle action of gaining 20 groschen to counter
-
-  local playerColor = buttonObj.getGMNotes()
-  local playerStr = getPlayerStr(playerColor)
-  local counterObj = getObjectbyNameAndNotes("Groschen Counter", playerColor)
-
-  local oldVal = counterObj.getVar("val")
-  local newVal = oldVal + 20
-
-  counterObj.call("setValue", newVal)
-
-  local broadcastStr = string.format("%s has Gained 20 Groschen (%d > %d)", playerStr, oldVal, newVal)
-  broadcastToAll(broadcastStr, "White")
-
+  modifyGroschen(buttonObj, 20)
 end
 
 
 function counterMinus5(buttonObj, _, _)
-  -- handle action of removing 5 groschen from counter
-
-  local playerColor = buttonObj.getGMNotes()
-  local playerStr = getPlayerStr(playerColor)
-  local counterObj = getObjectbyNameAndNotes("Groschen Counter", playerColor)
-
-  local oldVal = counterObj.getVar("val")
-  local newVal = oldVal - 5
-  if newVal < 1 then newVal = 0 end
-
-  counterObj.call("setValue", newVal)
-
-  local broadcastStr = string.format("%s has Spent or Lost 5 Groschen (%d > %d)", playerStr, oldVal, newVal)
-  broadcastToAll(broadcastStr, "White")
-
+  modifyGroschen(buttonObj, -5)
 end
 
 
 function counterMinus10(buttonObj, _, _)
-  -- handle action of removing 10 groschen from counter
-
-  local playerColor = buttonObj.getGMNotes()
-  local playerStr = getPlayerStr(playerColor)
-  local counterObj = getObjectbyNameAndNotes("Groschen Counter", playerColor)
-
-  local oldVal = counterObj.getVar("val")
-  local newVal = oldVal - 10
-  if newVal < 1 then newVal = 0 end
-
-  counterObj.call("setValue", newVal)
-
-  local broadcastStr = string.format("%s has Spent or Lost 10 Groschen (%d > %d)", playerStr, oldVal, newVal)
-  broadcastToAll(broadcastStr, "White")
-
+  modifyGroschen(buttonObj, -10)
 end
 
 
 function counterMinus20(buttonObj, _, _)
-  -- handle action of removing 20 groschen from counter
+  modifyGroschen(buttonObj, -20)
+end
 
-  local playerColor = buttonObj.getGMNotes()
-  local playerStr = getPlayerStr(playerColor)
-  local counterObj = getObjectbyNameAndNotes("Groschen Counter", playerColor)
+function modifyGroschen(buttonObj, amount)
+  local counterObj = getObjectbyNameAndNotes("Groschen Counter", buttonObj.getGMNotes())
+  counterObj.call("modifyValue", amount)
+end
 
-  local oldVal = counterObj.getVar("val")
-  local newVal = oldVal - 20
-  if newVal < 1 then newVal = 0 end
 
-  counterObj.call("setValue", newVal)
+local markerChanges = {}
+local markerTracks = {
+  ["Hunger Marker"] = { track = "Hunger", offset = 0, label = "Hunger" },
+  ["Movement Point Marker"] = { track = "Movement", offset = -1, label = "Movement Points" },
+}
 
-  local broadcastStr = string.format("%s has Spent or Lost 20 Groschen (%d > %d)", playerStr, oldVal, newVal)
-  broadcastToAll(broadcastStr, "White")
+local function getMarkerValue(obj, marker)
+  local board = posCharacterBoard[obj.getGMNotes()]
+  if not board then return nil end
 
+  local pos = obj.getPosition()
+  local closest, closestDistance
+  for index, point in ipairs(board[marker.track]) do
+    local dx, dz = pos.x - point[1], pos.z - point[3]
+    local distance = dx * dx + dz * dz
+    if distance <= 0.4 * 0.4 and (not closestDistance or distance < closestDistance) then
+      closest, closestDistance = index + marker.offset, distance
+    end
+  end
+  return closest
+end
+
+function trackMarkerPickup(obj)
+  local marker = markerTracks[obj.getName()]
+  if not marker then return end
+
+  local guid = obj.getGUID()
+  local change = markerChanges[guid]
+  if change then
+    if change.timer then Wait.stop(change.timer) end
+    change.timer = nil
+  else
+    markerChanges[guid] = { start = getMarkerValue(obj, marker) }
+  end
+end
+
+function trackMarkerDrop(obj)
+  local marker = markerTracks[obj.getName()]
+  if not marker then return end
+
+  local guid = obj.getGUID()
+  local change = markerChanges[guid]
+  if not change then return end
+
+  if change.timer then Wait.stop(change.timer) end
+  change.timer = Wait.time(function()
+    markerChanges[guid] = nil
+    if obj == nil then return end
+
+    local finish = getMarkerValue(obj, marker)
+    if change.start == nil and finish == nil then return end
+    if change.start == nil or finish == nil then
+      local playerStr = getPlayerStr(obj.getGMNotes())
+      broadcastToAll(string.format("%s: Unable to determine %s marker position (%s > %s).",
+        playerStr, marker.label, tostring(change.start or "unknown"), tostring(finish or "unknown")), "Red")
+      return
+    end
+
+    local difference = finish - change.start
+    if difference ~= 0 then
+      local playerStr = getPlayerStr(obj.getGMNotes())
+      local action = difference > 0 and "gained" or "lost"
+      broadcastToAll(string.format("%s has %s %d %s (%d > %d).",
+        playerStr, action, math.abs(difference), marker.label, change.start, finish), "White")
+    end
+  end, 1)
 end
 
 
@@ -744,69 +728,33 @@ function returnTile(playerColor, _, obj)
 end
 
 
-function refreshMeetingTile(_, _, obj)
-  -- handles flip back to refreshed state of meeting tile
-  local rotFaceup = { 0.00, 0.00, 0.00 }
-  obj.setRotationSmooth(rotFaceup, false, true)
+function flipMeetingTile(obj)
+  local faceDown = not obj.is_face_down
+  local rotation = obj.getRotation()
+  obj.setRotation({ 0, rotation.y, faceDown and 180 or 0 })
+  initButtonMeetingTile(obj, faceDown)
+end
+
+
+function flipMeetingFromMenu(_, _, obj)
+  flipMeetingTile(obj)
 end
 
 
 function rotateMeeting(buttonObj, _, altClick)
-  -- handles detection and increment of current rotation of meeting tiles
-  -- left click advances, right click retreats
-  local rotations = {
-    ["Grey"]  = { 0.00, 0.00, 0.00 },
-    ["Green"] = { 0.00, 60.00, 0.00 },
-    ["Blue"]  = { 0.00, 120.00, 0.00 },
-    ["Gold"]  = { 0.00, 180.00, 0.00 },
-    ["Red"]   = { 0.00, 240.00, 0.00 },
-    ["Brown"] = { 0.00, 300.00, 0.00 },
-  }
-
-  local rotationList = { "Grey", "Green", "Blue", "Gold", "Red", "Brown" }
-  local currentRotation = buttonObj.getRotation()
-
-  if math.abs((currentRotation.z % 360) - 180) < 1 then
-    return
-  end
-
-  local currentIndex
-
-  for i, name in ipairs(rotationList) do
-    local difference = math.abs((currentRotation.y - rotations[name][2] + 180) % 360 - 180)
-    if difference < 1 then
-      currentIndex = i
-      break
-    end
-  end
-
-  if not currentIndex then
-    return
-  end
-
   if altClick then
-    currentIndex = currentIndex - 1
-    if currentIndex < 1 then
-      currentIndex = #rotationList
-    end
-  else
-    currentIndex = currentIndex + 1
-    if currentIndex > #rotationList then
-      currentIndex = 1
-    end
+    flipMeetingTile(buttonObj)
+    return
   end
 
-  if rotationList[currentIndex] == "Grey" then
-    if buttonObj.hasTag("isMet") then
-      buttonObj.removeTag("isMet")
-    end
+  local rotation = buttonObj.getRotation()
+  local yaw = (rotation.y + 60) % 360
+  if math.abs((yaw + 180) % 360 - 180) < 1 then
+    buttonObj.removeTag("isMet")
   else
-    if not buttonObj.hasTag("isMet") then
-      buttonObj.addTag("isMet")
-    end
+    buttonObj.addTag("isMet")
   end
-
-  buttonObj.setRotation(rotations[rotationList[currentIndex]])
+  buttonObj.setRotation({ 0, yaw, buttonObj.is_face_down and 180 or 0 })
 end
 
 

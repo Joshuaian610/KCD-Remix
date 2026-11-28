@@ -3,6 +3,7 @@
 
 -- COUNTER ACTION FUNCTIONS
 function onDestroy()
+  if pendingBroadcast then Wait.stop(pendingBroadcast) end
   updateSave()
 end
 
@@ -108,45 +109,40 @@ end
 
 
 function modifyValue(mod, clickerColor)
-    mod = tonumber(mod)
-    if not mod then return end
+  mod = tonumber(mod)
+  if not mod then return end
 
-    local oldVal = val
-    val = tonumber(val) or 0
-    minVal = tonumber(minVal) or 0
-    maxVal = tonumber(maxVal) or 30
+  local oldVal = val
+  updateVal(val + mod)
 
-    val = math.max(minVal, math.min(maxVal, val + mod))
+  if not pendingBroadcast and oldVal == val then return end
+  if pendingBroadcast then
+    Wait.stop(pendingBroadcast)
+  else
+    broadcastStartVal = oldVal
+  end
 
-    self.UI.setAttribute("groschenCounter", "text", tostring(val))
-    local fontSize = (val < 10 and "150") or (val > 9 and val < 100 and "125") or "90"
-    self.UI.setAttribute("groschenCounter", "fontSize", fontSize)
-
-    local textColor = "#FFFFFF"
-    self.UI.setAttribute("groschenCounter", "textColor", textColor)
-
-    local playerStr = Global.call("getPlayerStr", self.getGMNotes())
-    local action = mod == -1 and "lost" or "gained"
-    local broadcastStr = string.format("%s has %s 1 Groschen (%d > %d).", playerStr, action, oldVal, val)
-    if action == "gained" or (action == "lost" and oldVal > 0) then
+  pendingBroadcast = Wait.time(function()
+    local change = val - broadcastStartVal
+    if change ~= 0 then
+      local playerStr = Global.call("getPlayerStr", self.getGMNotes())
+      local action = change > 0 and "gained" or "lost"
+      local broadcastStr = string.format("%s has %s %d Groschen (%d > %d).",
+        playerStr, action, math.abs(change), broadcastStartVal, val)
       broadcastToAll(broadcastStr, "White")
     end
-
-    updateSave()
+    pendingBroadcast = nil
+    broadcastStartVal = nil
+  end, 1)
 end
 
 
 function setValue(newVal)
-    newVal = tonumber(newVal)
-    if not newVal then return end
-
-    val = math.max(minVal, math.min(maxVal, newVal))
-
-    self.UI.setAttribute("groschenCounter", "text", tostring(val))
-    local fontSize = (val < 10 and "150") or (val > 9 and val < 100 and "125") or "90"
-    self.UI.setAttribute("groschenCounter", "fontSize", fontSize)
-    local textColor = "#FFFFFF"
-    self.UI.setAttribute("groschenCounter", "textColor", textColor)
-
-    updateSave()
+  if not tonumber(newVal) then return end
+  if pendingBroadcast then
+    Wait.stop(pendingBroadcast)
+    pendingBroadcast = nil
+    broadcastStartVal = nil
+  end
+  updateVal(newVal)
 end

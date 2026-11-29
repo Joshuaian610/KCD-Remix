@@ -199,8 +199,8 @@ function initButtonMeetingTile(buttonObj, faceDown)
     label          = "",
     position       = faceDown and { 0, -.04, 0 } or { 0, .04, 0 },
     rotation       = faceDown and { 0, 180, 180 } or { 0, 180, 0 },
-    width          = 1200,
-    height         = 1200,
+    width          = 565,
+    height         = 565,
     color          = { 1, 1, 1, 0 },
     tooltip        = "Left click to rotate the Meeting Tile. Right click to flip it.",
   })
@@ -486,14 +486,14 @@ function cleanupTest(buttonObj, _, _)
   end
 
   -- set focus tile facedown
-  local focusTile = getObjectbyNameAndNotes("Focus Tile", playerColor)
-  local rotFocus = { 0.00, 180.00, 180.00 }
-  focusTile.setRotationSmooth(rotFocus, false, true)
-  Wait.time(function()
+  -- local focusTile = getObjectbyNameAndNotes("Focus Tile", playerColor)
+  -- local rotFocus = { 0.00, 180.00, 180.00 }
+  -- focusTile.setRotationSmooth(rotFocus, false, true)
+  -- Wait.time(function()
 
-    initButtonFocusTile(focusTile)
+  --   initButtonFocusTile(focusTile)
 
-  end, 1)
+  -- end, 1)
 
   local broadcastStr = string.format("%s has completed their Test.", playerStr)
   broadcastToAll(broadcastStr, "White")
@@ -807,7 +807,7 @@ end
 function flipMeetingTile(obj)
   local faceDown = not obj.is_face_down
   local rotation = obj.getRotation()
-  obj.setRotation({ 0, rotation.y, faceDown and 180 or 0 })
+  obj.setRotation({ 0, faceDown and 180 or 0, faceDown and 180 or 0 })
   initButtonMeetingTile(obj, faceDown)
 end
 
@@ -818,10 +818,13 @@ end
 
 
 function rotateMeeting(buttonObj, _, altClick)
+
   if altClick then
     flipMeetingTile(buttonObj)
     return
   end
+
+  if buttonObj.is_face_down then return end
 
   local rotation = buttonObj.getRotation()
   local yaw = (rotation.y + 60) % 360
@@ -1025,4 +1028,75 @@ function selectCharacter(clickerColor, _, object)
 
   end, 0.50)
 
+end
+
+
+function takeTopRed(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Red", altClick)
+end
+
+
+function takeBottomRed(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Red", altClick)
+end
+
+
+function takeTopGreen(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+end
+
+
+function takeBottomGreen(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Green", altClick)
+end
+
+
+function takeTopBrown(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+end
+
+
+function takeBottomBrown(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Brown", altClick)
+end
+
+
+function takeTopBlue(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+end
+
+
+function takeBottomBlue(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Blue", altClick)
+end
+
+
+function takeAdvancedCard(clickerColor, cardRow, cardColor, altClick)
+  -- handles action of taking advanced skill card to discard or hand
+
+  local posCard = altClick == false and posPlayerDiscard[clickerColor] or posCharacterBoard[clickerColor]["Handzone"]
+  local rotFaceup = { 0.00, 180.00, 0.00 }
+
+  local cardSkill = {
+    ["Red"]   = "Strength",
+    ["Green"] = "Perception",
+    ["Brown"] = "Dexterity",
+    ["Blue"]  = "Speech",
+  }
+
+  local card = getObjectbyXandZ("Card", posCardStand[cardSkill[cardColor]][cardRow .. "Card"][1], posCardStand[cardSkill[cardColor]][cardRow .. "Card"][3])
+
+  if card ~= nil then
+    placeObject(card, rotFaceup, posCard, true, false)
+
+    local playerStr = getPlayerStr(clickerColor)
+    local takeBroadcastStr = string.format("%s has Taken [%s]Advanced Skill[-] to %s: %s", playerStr, Color.fromString(cardColor):toHex(), altClick and "Hand" or "Discard", card.getName())
+    broadcastToAll(takeBroadcastStr, "White")
+
+    Wait.time(function()
+
+      refreshAdvancedCards(_, _, getObjectbyName("Card Stand"))
+
+    end, 0.50)
+  end
 end

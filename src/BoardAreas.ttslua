@@ -93,6 +93,124 @@ function initButtonRefreshCards(buttonObj)
 end
 
 
+function initButtonsCardStand(buttonObj)
+  -- take buttons on advanced skills card stand
+  buttonObj.clearButtons()
+
+  buttonObj.createButton({
+    click_function = "takeTopRed",
+    function_owner = self,
+    label          = "",
+    position       = { -8.86, 0.31, 1.70 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBottomRed",
+    function_owner = self,
+    label          = "",
+    position       = { -8.86, 0.31, 10.90 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeTopGreen",
+    function_owner = self,
+    label          = "",
+    position       = { -2.95, 0.31, 1.70 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBottomGreen",
+    function_owner = self,
+    label          = "",
+    position       = { -2.95, 0.31, 10.90 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeTopBrown",
+    function_owner = self,
+    label          = "",
+    position       = { 2.95, 0.31, 1.70 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBottomBrown",
+    function_owner = self,
+    label          = "",
+    position       = { 2.95, 0.31, 10.90 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeTopBlue",
+    function_owner = self,
+    label          = "",
+    position       = { 8.86, 0.31, 1.70 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBottomBlue",
+    function_owner = self,
+    label          = "",
+    position       = { 8.86, 0.31, 10.90 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1090,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2.4, 2.4, 2.4 },
+    tooltip        = "Left Click to take Card to Discard.\n\nRight Click to take card to Hand."
+  })
+end
+
+
 function doRefreshTiles(buttonObj, _, _)
   -- wrapper to run refreshTiles via button
   local bag = buttonObj.getName():find("Herbs") and getObjectbyName("Herb Tiles") or getObjectbyName("Animal Tiles")

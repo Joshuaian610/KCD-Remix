@@ -201,6 +201,11 @@ function onObjectSpawn(obj)
   if obj.getName() == "Knife" then
     obj.addContextMenuItem("Return Card", returnToDeck)
   end
+
+  -- take buttons on card stand
+  if obj.getName() == "Card Stand" then
+    initButtonsCardStand(obj)
+  end
 end
 
 

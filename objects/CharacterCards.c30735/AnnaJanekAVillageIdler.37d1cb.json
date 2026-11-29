@@ -5,19 +5,19 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 701009,
+  "CardID": 3010106,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
   "CustomDeck": {
-    "7010": {
+    "30101": {
       "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13025462645055824924/C140112B9CA089DC1E4E431A15ACA1358B718E23/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18269040912599849720/3D652A2B2D37356E8456681420F6649291744A70/",
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18407648295778003258/65205EC192C60212AE30E5A186F700D1B433F7C9/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10059027507011456969/6753B6322670B0886313336045A5BDA0B784AC57/",
       "NumHeight": 2,
-      "NumWidth": 10,
+      "NumWidth": 7,
       "Type": 0,
       "UniqueBack": false
     }
@@ -25,7 +25,7 @@
   "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "d4746a",
+  "GUID": "37d1cb",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "Margaret / Mikesh – A Skalitz Survivor",
+  "Nickname": "Anna / Janek – A Village Idler",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
@@ -46,15 +46,15 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": -17.371,
-    "posY": 4.611,
+    "posX": -5.131,
+    "posY": 5.011,
     "posZ": -70,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 203,
-    "scaleX": 2.43,
+    "rotZ": 0,
+    "scaleX": 2.4,
     "scaleY": 1,
-    "scaleZ": 2.43
+    "scaleZ": 2.4
   },
   "Value": 0,
   "XmlUI": ""

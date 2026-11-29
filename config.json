@@ -152,9 +152,6 @@
     "BlockSquare.5f6ba9",
     "BlockSquare.5c1299",
     "BlockSquare.b99dd4",
-    "SpawnCardsS.11315a",
-    "SpawnCards1-2.ed957d",
-    "SpawnCards3-4.908c7c",
     "BlockSquare.c3a07d",
     "BlockSquare.2482d6",
     "BlockSquare.017db1",
@@ -337,7 +334,6 @@
     "Log.5f193c",
     "Log.6e3298",
     "Log.b7fa64",
-    "CharacterCards.ea4bc9",
     "ButtonRefreshAnimals.339cb9",
     "ButtonRefreshHerbs.09a0ac",
     "ButtonRefreshCards.dc4780",
@@ -365,7 +361,11 @@
     "BadCards.ca26df",
     "AdvancedDeckPerception.33a903",
     "GoodCards.da94f7",
-    "AdvancedDeckStrength.e508f3"
+    "AdvancedDeckStrength.e508f3",
+    "SpawnCards1-2.ed957d",
+    "SpawnCardsS.11315a",
+    "SpawnCards3-4.908c7c",
+    "CharacterCards.c30735"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

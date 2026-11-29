@@ -1,0 +1,93 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "MargaretMikeshASkalitzSurvivor.7b891b",
+    "LudmilaMatthiasAnOrphanofRovna.fed04b",
+    "AntoniaTondaAStablehandsBastard.fe74b8",
+    "LuciaPeterAMonasteryFoundling.24f8ed",
+    "BozhenaOldaABanditsDrudge.1a83b3",
+    "HankaVitusAChildofLust.52f208",
+    "AgnesAdamAChildoftheForest.2bcb01",
+    "JaneJosefABurghersChild.79018f",
+    "ElishkaMartinAMillersHand.02a077",
+    "MarikaTiborAChildoftheRoad.75eb2c",
+    "DorothyJoachymAChildofWar.406618",
+    "MariannaPavelAStreetUrchin.30a499",
+    "ZuzanaZbyshekAConvictsOffspring.98a6dd",
+    "AnnaJanekAVillageIdler.37d1cb"
+  ],
+  "ContainedObjects_path": "CharacterCards.c30735",
+  "CustomDeck": {
+    "30101": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18407648295778003258/65205EC192C60212AE30E5A186F700D1B433F7C9/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10059027507011456969/6753B6322670B0886313336045A5BDA0B784AC57/",
+      "NumHeight": 2,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "DeckIDs": [
+    3010104,
+    3010101,
+    3010100,
+    3010108,
+    3010112,
+    3010113,
+    3010103,
+    3010110,
+    3010107,
+    3010111,
+    3010109,
+    3010105,
+    3010102,
+    3010106
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "c30735",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "Character Cards",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "CharacterCard"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 72.334,
+    "posY": 0.696,
+    "posZ": 14.091,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 2.4,
+    "scaleY": 1,
+    "scaleZ": 2.4
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

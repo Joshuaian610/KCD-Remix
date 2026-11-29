@@ -19,7 +19,7 @@
   ],
   "ContainedObjects_path": "SpawnCards1-2.ed957d",
   "CustomDeck": {
-    "7012": {
+    "30915": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18155527083931925495/0D90FAA98556E574E3EF122AD01B96BB6F2C0D5B/",
       "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13701869927533556700/653E4E6B2FB405501552366A3F676165F90DC359/",
@@ -30,11 +30,11 @@
     }
   },
   "DeckIDs": [
-    701209,
-    701208,
-    701207,
-    701206,
-    701205
+    3091509,
+    3091508,
+    3091507,
+    3091506,
+    3091505
   ],
   "Description": "",
   "DragSelectable": true,
@@ -57,9 +57,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 82.804,
+    "posX": 83.562,
     "posY": 0.653,
-    "posZ": 34.8,
+    "posZ": 34.529,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,

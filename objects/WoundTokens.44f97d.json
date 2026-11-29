@@ -75,7 +75,6 @@
     "r": 1
   },
   "ContainedObjects_order": [
-    "WoundToken.7cf918",
     "WoundToken.e978cb",
     "WoundToken.db1414",
     "WoundToken.be684c",
@@ -114,7 +113,8 @@
     "WoundToken.5aa718",
     "WoundToken.6802ac",
     "WoundToken.d89c1d",
-    "WoundToken.defb92"
+    "WoundToken.defb92",
+    "WoundToken.7cf918"
   ],
   "ContainedObjects_path": "WoundTokens.44f97d",
   "CustomMesh": {
@@ -149,13 +149,13 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 47.736,
+    "posX": 47.758,
     "posY": 0.732,
     "posZ": -15.76,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,
-    "scaleX": 3.82,
+    "scaleX": 1.98,
     "scaleY": 0.03,
     "scaleZ": 2.77
   },

@@ -21,8 +21,8 @@
       "normalized": "woundtoken"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "ItemMarket",
+      "normalized": "itemmarket"
     },
     {
       "displayed": "PortraitTile",
@@ -105,8 +105,8 @@
       "normalized": "henrycard"
     },
     {
-      "displayed": "Story_Solo",
-      "normalized": "story_solo"
+      "displayed": "PotionRecipe",
+      "normalized": "potionrecipe"
     },
     {
       "displayed": "Dirt",
@@ -137,12 +137,12 @@
       "normalized": "specialitem"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "ItemBow",
+      "normalized": "itembow"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "HorseTile",
+      "normalized": "horsetile"
     },
     {
       "displayed": "",

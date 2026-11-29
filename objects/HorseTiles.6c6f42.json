@@ -1,0 +1,89 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "Pebbles.95c8d0",
+    "Boxer.d0de31",
+    "Rocinante.9c3ed3",
+    "Kelpie.c8fbb7",
+    "Roach.36478e",
+    "Epona.5b99ce",
+    "Kanthaka.fc9bea",
+    "AlBuraq.602c74",
+    "Chollima.2c70e2",
+    "Bucephalus.92d6c7",
+    "Shadowmere.2b4405",
+    "WarhorseJenda.02d1cd"
+  ],
+  "ContainedObjects_path": "HorseTiles.6c6f42",
+  "CustomDeck": {
+    "21601": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15199953281616393795/D090A0A8957503F4601E2E6962C394855B7BD3D2/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10271132638501204663/573A3302C5446535F73FA4BC522672D04F4F1B89/",
+      "NumHeight": 3,
+      "NumWidth": 4,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    2160100,
+    2160101,
+    2160102,
+    2160103,
+    2160104,
+    2160105,
+    2160106,
+    2160107,
+    2160108,
+    2160109,
+    2160110,
+    2160111
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "6c6f42",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "Horse Tiles",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "HorseTile"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -60.689,
+    "posY": 1.645,
+    "posZ": 22.085,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 2.4,
+    "scaleY": 1,
+    "scaleZ": 2.4
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

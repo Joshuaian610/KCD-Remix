@@ -1,0 +1,71 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "Moonshine.6a9708",
+    "LazarusPotion.ccd664",
+    "MarigoldDecoction.a021c1"
+  ],
+  "ContainedObjects_path": "PotionRecipesOrange.2b5f6a",
+  "CustomDeck": {
+    "23501": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14914754125436139046/0B0D74AC65F599EB98CB3A1FF2C9409A15DCD7B7/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9810043505730354242/821211B8DB3DA1BA3B15D4B07244DD4FF8223446/",
+      "NumHeight": 3,
+      "NumWidth": 5,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    2350111,
+    2350110,
+    2350109
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "2b5f6a",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "Potion Recipes Orange",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "PotionRecipe"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -43.914,
+    "posY": 1.601,
+    "posZ": 4.483,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 1.1,
+    "scaleY": 1,
+    "scaleZ": 1.1
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

@@ -1,0 +1,63 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 2130122,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "21301": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15413612558141167137/BA80C13CAEFF0631366232D8B8F6DD2A40A00C6E/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11080932958422919215/EFD9CB3071ECAE7ED1643C77F174D000001A070E/",
+      "NumHeight": 5,
+      "NumWidth": 5,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes_path": "ItemArmorCards.91a9ea/WoodsmansBrigandine.3d45e1.gmnotes",
+  "GUID": "3d45e1",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Woodsman's Brigandine",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "ItemArmor",
+    "ItemCard",
+    "SlotChest"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 46.163,
+    "posY": 0.999,
+    "posZ": -4.633,
+    "rotX": 0,
+    "rotY": 270,
+    "rotZ": 180,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

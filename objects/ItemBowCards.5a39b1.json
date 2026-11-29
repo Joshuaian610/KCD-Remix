@@ -1,0 +1,101 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "ElmLongbow.25614f",
+    "ForestersBow.faf505",
+    "DogwoodBow.d8bd0f",
+    "Sinew-BackedBow.b655cf",
+    "LightHazelBow.dc5a4f",
+    "LuckyBow.8a99dc",
+    "CumanBow.14ee52",
+    "ElmArmyBow.eafc29",
+    "AshLongbow.566902",
+    "VeryLightBow.b9ff18",
+    "Horn-ReinforcedBow.f8f28f",
+    "YewLongbow.2f6601",
+    "PoachersBow.dcfd6e",
+    "VillagersBow.c8d491",
+    "FineYewBow.65a9de",
+    "HeavyBow.de0f55",
+    "AshHuntingBow.581400",
+    "CompositeBow.24bb16"
+  ],
+  "ContainedObjects_path": "ItemBowCards.5a39b1",
+  "CustomDeck": {
+    "21201": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11101505809722634545/1C7EDE57FBB2307BE2DB523B3EA79E1FFA29922C/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10210868667792924063/5646958425B9B6E61932565049F212F5891EC7D1/",
+      "NumHeight": 4,
+      "NumWidth": 5,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    2120105,
+    2120111,
+    2120106,
+    2120115,
+    2120103,
+    2120107,
+    2120113,
+    2120108,
+    2120114,
+    2120100,
+    2120112,
+    2120117,
+    2120101,
+    2120102,
+    2120109,
+    2120110,
+    2120104,
+    2120116
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "5a39b1",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "Item Bow Cards",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "ItemBow"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -66.288,
+    "posY": 1.674,
+    "posZ": 7.128,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

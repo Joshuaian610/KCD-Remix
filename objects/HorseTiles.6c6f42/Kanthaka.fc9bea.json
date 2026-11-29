@@ -1,0 +1,185 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": -0.686,
+        "y": 0.1,
+        "z": 0.245
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "HorseSlot",
+        "ItemCard"
+      ]
+    },
+    {
+      "Position": {
+        "x": -0.686,
+        "y": 0.1,
+        "z": -0.297
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "Tags": [
+        "HorseMedium",
+        "AnimalTile",
+        "Tile"
+      ]
+    },
+    {
+      "Position": {
+        "x": -0.686,
+        "y": 0.1,
+        "z": 0.833
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 90,
+        "z": 0
+      },
+      "Tags": [
+        "HorseMedium",
+        "AnimalTile",
+        "Tile"
+      ]
+    },
+    {
+      "Position": {
+        "x": -0.536,
+        "y": 0.1,
+        "z": -0.444
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "HorseInventory",
+        "MeatToken",
+        "MushroomToken",
+        "FlowerToken"
+      ]
+    },
+    {
+      "Position": {
+        "x": -0.834,
+        "y": 0.1,
+        "z": -0.147
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "HorseInventory",
+        "MeatToken",
+        "MushroomToken",
+        "FlowerToken"
+      ]
+    },
+    {
+      "Position": {
+        "x": -0.536,
+        "y": 0.1,
+        "z": 0.661
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "HorseInventory",
+        "MeatToken",
+        "MushroomToken",
+        "FlowerToken"
+      ]
+    },
+    {
+      "Position": {
+        "x": -0.834,
+        "y": 0.1,
+        "z": 1.004
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "HorseInventory",
+        "MeatToken",
+        "MushroomToken",
+        "FlowerToken"
+      ]
+    }
+  ],
+  "Autoraise": true,
+  "CardID": 2160106,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "21601": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15199953281616393795/D090A0A8957503F4601E2E6962C394855B7BD3D2/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10271132638501204663/573A3302C5446535F73FA4BC522672D04F4F1B89/",
+      "NumHeight": 3,
+      "NumWidth": 4,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "fc9bea",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Kanthaka",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "HorseTile"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 67.475,
+    "posY": 1.495,
+    "posZ": 7.84,
+    "rotX": 0,
+    "rotY": 270,
+    "rotZ": 180,
+    "scaleX": 2.4,
+    "scaleY": 1,
+    "scaleZ": 2.4
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

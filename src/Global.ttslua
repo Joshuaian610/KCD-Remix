@@ -238,7 +238,7 @@ function tryObjectRotate(obj, spin, flip, _, oldSpin, oldFlip)
     obj.held_flip_index = (obj.held_flip_index + 12) % 24
   else
     local rotation = obj.getRotation()
-    obj.setRotationSmooth({ rotation.x, (spin + 180) % 360, flip })
+    obj.setRotationSmooth({ rotation.x, (rotation.y + 180) % 360, (rotation.z + 180) % 360 })
   end
   liftTownEntrance(obj)
   return false

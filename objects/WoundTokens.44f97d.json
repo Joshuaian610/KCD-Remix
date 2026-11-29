@@ -149,13 +149,13 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 47.758,
+    "posX": 47.738,
     "posY": 0.732,
     "posZ": -15.76,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,
-    "scaleX": 1.98,
+    "scaleX": 3.78,
     "scaleY": 0.03,
     "scaleZ": 2.77
   },

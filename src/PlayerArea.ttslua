@@ -227,12 +227,41 @@ function initButtonFocusTile(buttonObj)
 end
 
 
-function reshuffleDeck(buttonObj, _, _)
+local reshufflingDecks = {}
+
+local function protectReshuffleObject(state, obj, restoreInteractable)
+  for _, entry in ipairs(state.objects) do
+    if entry.object == obj then return end
+  end
+  table.insert(state.objects, { object = obj, interactable = restoreInteractable })
+  obj.interactable = false
+end
+
+
+function protectReshufflingDeck(obj)
+  if obj.type ~= "Card" and obj.type ~= "Deck" then return end
+
+  local pos = obj.getPosition()
+  for playerColor, state in pairs(reshufflingDecks) do
+    local posDeck = posPlayerDeck[playerColor]
+    if math.abs(pos.x - posDeck[1]) <= 0.50 and math.abs(pos.z - posDeck[3]) <= 0.50 then
+      protectReshuffleObject(state, obj, state.deckInteractable)
+    end
+  end
+end
+
+
+function reshuffleDeck(buttonObj, _, _, onComplete)
   -- this function handles the action of finding a playerColor's discard, then, shuffling it into a new or current Player Deck
 
   local playerColor = buttonObj.getGMNotes()
   local playerStr = getPlayerStr(playerColor)
   local playerStrWhite = getPlayerStr(playerColor, false)
+
+  if reshufflingDecks[playerColor] then
+    broadcastToAll(string.format("%s: Deck reshuffle is already in progress.", playerStr), "Red")
+    return
+  end
 
   local posDiscard = posPlayerDiscard[playerColor]
   local posDeck = posPlayerDeck[playerColor]
@@ -250,42 +279,87 @@ function reshuffleDeck(buttonObj, _, _)
     return
   end
 
+  local currentDeck = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
+  if currentDeck == nil then
+    currentDeck = getObjectbyXandZ("Card", posDeck[1], posDeck[3])
+  end
+  local state = {
+    objects = {},
+    deckInteractable = currentDiscard.interactable,
+  }
+  if currentDeck ~= nil then state.deckInteractable = currentDeck.interactable end
+  reshufflingDecks[playerColor] = state
+  if currentDeck ~= nil then protectReshuffleObject(state, currentDeck, currentDeck.interactable) end
+  protectReshuffleObject(state, currentDiscard, currentDiscard.interactable)
+
   -- rotate facedown, place discard to deck pad
   currentDiscard.setRotation(rotFacedown)
   currentDiscard.setPositionSmooth(posDeck)
 
-  -- wait 1 second, then, check for deck in deck pad location. if deck found, shuffle & rename
-  Wait.time(function()
-
-    local currentDeck = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
-    if currentDeck ~= nil then
-      currentDeck.shuffle()
-      currentDeck.setName(playerStrWhite .. "'s Deck")
+  local function finishReshuffle(success)
+    for _, entry in ipairs(state.objects) do
+      if not entry.object.isDestroyed() then entry.object.interactable = entry.interactable end
     end
+    reshufflingDecks[playerColor] = nil
 
+    if not success then
+      broadcastToAll(string.format("%s: Unable to complete the Deck reshuffle.", playerStr), "Red")
+    elseif onComplete then
+      onComplete()
+    end
+  end
+
+  -- allow the cards to combine before shuffling
+  Wait.time(function()
+    local result
+    Wait.condition(function()
+      protectReshuffleObject(state, result, state.deckInteractable)
+      if result.type == "Deck" then
+        result.shuffle()
+        result.setName(playerStrWhite .. "'s Deck")
+      end
+      Wait.time(function()
+        finishReshuffle(not result.isDestroyed())
+      end, 0.5)
+    end, function()
+      result = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
+        or getObjectbyXandZ("Card", posDeck[1], posDeck[3])
+      if result == nil or not result.resting then return false end
+      if not currentDiscard.isDestroyed() and result ~= currentDiscard then return false end
+      if currentDeck ~= nil and not currentDeck.isDestroyed() and result ~= currentDeck then return false end
+      return true
+    end, 10, function()
+      finishReshuffle(false)
+    end)
   end, 2)
+end
+
+
+function isAtTestCardPosition(position, slot, tolerance)
+  tolerance = tolerance or 0.50
+  return math.abs(position.x - slot[1]) <= tolerance and
+    math.abs(position.z - slot[3]) <= tolerance
 end
 
 
 function drawTestCard(buttonObj, _, _)
   -- this function handles the action of drawing a test card to the lowest available slot on the test pad
-  -- drawn cards currently need to be locked due to snap point spacing
 
   local playerColor = buttonObj.getGMNotes()
   local playerStr = getPlayerStr(playerColor)
+  if reshufflingDecks[playerColor] then
+    broadcastToAll(string.format("%s: Cannot draw while the Deck is being reshuffled.", playerStr), "Red")
+    return
+  end
   local posTestCards = posPlayerTestCards[playerColor]
 
   -- first need to detect next available slot after bottom card
   local nextAvailableSlot = 1
-  local tolerance = 0.50
-
   for i, pos in ipairs(posTestCards) do
     for _, obj in ipairs(getObjects()) do
       local objPos = obj.getPosition()
 
-      if obj.type == "Card" and
-         math.abs(objPos.x - pos[1]) <= tolerance and
-         math.abs(objPos.z - pos[3]) <= tolerance then
+      if obj.type == "Card" and isAtTestCardPosition(objPos, pos) then
         nextAvailableSlot = i + 1
         break
       end
@@ -306,8 +380,6 @@ function drawTestCard(buttonObj, _, _)
   -- find deck or card, get card to deal
   local dealCard = nil
   local posDeck = posPlayerDeck[playerColor]
-  local deckReformed = false
-
   local currentDeck = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
 
   -- handle deck draw
@@ -319,13 +391,14 @@ function drawTestCard(buttonObj, _, _)
     dealCard = getObjectbyXandZ("Card", posDeck[1], posDeck[3])
   end
 
-  -- if dealCard not found, reshuffle deck, wait 2.5 seconds (2 to reform & shuffle), find reshuffled deck or card, move on
+  -- if dealCard not found, reshuffle the discard before drawing
   if dealCard == nil then
     local reshuffleButtonObj = getObjectbyNameAndNotes("Button Reshuffle Deck", playerColor)
-    reshuffleDeck(reshuffleButtonObj)
-    deckReformed = true
-
-    Wait.time(function()
+    if reshuffleButtonObj == nil then
+      broadcastToAll(string.format("%s: Unable to find the Reshuffle Deck button.", playerStr), "Red")
+      return
+    end
+    reshuffleDeck(reshuffleButtonObj, nil, nil, function()
 
       currentDeck = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
 
@@ -341,45 +414,29 @@ function drawTestCard(buttonObj, _, _)
       -- if still no deal card, error out
       if dealCard == nil then
         local errorStr = string.format("%s: Unable to automatically Draw Test Card, please draw manually.", playerStr)
+        broadcastToAll(errorStr, "Red")
         return
       end
 
-      -- do followup stuff, as seen below, if not deckReformed
       placeObject(dealCard, rotFaceup, posNextAvailable, false, false)
       dealCard.setGMNotes(playerColor)
       dealCard.addContextMenuItem("Discard " .. dealCard.getName(), discardTestCard)
       local broadcastStr = string.format("%s has drawn Test Card: %s", playerStr, dealCard.getName())
       broadcastToAll(broadcastStr, "White")
-
-      -- wait for card to rest before locking
-      Wait.condition(function()
-        dealCard.setLock(true)
-      end, function()
-        return dealCard.resting
-      end)
-
-    end, 2.5)
-  end
-
-  if not deckReformed then
-    -- deal the card to position (not smoothly, unlocked)
-    placeObject(dealCard, rotFaceup, posNextAvailable, false, false)
-
-    -- add discard context menu option, set card GMNotes to playerColor
-    dealCard.setGMNotes(playerColor)
-    dealCard.addContextMenuItem("Discard " .. dealCard.getName(), discardTestCard)
-
-    -- broadcast
-    local broadcastStr = string.format("%s has drawn Test Card: %s", playerStr, dealCard.getName())
-    broadcastToAll(broadcastStr, "White")
-
-    -- wait for card to rest before locking
-    Wait.condition(function()
-      dealCard.setLock(true)
-    end, function()
-      return dealCard.resting
     end)
+    return
   end
+
+  -- deal the card to position (not smoothly, unlocked)
+  placeObject(dealCard, rotFaceup, posNextAvailable, false, false)
+
+  -- add discard context menu option, set card GMNotes to playerColor
+  dealCard.setGMNotes(playerColor)
+  dealCard.addContextMenuItem("Discard " .. dealCard.getName(), discardTestCard)
+
+  -- broadcast
+  local broadcastStr = string.format("%s has drawn Test Card: %s", playerStr, dealCard.getName())
+  broadcastToAll(broadcastStr, "White")
 end
 
 
@@ -493,6 +550,7 @@ end
 
 
 local markerChanges = {}
+local lastMarkerValues = {}
 local markerTracks = {
   ["Hunger Marker"] = { track = "Hunger", offset = 0, label = "Hunger" },
   ["Movement Point Marker"] = { track = "Movement", offset = -1, label = "Movement Points" },
@@ -519,12 +577,14 @@ function trackMarkerPickup(obj)
   if not marker then return end
 
   local guid = obj.getGUID()
+  local current = getMarkerValue(obj, marker)
+  if current ~= nil then lastMarkerValues[guid] = current end
   local change = markerChanges[guid]
   if change then
     if change.timer then Wait.stop(change.timer) end
     change.timer = nil
   else
-    markerChanges[guid] = { start = getMarkerValue(obj, marker) }
+    markerChanges[guid] = { start = current }
   end
 end
 
@@ -543,19 +603,31 @@ function trackMarkerDrop(obj)
 
     local finish = getMarkerValue(obj, marker)
     if change.start == nil and finish == nil then return end
-    if change.start == nil or finish == nil then
+    if finish == nil then
       local playerStr = getPlayerStr(obj.getGMNotes())
       broadcastToAll(string.format("%s: Unable to determine %s marker position (%s > %s).",
         playerStr, marker.label, tostring(change.start or "unknown"), tostring(finish or "unknown")), "Red")
       return
     end
 
-    local difference = finish - change.start
+    local returned = change.start == nil
+    local start = change.start
+    if start == nil then start = lastMarkerValues[guid] end
+    lastMarkerValues[guid] = finish
+
+    if start == nil or (returned and start == finish) then
+      local playerStr = getPlayerStr(obj.getGMNotes())
+      broadcastToAll(string.format("%s's %s marker returned to the track (%s > %d).",
+        playerStr, marker.label, tostring(start or "unknown"), finish), "White")
+      return
+    end
+
+    local difference = finish - start
     if difference ~= 0 then
       local playerStr = getPlayerStr(obj.getGMNotes())
       local action = difference > 0 and "gained" or "lost"
       broadcastToAll(string.format("%s has %s %d %s (%d > %d).",
-        playerStr, action, math.abs(difference), marker.label, change.start, finish), "White")
+        playerStr, action, math.abs(difference), marker.label, start, finish), "White")
     end
   end, 1)
 end

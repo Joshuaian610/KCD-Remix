@@ -29,6 +29,8 @@ end
 
 function onObjectSpawn(obj)
 
+  protectReshufflingDeck(obj)
+
   -- init Button Refresh Deck
   if obj.getName() == "Button Reshuffle Deck" then
     initButtonReshuffleDeck(obj)
@@ -192,6 +194,57 @@ function onObjectSpawn(obj)
 end
 
 
+local function liftTownEntrance(obj)
+  local height = 1.7
+  local steps = 30
+
+  local function moveRemainder(remaining)
+    local pos = obj.getPositionSmooth() or obj.getPosition()
+    pos.y = pos.y + remaining
+    obj.setPositionSmooth(pos, false, true)
+  end
+
+  if not obj.held_by_color then
+    moveRemainder(height)
+    return
+  end
+
+  local function liftStep(step)
+    if obj == nil then return end
+    if not obj.held_by_color then
+      moveRemainder(height * (steps - step + 1) / steps)
+      return
+    end
+
+    local offset = obj.held_position_offset
+    offset.y = offset.y + height / steps
+    obj.held_position_offset = offset
+    if step < steps then
+      Wait.frames(function() liftStep(step + 1) end, 1)
+    end
+  end
+  liftStep(1)
+end
+
+
+function tryObjectRotate(obj, spin, flip, _, oldSpin, oldFlip)
+  local flipChange = math.abs((flip - oldFlip + 180) % 360 - 180)
+  if not obj.hasTag("TownEntrance") or math.abs(flipChange - 180) > 0.01 then
+    return true
+  end
+
+  if obj.held_by_color then
+    obj.held_spin_index = (obj.held_spin_index + 12) % 24
+    obj.held_flip_index = (obj.held_flip_index + 12) % 24
+  else
+    local rotation = obj.getRotation()
+    obj.setRotationSmooth({ rotation.x, (spin + 180) % 360, flip })
+  end
+  liftTownEntrance(obj)
+  return false
+end
+
+
 function onObjectPickUp(_, obj)
   trackMarkerPickup(obj)
 end
@@ -221,6 +274,11 @@ function onObjectDrop(_, obj)
 end
 
 
+function onObjectEnterContainer(container, _)
+  protectReshufflingDeck(container)
+end
+
+
 function onObjectLeaveContainer(container, obj)
   -- handle tagging cards of a particular deck for return purposes
   if container.getName() == "Road Encounters" then
@@ -238,6 +296,27 @@ function onObjectLeaveContainer(container, obj)
   if container.getName() == "Special Items" then
     if obj ~= nil then obj.addTag("SpecialItem") end
   end
+end
+
+
+function tryObjectEnterContainer(container, obj)
+  if (container.type ~= "Card" and container.type ~= "Deck") or
+     (obj.type ~= "Card" and obj.type ~= "Deck") then
+    return true
+  end
+
+  local containerPos = container.getPosition()
+  local objectPos = obj.getPosition()
+  local stackingTolerance = 0.55
+  for _, slots in pairs(posPlayerTestCards) do
+    for _, slot in ipairs(slots) do
+      if isAtTestCardPosition(containerPos, slot, stackingTolerance) or
+         isAtTestCardPosition(objectPos, slot, stackingTolerance) then
+        return false
+      end
+    end
+  end
+  return true
 end
 
 

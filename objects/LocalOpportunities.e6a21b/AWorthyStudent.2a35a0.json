@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "A Worthy Student",
-  "SidewaysCard": false,
+  "SidewaysCard": true,
   "Snap": true,
   "Sticky": true,
   "Tags": [

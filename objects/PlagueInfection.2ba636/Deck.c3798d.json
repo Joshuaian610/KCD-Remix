@@ -48,7 +48,7 @@
   "MeasureMovement": false,
   "Name": "Deck",
   "Nickname": "",
-  "SidewaysCard": false,
+  "SidewaysCard": true,
   "Snap": true,
   "Sticky": true,
   "Tooltip": true,

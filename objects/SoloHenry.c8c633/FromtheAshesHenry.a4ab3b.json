@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "From the Ashes (Henry)",
-  "SidewaysCard": false,
+  "SidewaysCard": true,
   "Snap": true,
   "Sticky": true,
   "Tags": [

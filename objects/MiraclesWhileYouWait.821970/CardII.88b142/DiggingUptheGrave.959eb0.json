@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "Digging Up the Grave",
-  "SidewaysCard": false,
+  "SidewaysCard": true,
   "Snap": true,
   "Sticky": true,
   "Tooltip": true,

@@ -1,0 +1,56 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 700655,
+  "CustomDeck": {
+    "7006": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16362385652070744835/B3D4D95E75A03B412DF5A39DB4DDA77D05A3E17D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/11748489213891636888/E1A2DDF8BB17BB2375826D20B5CCF4CC92D59709/",
+      "NumHeight": 7,
+      "NumWidth": 10,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "",
+  "Grid": true,
+  "GridProjection": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScriptState": "",
+  "LuaScript_path": "BadCards.ca26df/HelptheLocalsForage..ttslua",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Help the Locals Forage",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "Set18Card",
+    "CardFrames"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 71.057,
+    "posY": 2.3,
+    "posZ": 150.541,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 0,
+    "scaleX": 2.3,
+    "scaleY": 1,
+    "scaleZ": 2.3
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

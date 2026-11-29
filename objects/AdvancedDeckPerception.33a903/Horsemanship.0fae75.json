@@ -1,0 +1,63 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 2320116,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "23201": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/17086127455868171016/8A518237E8D6A96995E0B2DF823C47EBED0D1E00/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9566631389318541133/011B171377788786024CC4E2AB5A30DABE0CBD51/",
+      "NumHeight": 3,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "0fae75",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScriptState": "",
+  "LuaScript_path": "AdvancedDeckPerception.33a903/Horsemanship.0fae75.ttslua",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Horsemanship",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "AdvancedSkill",
+    "AdvancedSkill_Green",
+    "CardFrames"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 32.48,
+    "posY": 3.175,
+    "posZ": 53.5,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 2.3,
+    "scaleY": 1,
+    "scaleZ": 2.3
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

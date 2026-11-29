@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "Money for Old Rope I",
-  "SidewaysCard": false,
+  "SidewaysCard": true,
   "Snap": true,
   "Sticky": true,
   "Tooltip": true,

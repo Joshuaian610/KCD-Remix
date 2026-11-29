@@ -1,0 +1,63 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 2340103,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "23401": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/10843405285291079488/FCA97C28E30DD8B6E059F5C43F6CE121A99D6850/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/9720867546647572116/629E481449065B4E580AEA797F47BF053FEF2751/",
+      "NumHeight": 3,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "478613",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScriptState": "",
+  "LuaScript_path": "AdvancedDeckSpeech.76cf94/FlowerPower.478613.ttslua",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Flower Power",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "AdvancedSkill",
+    "AdvancedSkill_Blue",
+    "CardFrames"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 42.342,
+    "posY": 2.975,
+    "posZ": 53.5,
+    "rotX": 0,
+    "rotY": 0,
+    "rotZ": 0,
+    "scaleX": 2.3,
+    "scaleY": 1,
+    "scaleZ": 2.3
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

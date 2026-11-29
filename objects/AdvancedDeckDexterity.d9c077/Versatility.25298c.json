@@ -1,0 +1,63 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 2330101,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "23301": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11945513121648081842/2B38E318F79CA406EF356F95F89DFFE0B018C286/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/10020113279922718968/8CA6264FCFEE33BE4592CCB6F9471911A4737640/",
+      "NumHeight": 3,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "25298c",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScriptState": "",
+  "LuaScript_path": "AdvancedDeckDexterity.d9c077/Versatility.25298c.ttslua",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Versatility",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "AdvancedSkill",
+    "AdvancedSkill_Brown",
+    "CardFrames"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 22.589,
+    "posY": 3.075,
+    "posZ": -50,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 0,
+    "scaleX": 2.3,
+    "scaleY": 1,
+    "scaleZ": 2.3
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

@@ -1,0 +1,30 @@
+-- KCD card frames STUB v1 (owner 2026-11-16: the card engine runs this card - Card engine (controller) c4e9a1)
+CF_ENGINE, CF_VA, CF_VB = "c4e9a1", "a955d87d60e", "b08fb64fcb0"
+CF_FWD_NAMES = {"cfActionDiscard", "cfActionLocked", "cfActionPicked", "cfBookRead", "cfDeckFix", "cfDiDeckCancel", "cfDiDeckTake", "cfDiRetired", "cfDrank", "cfDrawHandDone", "cfEm1", "cfEm2", "cfEm3", "cfEm4", "cfFx1", "cfFx2", "cfFx3", "cfFx4", "cfFx5", "cfFx6", "cfFx7", "cfFx8", "cfHerbDirt", "cfHerbTaken", "cfMoved", "cfOptChanged", "cfPayCancel", "cfPayDone", "cfPayEnd", "cfPayHand", "cfPayMidCancel", "cfPayMidDone", "cfRollDone", "cfSacAsk", "cfSacDone", "cfSacEnd", "cfSacOff", "cfSeatState", "cfSpendDone", "cfSpendEnd", "cfTemporary", "cfTestDiscard", "cfTipIn", "cfTipOut", "cfToBadDeck", "cfUi", "onDestroy", "onDrop", "onPickUp", "onSave"}
+local KCDE_E = nil
+local function kcdeEngine()
+  if KCDE_E == nil or KCDE_E.isDestroyed() then KCDE_E = getObjectFromGUID(CF_ENGINE) end
+  return KCDE_E
+end
+local function kcdeFw(n)
+  _G[n] = function(...)
+    local e = kcdeEngine()
+    if e == nil then return nil end
+    local k, a1 = select("#", ...), ...
+    local direct = (k == 1 and type(a1) == "table")
+    e.setVar("KCDE_FWD", self.getGUID() .. "|" .. n .. "|" .. k .. "|" .. (direct and "d" or "w"))
+    if direct then return e.call("KCDE_fwd", a1) end
+    return e.call("KCDE_fwd", {...})
+  end
+end
+for _, n in ipairs(CF_FWD_NAMES) do kcdeFw(n) end
+function onLoad(saved)
+  local tries = 0
+  local function reg()
+    tries = tries + 1
+    local e, ok = kcdeEngine(), false
+    if e then pcall(function() ok = e.call("KCDE_register", {g = self.getGUID(), a = CF_VA, b = CF_VB, s = saved or ""}) == true end) end
+    if not ok and tries < 300 then Wait.frames(reg, 5) end
+  end
+  reg()
+end

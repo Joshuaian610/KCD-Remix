@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "A Trusted Assistant",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [

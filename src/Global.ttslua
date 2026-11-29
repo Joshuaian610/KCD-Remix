@@ -191,7 +191,18 @@ function onObjectSpawn(obj)
   if obj.getName() == "Button Setup Game" then
     initButtonSetupGame(obj)
   end
+
+  -- remove cube context menu
+  if obj.getName() == "Cube" then
+    obj.addContextMenuItem("Remove Item", removeItem)
+  end
+
+  -- remove knife context menu
+  if obj.getName() == "Knife" then
+    obj.addContextMenuItem("Return Card", returnToDeck)
+  end
 end
+
 
 function onObjectRotate(obj, spin, flip, _, oldSpin, oldFlip)
   local rotation = obj.getRotation()

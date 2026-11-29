@@ -696,6 +696,10 @@ function returnToDeck(playerColor, _, obj)
     posReturn = { 72.33, 0.68, 14.09 }
   end
 
+  if obj.getName() == "Knife" then
+    posReturn = {-39.00, 0.62, 30.00}
+  end
+
   returnDeck = getObjectbyXandZ("Deck", posReturn[1], posReturn[3])
   if returnDeck == nil then
     returnDeck = getObjectbyXandZ("Card", posReturn[1], posReturn[3])

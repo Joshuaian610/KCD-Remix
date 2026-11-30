@@ -6,7 +6,7 @@ require("PlayerArea")
 
 function onLoad()
 
-  local makeNonInteractive = true
+  local makeNonInteractive = false
 
   for _, object in pairs(getObjects()) do
 

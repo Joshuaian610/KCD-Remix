@@ -205,12 +205,12 @@
       "normalized": "equipslot_b"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerToken",
+      "normalized": "flowertoken"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StartToken",
+      "normalized": "starttoken"
     },
     {
       "displayed": "",

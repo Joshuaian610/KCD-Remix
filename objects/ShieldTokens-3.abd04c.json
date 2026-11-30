@@ -4,6 +4,18 @@
     "y": 0,
     "z": 0
   },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": -0.043,
+        "y": 3.801,
+        "z": -0.017
+      },
+      "Tags": [
+        "ShieldToken"
+      ]
+    }
+  ],
   "Autoraise": true,
   "ColorDiffuse": {
     "b": 1,
@@ -46,15 +58,15 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": -61.232,
-    "posY": 0.62,
-    "posZ": -24.309,
+    "posX": -67.161,
+    "posY": 0.16,
+    "posZ": -25.174,
     "rotX": 0,
     "rotY": 270,
     "rotZ": 0,
-    "scaleX": 0.21,
-    "scaleY": 0.21,
-    "scaleZ": 0.21
+    "scaleX": 0.28,
+    "scaleY": 0.28,
+    "scaleZ": 0.28
   },
   "Value": 0,
   "XmlUI": ""

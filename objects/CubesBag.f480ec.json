@@ -4,6 +4,18 @@
     "y": 0,
     "z": 0
   },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.01,
+        "y": 1.613,
+        "z": 0.055
+      },
+      "Tags": [
+        "PlayerCube"
+      ]
+    }
+  ],
   "Autoraise": true,
   "ColorDiffuse": {
     "b": 1,
@@ -46,9 +58,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": -71.611,
+    "posX": -73.519,
     "posY": 0.67,
-    "posZ": -23.741,
+    "posZ": -24.926,
     "rotX": 0,
     "rotY": 0,
     "rotZ": 0,

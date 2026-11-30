@@ -58,11 +58,14 @@
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "SlotWeapon"
+  ],
   "Tooltip": true,
   "Transform": {
     "posX": 31.8,
     "posY": 1.408,
-    "posZ": -33.25,
+    "posZ": -33.251,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

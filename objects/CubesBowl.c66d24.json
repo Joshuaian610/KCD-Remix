@@ -6,9 +6,9 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 0.28235,
-    "g": 0.48235,
-    "r": 0.54118
+    "b": 0.09,
+    "g": 0.231,
+    "r": 0.443
   },
   "Description": "",
   "DragSelectable": true,
@@ -33,9 +33,9 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 28.398,
+    "posX": 26.49,
     "posY": 0.717,
-    "posZ": -23.75,
+    "posZ": -24.935,
     "rotX": 0,
     "rotY": 90,
     "rotZ": 0,

@@ -6,9 +6,9 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 0.0077,
-    "g": 0.07,
-    "r": 0.03885
+    "b": 0.168,
+    "g": 0.701,
+    "r": 0.192
   },
   "CustomImage": {
     "CustomTile": {
@@ -45,7 +45,7 @@
   ],
   "Tooltip": false,
   "Transform": {
-    "posX": -75,
+    "posX": -76.314,
     "posY": 0.726,
     "posZ": -22,
     "rotX": 0,

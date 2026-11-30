@@ -7,12 +7,12 @@
   "AttachedSnapPoints": [
     {
       "Position": {
-        "x": 2.401,
+        "x": 2.399,
         "y": 1.196,
-        "z": -0.175
+        "z": -0.042
       },
       "Tags": [
-        "SmallInventory"
+        "Dirt"
       ]
     }
   ],
@@ -58,15 +58,15 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 91.79,
-    "posY": 0.62,
-    "posZ": -24.308,
+    "posX": 87.224,
+    "posY": 0.14,
+    "posZ": -25.173,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 0.58,
-    "scaleY": 0.58,
-    "scaleZ": 0.58
+    "scaleX": 0.77,
+    "scaleY": 0.77,
+    "scaleZ": 0.77
   },
   "Value": 0,
   "XmlUI": ""

@@ -40,15 +40,15 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 30.099,
+    "posX": 14.138,
     "posY": 0.726,
-    "posZ": -21.659,
+    "posZ": -22,
     "rotX": 0,
     "rotY": 0,
     "rotZ": 0,
-    "scaleX": 1,
-    "scaleY": 1,
-    "scaleZ": 1
+    "scaleX": 1.2,
+    "scaleY": 1.2,
+    "scaleZ": 1.2
   },
   "Value": 0,
   "XmlUI": ""

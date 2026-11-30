@@ -6,15 +6,15 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 1,
-    "g": 1,
-    "r": 1
+    "b": 0.172,
+    "g": 0.898,
+    "r": 0.905
   },
   "CustomImage": {
     "CustomTile": {
       "Stackable": false,
       "Stretch": true,
-      "Thickness": 0.02,
+      "Thickness": 0.404002041,
       "Type": 2
     },
     "ImageScalar": 1,
@@ -40,6 +40,9 @@
   "Nickname": "Starting Player Token",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "StartToken"
+  ],
   "Tooltip": true,
   "Transform": {
     "posX": 75.122,

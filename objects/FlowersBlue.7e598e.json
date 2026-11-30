@@ -4,16 +4,24 @@
     "y": 0,
     "z": 0
   },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.011,
+        "y": 3.605,
+        "z": 0.026
+      },
+      "Tags": [
+        "FlowerToken"
+      ]
+    }
+  ],
   "Autoraise": true,
   "ColorDiffuse": {
     "b": 1,
     "g": 1,
     "r": 1
   },
-  "ContainedObjects_order": [
-    "FlowerTokenBlue.c72c62"
-  ],
-  "ContainedObjects_path": "FlowersBlue.7e598e",
   "CustomMesh": {
     "CastShadows": true,
     "ColliderURL": "",
@@ -42,6 +50,7 @@
   "MeshIndex": -1,
   "Name": "Custom_Model_Infinite_Bag",
   "Nickname": "Flowers (Blue)",
+  "Number": 2,
   "Snap": true,
   "Sticky": true,
   "Tooltip": true,

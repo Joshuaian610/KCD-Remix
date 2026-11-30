@@ -7,12 +7,12 @@
   "AttachedSnapPoints": [
     {
       "Position": {
-        "x": 0.022,
+        "x": 0.067,
         "y": 3.665,
-        "z": -0.201
+        "z": -0.349
       },
       "Tags": [
-        "SmallInventory"
+        "FlowerToken"
       ]
     }
   ],
@@ -23,7 +23,7 @@
     "r": 1
   },
   "ContainedObjects_order": [
-    "FlowerTokenRed.1e781f"
+    "FlowerTokenRed.10932b"
   ],
   "ContainedObjects_path": "FlowersRed.6484b8",
   "CustomMesh": {
@@ -58,15 +58,15 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": -7.671,
-    "posY": 0.724,
-    "posZ": -22.697,
+    "posX": -15.227,
+    "posY": 0.4,
+    "posZ": -23.18,
     "rotX": 0,
     "rotY": 90,
     "rotZ": 0,
-    "scaleX": 0.13,
-    "scaleY": 0.13,
-    "scaleZ": 0.13
+    "scaleX": 0.22,
+    "scaleY": 0.22,
+    "scaleZ": 0.22
   },
   "Value": 0,
   "XmlUI": ""

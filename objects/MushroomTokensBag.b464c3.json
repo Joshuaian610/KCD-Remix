@@ -7,9 +7,9 @@
   "AttachedSnapPoints": [
     {
       "Position": {
-        "x": -2.425,
+        "x": -2.43,
         "y": 1.235,
-        "z": -0.117
+        "z": -0.043
       },
       "Tags": [
         "SmallInventory"
@@ -58,15 +58,15 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 41.79,
-    "posY": 0.62,
-    "posZ": -24.308,
+    "posX": 37.25,
+    "posY": 0.14,
+    "posZ": -25.173,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 0.56,
-    "scaleY": 0.56,
-    "scaleZ": 0.56
+    "scaleX": 0.75,
+    "scaleY": 0.75,
+    "scaleZ": 0.75
   },
   "Value": 0,
   "XmlUI": ""

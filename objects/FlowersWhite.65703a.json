@@ -4,6 +4,18 @@
     "y": 0,
     "z": 0
   },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.063,
+        "y": 3.574,
+        "z": -0.068
+      },
+      "Tags": [
+        "FlowerToken"
+      ]
+    }
+  ],
   "Autoraise": true,
   "ColorDiffuse": {
     "b": 1,
@@ -11,7 +23,7 @@
     "r": 1
   },
   "ContainedObjects_order": [
-    "FlowerTokenWhite.9007c6"
+    "FlowerTokenWhite.a8ec8e"
   ],
   "ContainedObjects_path": "FlowersWhite.65703a",
   "CustomMesh": {

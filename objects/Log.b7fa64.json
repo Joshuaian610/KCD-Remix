@@ -4,6 +4,15 @@
     "y": 0,
     "z": 0
   },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.016,
+        "y": 0.05,
+        "z": 0.027
+      }
+    }
+  ],
   "Autoraise": true,
   "Bag": {
     "Order": 0
@@ -43,15 +52,15 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 95.93,
-    "posY": 1.242,
+    "posX": 95.491,
+    "posY": 1.076,
     "posZ": -23.749,
     "rotX": 0,
     "rotY": 0,
     "rotZ": 0,
-    "scaleX": 6.55,
-    "scaleY": 10.37,
-    "scaleZ": 6.55
+    "scaleX": 11,
+    "scaleY": 7,
+    "scaleZ": 11
   },
   "Value": 0,
   "XmlUI": ""

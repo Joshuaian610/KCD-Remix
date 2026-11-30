@@ -211,6 +211,337 @@ function initButtonsCardStand(buttonObj)
 end
 
 
+function initButtonsShopBoard(buttonObj)
+  buttonObj.clearButtons()
+
+  buttonObj.createButton({
+    click_function = "takeHorse1",
+    function_owner = self,
+    label          = "",
+    position       = { -1.30, 0.31, -16.73 },
+    rotation       = { 0.00, 90.00, 0.00 },
+    width          = 1800,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2, 2, 2 },
+    tooltip        = "Click to Take Horse Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeHorse2",
+    function_owner = self,
+    label          = "",
+    position       = { 13.25, 0.31, -16.73 },
+    rotation       = { 0.00, 90.00, 0.00 },
+    width          = 1800,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2, 2, 2 },
+    tooltip        = "Click to Take Horse Card."
+  })
+
+
+
+  buttonObj.createButton({
+    click_function = "takeItem1",
+    function_owner = self,
+    label          = "",
+    position       = { -9.52, 0.31, -5.20 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Item Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeItem2",
+    function_owner = self,
+    label          = "",
+    position       = { -5.60, 0.31, -5.20 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Item Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeItem3",
+    function_owner = self,
+    label          = "",
+    position       = { -1.68, 0.31, -5.20 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Item Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeItem4",
+    function_owner = self,
+    label          = "",
+    position       = { 2.24, 0.31, -5.20 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Item Card."
+  })
+
+   buttonObj.createButton({
+    click_function = "takeBow1",
+    function_owner = self,
+    label          = "",
+    position       = { -9.52, 0.31, 1.18 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Bow Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBow2",
+    function_owner = self,
+    label          = "",
+    position       = { -5.60, 0.31, 1.18 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Bow Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBow3",
+    function_owner = self,
+    label          = "",
+    position       = { -1.68, 0.31, 1.18 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Item Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeBow4",
+    function_owner = self,
+    label          = "",
+    position       = { 2.24, 0.31, 1.18 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Item Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeArmor1",
+    function_owner = self,
+    label          = "",
+    position       = { -9.52, 0.31, 7.48 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Armor Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeArmor2",
+    function_owner = self,
+    label          = "",
+    position       = { -5.60, 0.31, 7.48 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Armor Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeArmor3",
+    function_owner = self,
+    label          = "",
+    position       = { -1.68, 0.31, 7.48 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Armor Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeArmor4",
+    function_owner = self,
+    label          = "",
+    position       = { 2.24, 0.31, 7.48 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Armor Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeWeapon1",
+    function_owner = self,
+    label          = "",
+    position       = { -9.52, 0.31, 13.75 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Weapon Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeWeapon2",
+    function_owner = self,
+    label          = "",
+    position       = { -5.60, 0.31, 13.75 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Weapon Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeWeapon3",
+    function_owner = self,
+    label          = "",
+    position       = { -1.68, 0.31, 13.75 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Weapon Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeWeapon4",
+    function_owner = self,
+    label          = "",
+    position       = { 2.24, 0.31, 13.75 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Weapon Card."
+  })
+
+
+
+  buttonObj.createButton({
+    click_function = "takeClothing1",
+    function_owner = self,
+    label          = "",
+    position       = { -9.52, 0.31, 20.22 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Clothing Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeClothing2",
+    function_owner = self,
+    label          = "",
+    position       = { -5.60, 0.31, 20.22 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Clothing Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeClothing3",
+    function_owner = self,
+    label          = "",
+    position       = { -1.68, 0.31, 20.22 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Clothing Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "takeClothing4",
+    function_owner = self,
+    label          = "",
+    position       = { 2.24, 0.31, 20.22 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1625,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to Take Clothing Card."
+  })
+
+  buttonObj.createButton({
+    click_function = "doRefreshShop",
+    function_owner = self,
+    label          = "",
+    position       = { 4.84, 0.31, 17.24 },
+    rotation       = { 0.0, 90.00, 0.00 },
+    width          = 1890,
+    height         = 328,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 1, 1, 1 },
+    tooltip        = "Click to refill any currently empty spaces in the Shop."
+  })
+end
+
+
 function doRefreshTiles(buttonObj, _, _)
   -- wrapper to run refreshTiles via button
   local bag = buttonObj.getName():find("Herbs") and getObjectbyName("Herb Tiles") or getObjectbyName("Animal Tiles")
@@ -587,4 +918,207 @@ function shuffleSetup(_, _, obj)
 
   -- if seatedPlayers < 1, enable turns
   if #seatedPlayers > 1 then Turns.enable = true end
+end
+
+
+function takeTopRed(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Red", altClick)
+end
+
+
+function takeBottomRed(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Red", altClick)
+end
+
+
+function takeTopGreen(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+end
+
+
+function takeBottomGreen(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Green", altClick)
+end
+
+
+function takeTopBrown(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+end
+
+
+function takeBottomBrown(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Brown", altClick)
+end
+
+
+function takeTopBlue(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+end
+
+
+function takeBottomBlue(_, clickerColor, altClick)
+  takeAdvancedCard(clickerColor, "Bottom", "Blue", altClick)
+end
+
+
+function takeAdvancedCard(clickerColor, cardRow, cardColor, altClick)
+  -- handles action of taking advanced skill card to discard or hand
+
+  local posCard = altClick == false and posPlayerDiscard[clickerColor] or posCharacterBoard[clickerColor]["Handzone"]
+  local rotFaceup = { 0.00, 180.00, 0.00 }
+
+  local cardSkill = {
+    ["Red"]   = "Strength",
+    ["Green"] = "Perception",
+    ["Brown"] = "Dexterity",
+    ["Blue"]  = "Speech",
+  }
+
+  local card = getObjectbyXandZ("Card", posCardStand[cardSkill[cardColor]][cardRow .. "Card"][1], posCardStand[cardSkill[cardColor]][cardRow .. "Card"][3])
+
+  if card ~= nil then
+    placeObject(card, rotFaceup, posCard, true, false)
+
+    local playerStr = getPlayerStr(clickerColor)
+    local takeBroadcastStr = string.format("%s has Taken [%s]Advanced Skill[-] to %s: %s", playerStr, Color.fromString(cardColor):toHex(), altClick and "Hand" or "Discard", card.getName())
+    broadcastToAll(takeBroadcastStr, "White")
+
+    Wait.time(function()
+
+      refreshAdvancedCards(_, _, getObjectbyName("Card Stand"))
+
+    end, 0.50)
+  end
+end
+
+
+function takeHorse1(_, clickerColor, _)
+  takeShopCard(clickerColor, 1, "Horse")
+end
+
+
+function takeHorse2(_, clickerColor, _)
+  takeShopCard(clickerColor, 2, "Horse")
+end
+
+
+function takeItem1(_, clickerColor, _)
+  takeShopCard(clickerColor, 1, "Market")
+end
+
+
+function takeItem2(_, clickerColor, _)
+  takeShopCard(clickerColor, 2, "Market")
+end
+
+
+function takeItem3(_, clickerColor, _)
+  takeShopCard(clickerColor, 3, "Market")
+end
+
+
+function takeItem4(_, clickerColor, _)
+  takeShopCard(clickerColor, 4, "Market")
+end
+
+
+function takeBow1(_, clickerColor, _)
+  takeShopCard(clickerColor, 1, "Bow")
+end
+
+
+function takeBow2(_, clickerColor, _)
+  takeShopCard(clickerColor, 2, "Bow")
+end
+
+
+function takeBow3(_, clickerColor, _)
+  takeShopCard(clickerColor, 5, "Market")
+end
+
+
+function takeBow4(_, clickerColor, _)
+  takeShopCard(clickerColor, 6, "Market")
+end
+
+
+function takeArmor1(_, clickerColor, _)
+  takeShopCard(clickerColor, 1, "Armor")
+end
+
+
+function takeArmor2(_, clickerColor, _)
+  takeShopCard(clickerColor, 2, "Armor")
+end
+
+
+function takeArmor3(_, clickerColor, _)
+  takeShopCard(clickerColor, 3, "Armor")
+end
+
+
+function takeArmor4(_, clickerColor, _)
+  takeShopCard(clickerColor, 4, "Armor")
+end
+
+
+function takeWeapon1(_, clickerColor, _)
+  takeShopCard(clickerColor, 1, "Weapon")
+end
+
+
+function takeWeapon2(_, clickerColor, _)
+  takeShopCard(clickerColor, 2, "Weapon")
+end
+
+
+function takeWeapon3(_, clickerColor, _)
+  takeShopCard(clickerColor, 3, "Weapon")
+end
+
+
+function takeWeapon4(_, clickerColor, _)
+  takeShopCard(clickerColor, 4, "Weapon")
+end
+
+
+function takeClothing1(_, clickerColor, _)
+  takeShopCard(clickerColor, 1, "Clothing")
+end
+
+
+function takeClothing2(_, clickerColor, _)
+  takeShopCard(clickerColor, 2, "Clothing")
+end
+
+
+function takeClothing3(_, clickerColor, _)
+  takeShopCard(clickerColor, 3, "Clothing")
+end
+
+
+function takeClothing4(_, clickerColor, _)
+  takeShopCard(clickerColor, 4, "Clothing")
+end
+
+
+function takeShopCard(clickerColor, cardSlotIndex, cardType)
+  -- handles take to player area of a shop card
+
+  local posPlacements = {
+    ["Green"]  = { -75.00, 1.25, -54.95 },
+    ["Blue"]   = { -25.00, 1.25, -54.95 },
+    ["Brown"]  = { 25.00, 1.25, -54.95 },
+    ["Orange"] = { 75.00, 1.25, -54.95 },
+  }
+  local posPlacement = posPlacements[clickerColor]
+
+  local posCheck = posShop[cardType]["Slots"][cardSlotIndex]
+  local rotFaceup = { 0.00, 180.00, 0.00 }
+
+  local card = getObjectbyXandZ("Card", posCheck[1], posCheck[3])
+
+  if card ~= nil then
+    placeObject(card, rotFaceup, posPlacement, true, false)
+  end
 end

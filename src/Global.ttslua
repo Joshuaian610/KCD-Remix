@@ -207,6 +207,11 @@ function onObjectSpawn(obj)
     initButtonsCardStand(obj)
   end
 
+  -- take buttons on shop board
+  if obj.getName() == "Shop Board" then
+    initButtonsShopBoard(obj)
+  end
+
   -- return context menu on spawn cards
   if obj.type == "Card" and obj.getName():find("Spawn Card") then
     obj.addContextMenuItem("Return Card", returnToDeck)

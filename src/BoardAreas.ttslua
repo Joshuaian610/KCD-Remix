@@ -292,6 +292,16 @@ end
 function refreshShop(_, _, obj)
   -- handles check of all shop slots, refreshes any empty
 
+  -- check to ensure refresh is not already in progress to prevent double deals
+  local shopBoard = getObjectbyName("Shop Board")
+  if shopBoard.hasTag("refreshInProgress") then return end
+  shopBoard.addTag("refreshInProgress")
+  Wait.time(function()
+
+    shopBoard.removeTag("refreshInProgress")
+
+  end, 2)
+
   local rotFaceup = { 0.00, 180.00, 0.00 }
 
   for shopType, shop in pairs(posShop) do
@@ -304,6 +314,8 @@ function refreshShop(_, _, obj)
 
       for _, pos in ipairs(posSlots) do
         local card = getObjectbyXandZ("Card", pos[1], pos[3])
+        -- also check for the presence of a deck somehow??
+        if card == nil then card = getObjectbyXandZ("Deck", pos[1], pos[3]) end
 
         if card == nil then
           card = dealDeck.takeObject()

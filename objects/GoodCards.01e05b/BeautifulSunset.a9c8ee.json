@@ -1,0 +1,62 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 700701,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "7007": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/16362385652070744835/B3D4D95E75A03B412DF5A39DB4DDA77D05A3E17D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12496259208729615468/F6E1305EC47440CDEA9B1C894195D96B8DC0F616/",
+      "NumHeight": 3,
+      "NumWidth": 10,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "a9c8ee",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScriptState": "",
+  "LuaScript_path": "GoodCards.01e05b/BeautifulSunset.a9c8ee.ttslua",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Beautiful Sunset",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "GoodCard",
+    "Set18Card"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -35.276,
+    "posY": 4.177,
+    "posZ": -70,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 2.4,
+    "scaleY": 1,
+    "scaleZ": 2.4
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

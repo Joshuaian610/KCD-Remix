@@ -358,16 +358,16 @@
     "RoadEncounters.c594df",
     "TownEncounters.87ebf5",
     "AdvancedDeckDexterity.d9c077",
-    "BadCards.ca26df",
     "AdvancedDeckPerception.33a903",
-    "GoodCards.da94f7",
     "AdvancedDeckStrength.e508f3",
     "SpawnCards1-2.ed957d",
     "SpawnCardsS.11315a",
     "SpawnCards3-4.908c7c",
     "CharacterCards.c30735",
     "BlockSquare.e2630a",
-    "BlockSquare.a68e4e"
+    "BlockSquare.a68e4e",
+    "GoodCards.01e05b",
+    "BadCards.161429"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

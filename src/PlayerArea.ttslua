@@ -694,10 +694,16 @@ function returnToDeck(playerColor, _, obj)
 
   elseif obj.hasTag("CharacterCard") then
     posReturn = { 72.33, 0.68, 14.09 }
+
+  elseif obj.hasTag("HorseTile") then
+    posReturn = { -60.69, 1.64, 22.09 }
+
+  elseif obj.type ~= "Deck" and obj.getName():find("Spawn Card") then
+    posReturn = { 40.86, 0.76, 18.95 }
   end
 
   if obj.getName() == "Knife" then
-    posReturn = {-39.00, 0.62, 30.00}
+    posReturn = { -39.00, 0.62, 30.00 }
   end
 
   returnDeck = getObjectbyXandZ("Deck", posReturn[1], posReturn[3])

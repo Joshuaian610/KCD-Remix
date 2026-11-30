@@ -206,6 +206,21 @@ function onObjectSpawn(obj)
   if obj.getName() == "Card Stand" then
     initButtonsCardStand(obj)
   end
+
+  -- return context menu on spawn cards
+  if obj.type == "Card" and obj.getName():find("Spawn Card") then
+    obj.addContextMenuItem("Return Card", returnToDeck)
+  end
+
+  -- remove context menu on dirt
+  if obj.getName() == "Dirt Token" then
+    obj.addContextMenuItem("Remove Item", removeItem)
+  end
+
+  -- return context menu on horses
+  if obj.hasTag("HorseTile") then
+    obj.addContextMenuItem("Return Card", returnToDeck)
+  end
 end
 
 

@@ -4,6 +4,23 @@
     "y": 0,
     "z": 0
   },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.473,
+        "y": 0.209,
+        "z": 0.39
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "ShieldToken"
+      ]
+    }
+  ],
   "Autoraise": true,
   "CardID": 2300,
   "ColorDiffuse": {

@@ -181,28 +181,28 @@
       "normalized": "advancedskilldeck_red"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EquipSlot_C",
+      "normalized": "equipslot_c"
     },
     {
       "displayed": "Story_Solo",
       "normalized": "story_solo"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EquipSlot_A",
+      "normalized": "equipslot_a"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "Sharpenable",
+      "normalized": "sharpenable"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EquipSlot_D",
+      "normalized": "equipslot_d"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EquipSlot_B",
+      "normalized": "equipslot_b"
     },
     {
       "displayed": "",

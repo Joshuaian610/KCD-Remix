@@ -1,0 +1,97 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "Avicenna-Sufficientia.027f94",
+    "ElixirofEase.5a5df0",
+    "PesheksGloves.eeb544",
+    "MuskofInfiniteAllure.6e8a31",
+    "CaponsFamilyNecklace.ffd905",
+    "DeadMansRing.a55e0d",
+    "HolyTrinityDie.b0585b",
+    "TheTreasureofSkalitz.4ede4b",
+    "CumanTreasureMap.004091",
+    "HeirloomNecklace.465ede",
+    "TalmbergCuirass.5971ec",
+    "CaponsUsedPourpoint.bd5a0c",
+    "CumanCaptainsHelmet.522d1f",
+    "FineLeatherBoots.c2ab2d",
+    "LongCumanTunic.9b80df",
+    "QueenofShebasSword.70c7c2"
+  ],
+  "ContainedObjects_path": "SpecialItems.d8922f",
+  "CustomDeck": {
+    "30901": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11940036369179888920/298CFF200A19DE3C4FE6EFE816C848DB6A29CF0D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14621004921551519552/DFE85ECBA0EA4A598A4B84464F874F09C5B1B319/",
+      "NumHeight": 2,
+      "NumWidth": 8,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    3090115,
+    3090114,
+    3090113,
+    3090112,
+    3090111,
+    3090110,
+    3090109,
+    3090108,
+    3090107,
+    3090106,
+    3090105,
+    3090104,
+    3090103,
+    3090102,
+    3090101,
+    3090100
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "d8922f",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "Special Items",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "SpecialItem"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -40.325,
+    "posY": 1.664,
+    "posZ": -12.772,
+    "rotX": 0,
+    "rotY": 270,
+    "rotZ": 180,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

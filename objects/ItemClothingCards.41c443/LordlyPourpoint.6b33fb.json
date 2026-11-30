@@ -1,0 +1,100 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.551,
+        "y": 0.209,
+        "z": 0.301
+      },
+      "Tags": [
+        "Dirt"
+      ]
+    },
+    {
+      "Position": {
+        "x": 0.533,
+        "y": 0.209,
+        "z": -0.419
+      },
+      "Tags": [
+        "Dirt"
+      ]
+    },
+    {
+      "Position": {
+        "x": 0.531,
+        "y": 0.209,
+        "z": 1.014
+      },
+      "Rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "Tags": [
+        "ShieldToken"
+      ]
+    }
+  ],
+  "Autoraise": true,
+  "CardID": 2140218,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "21402": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13069054249791557742/71417BCB0A0923CACC3C446B37B7CFD8C15C8B4F/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12161638533698651440/E33C886406DEF65B76EE76CB4B147C65AC164589/",
+      "NumHeight": 4,
+      "NumWidth": 5,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes_path": "ItemClothingCards.41c443/LordlyPourpoint.6b33fb.gmnotes",
+  "GUID": "6b33fb",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": true,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Lordly Pourpoint",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "ItemCard",
+    "ItemClothing",
+    "SlotChest"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -128.046,
+    "posY": 2.721,
+    "posZ": -13.614,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 0,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

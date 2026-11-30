@@ -1,0 +1,85 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.515,
+        "y": 0.209,
+        "z": -0.405
+      },
+      "Tags": [
+        "Dirt"
+      ]
+    },
+    {
+      "Position": {
+        "x": 0.533,
+        "y": 0.209,
+        "z": 0.314
+      },
+      "Tags": [
+        "Dirt"
+      ]
+    }
+  ],
+  "Autoraise": true,
+  "CardID": 2140116,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "21401": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/14420220937775333996/107B2EE683742F384E15E90AE4EAF662D01D95DF/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16139438030106319304/3F23D79BDA9337D2902C931E290A1513D7F276D3/",
+      "NumHeight": 5,
+      "NumWidth": 5,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes_path": "ItemClothingCards.41c443/FashionableSlippers.7cee33.gmnotes",
+  "GUID": "7cee33",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": true,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Fashionable Slippers",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "ItemCard",
+    "ItemClothing",
+    "SlotLegs"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -124.582,
+    "posY": 2.721,
+    "posZ": 2.304,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 0,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

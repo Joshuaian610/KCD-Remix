@@ -513,7 +513,10 @@
         "x": 0,
         "y": 0,
         "z": 0
-      }
+      },
+      "Tags": [
+        "SlotChest"
+      ]
     },
     {
       "Position": {
@@ -525,7 +528,10 @@
         "x": 0,
         "y": 0,
         "z": 0
-      }
+      },
+      "Tags": [
+        "SlotLegs"
+      ]
     },
     {
       "Position": {
@@ -597,7 +603,10 @@
         "x": 0,
         "y": 0,
         "z": 0
-      }
+      },
+      "Tags": [
+        "SlotWeapon"
+      ]
     },
     {
       "Position": {
@@ -609,7 +618,10 @@
         "x": 0,
         "y": 0,
         "z": 0
-      }
+      },
+      "Tags": [
+        "SlotBow"
+      ]
     },
     {
       "Position": {
@@ -621,7 +633,10 @@
         "x": 0,
         "y": 0,
         "z": 0
-      }
+      },
+      "Tags": [
+        "SlotChest"
+      ]
     },
     {
       "Position": {

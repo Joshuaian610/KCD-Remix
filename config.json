@@ -341,14 +341,10 @@
     "ButtonSetupGame.5d8d74",
     "DisplayGoodCard.a09790",
     "DisplayBadCard.1535a2",
-    "SpecialItems.645c49",
     "ItemMarketCards.325d48",
     "ItemBowCards.5a39b1",
     "HorseTiles.6c6f42",
-    "ItemArmorCards.91a9ea",
-    "ItemWeaponCards.c65b7b",
     "PotionRecipesBlue.a21b37",
-    "ItemClothingCards.ee8bbb",
     "PotionRecipesWhite.f9e97b",
     "PotionRecipesOrange.2b5f6a",
     "PotionRecipesYellow.6b5254",
@@ -367,7 +363,11 @@
     "BlockSquare.e2630a",
     "BlockSquare.a68e4e",
     "GoodCards.01e05b",
-    "BadCards.161429"
+    "BadCards.161429",
+    "ItemClothingCards.41c443",
+    "ItemWeaponCards.1b5bd5",
+    "ItemArmorCards.e9a6dd",
+    "SpecialItems.d8922f"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

@@ -1,0 +1,85 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "AttachedSnapPoints": [
+    {
+      "Position": {
+        "x": 0.541,
+        "y": 0.209,
+        "z": 1.003
+      },
+      "Tags": [
+        "Dirt"
+      ]
+    },
+    {
+      "Position": {
+        "x": 0.523,
+        "y": 0.209,
+        "z": 0.284
+      },
+      "Tags": [
+        "Dirt"
+      ]
+    }
+  ],
+  "Autoraise": true,
+  "CardID": 2140215,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "21402": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/13069054249791557742/71417BCB0A0923CACC3C446B37B7CFD8C15C8B4F/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/12161638533698651440/E33C886406DEF65B76EE76CB4B147C65AC164589/",
+      "NumHeight": 4,
+      "NumWidth": 5,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes_path": "ItemClothingCards.41c443/NoblemansHat.8c0f5f.gmnotes",
+  "GUID": "8c0f5f",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": true,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Nobleman's Hat",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "ItemCard",
+    "ItemClothing",
+    "SlotHead"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -103.797,
+    "posY": 2.721,
+    "posZ": -3.002,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 0,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

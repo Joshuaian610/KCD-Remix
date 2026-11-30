@@ -294,11 +294,11 @@ function refreshShop(_, _, obj)
 
   -- check to ensure refresh is not already in progress to prevent double deals
   local shopBoard = getObjectbyName("Shop Board")
-  if shopBoard.hasTag("refreshInProgress") then return end
-  shopBoard.addTag("refreshInProgress")
+  if shopBoard.getVar("refreshInProgress") then return end
+  shopBoard.setVar("refreshInProgress", true)
   Wait.time(function()
 
-    shopBoard.removeTag("refreshInProgress")
+    shopBoard.setVar("refreshInProgress", false)
 
   end, 2)
 

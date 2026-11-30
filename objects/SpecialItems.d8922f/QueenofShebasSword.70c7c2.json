@@ -1,0 +1,61 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 3090100,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "30901": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11940036369179888920/298CFF200A19DE3C4FE6EFE816C848DB6A29CF0D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/14621004921551519552/DFE85ECBA0EA4A598A4B84464F874F09C5B1B319/",
+      "NumHeight": 2,
+      "NumWidth": 8,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes_path": "SpecialItems.d8922f/QueenofShebasSword.70c7c2.gmnotes",
+  "GUID": "70c7c2",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Queen of Sheba's Sword",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "SpecialItem"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": -113.575,
+    "posY": 1.711,
+    "posZ": 3.791,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 1.7,
+    "scaleY": 1,
+    "scaleZ": 1.7
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

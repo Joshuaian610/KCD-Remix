@@ -18,8 +18,8 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9722978430266491195/44916CA205E0027F276DCC9E9B0E90D9D58ADE8C/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9722978430266491195/44916CA205E0027F276DCC9E9B0E90D9D58ADE8C/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/10166394709927353334/17BBEEA900CB95AC5736EC6D976ECA45D27E1B61/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/10166394709927353334/17BBEEA900CB95AC5736EC6D976ECA45D27E1B61/",
     "WidthScale": 0
   },
   "Description": "",
@@ -33,8 +33,8 @@
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
   "Locked": true,
-  "LuaScript": "",
-  "LuaScriptState": "",
+  "LuaScript": "require(\"Counters\")",
+  "LuaScriptState": "1",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
   "Nickname": "XP Brown Counter",

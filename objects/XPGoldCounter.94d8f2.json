@@ -18,8 +18,8 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9743499283505854894/DEABEAE7BCF3CCC62D05ED42E24E4114593A595A/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9743499283505854894/DEABEAE7BCF3CCC62D05ED42E24E4114593A595A/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/15856510891235135687/74809455AB158F5E19BEA7CCBD256AE79A1E78BE/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/15856510891235135687/74809455AB158F5E19BEA7CCBD256AE79A1E78BE/",
     "WidthScale": 0
   },
   "Description": "",
@@ -33,8 +33,8 @@
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
   "Locked": true,
-  "LuaScript": "",
-  "LuaScriptState": "",
+  "LuaScript": "require(\"Counters\")",
+  "LuaScriptState": "0",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
   "Nickname": "XP Gold Counter",

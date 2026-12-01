@@ -18,8 +18,8 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/10531732556276043454/A8B36192B992194AB2CBB9E2079BEB0F5C6987A0/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/10531732556276043454/A8B36192B992194AB2CBB9E2079BEB0F5C6987A0/",
     "WidthScale": 0
   },
   "Description": "",
@@ -33,8 +33,8 @@
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
   "Locked": true,
-  "LuaScript": "",
-  "LuaScriptState": "",
+  "LuaScript": "require(\"Counters\")",
+  "LuaScriptState": "1",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
   "Nickname": "XP Blue Counter",

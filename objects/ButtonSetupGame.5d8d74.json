@@ -4,6 +4,46 @@
     "y": 0,
     "z": 0
   },
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/17515263799742791221/9AE3C19AF7CC76C417EECE60F9B31C42EC901611/",
+        "Name": "credits_A",
+        "Size": 0.8
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": 1.71220827,
+        "posY": 0.511725843,
+        "posZ": 1.00465119,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0.499834955,
+        "scaleX": 1.60870969,
+        "scaleY": 0.799930036,
+        "scaleZ": 0.372092932
+      }
+    },
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/12153140294805089979/B74C89B5527B5CD2050670790A78B2EA4FD0ECB8/",
+        "Name": "credits_B",
+        "Size": 0.8
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": -1.87740314,
+        "posY": 0.486106217,
+        "posZ": 1.00465143,
+        "rotX": 0,
+        "rotY": 180,
+        "rotZ": 0.499834955,
+        "scaleX": 1.44138443,
+        "scaleY": 0.799930036,
+        "scaleZ": 0.372092932
+      }
+    }
+  ],
   "Autoraise": true,
   "ColorDiffuse": {
     "b": 0.09,

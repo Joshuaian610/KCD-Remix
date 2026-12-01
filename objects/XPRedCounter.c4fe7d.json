@@ -18,8 +18,8 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/17877511301770494122/422E1E4812EDD37783CF194C58C7B08E31EB0D21/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/17877511301770494122/422E1E4812EDD37783CF194C58C7B08E31EB0D21/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9623954326695509951/CCE861261D109BAE5F785E8E36776EF831B4838C/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9623954326695509951/CCE861261D109BAE5F785E8E36776EF831B4838C/",
     "WidthScale": 0
   },
   "Description": "",
@@ -33,8 +33,8 @@
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
   "Locked": true,
-  "LuaScript": "",
-  "LuaScriptState": "",
+  "LuaScript": "require(\"Counters\")",
+  "LuaScriptState": "1",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
   "Nickname": "XP Red Counter",

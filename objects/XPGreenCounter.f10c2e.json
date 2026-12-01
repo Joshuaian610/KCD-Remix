@@ -18,8 +18,8 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/14468031522811701900/1BBA664211ED2F5A6D7789D7A4F5DB28DECADC39/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/14468031522811701900/1BBA664211ED2F5A6D7789D7A4F5DB28DECADC39/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9624466261952357341/7E1B7585F237B30D906A25AEADFEFE8089BADEDC/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9624466261952357341/7E1B7585F237B30D906A25AEADFEFE8089BADEDC/",
     "WidthScale": 0
   },
   "Description": "",
@@ -33,8 +33,8 @@
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
   "Locked": true,
-  "LuaScript": "",
-  "LuaScriptState": "",
+  "LuaScript": "require(\"Counters\")",
+  "LuaScriptState": "1",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
   "Nickname": "XP Green Counter",

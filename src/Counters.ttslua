@@ -48,11 +48,11 @@ function initCounter(obj)
   local counterSize = "175"
   local color = "#00000000"
   local textColor = "#FFFFFF"
-  local fontSize = (val < 10 and "150") or (val > 9 and val < 100 and "125") or "90"
+  local fontSize = (val < 10 and "120") or (val > 9 and val < 100 and "100") or "80"
   local rotation = "0 0 180"
   local position = (counterType == "Groschen" and "0 0 -61") or
                    (counterType == "Movement" and "0 0 -41") or
-                   (counterType == "Hunger" and "0 0 -45")
+                   (counterType == "Hunger" and "0 0 -45") or "100 0 -41"
 
   local xmlTable = {
     {
@@ -73,7 +73,7 @@ function initCounter(obj)
           attributes       = {
             id             = counterID .. "Counter",
             text           = tostring(val),
-            -- font           = "Global/fontMikadanRegular",
+            font           = "fontMikadanRegular",
             fontSize       = fontSize,
             fontStyle      = "Bold",
             color          = color,
@@ -123,7 +123,7 @@ function updateVal(newVal)
     local attributeID = attributeIDs[counterType]
 
     self.UI.setAttribute(attributeID, "text", tostring(val))
-    local fontSize = (val < 10 and "150") or (val > 9 and val < 100 and "125") or "90"
+    local fontSize = (val < 10 and "120") or (val > 9 and val < 100 and "100") or "80"
     self.UI.setAttribute(attributeID, "fontSize", fontSize)
     local textColor = "#FFFFFF"
     self.UI.setAttribute(attributeID, "textColor", textColor)

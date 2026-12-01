@@ -27,8 +27,8 @@
       "Type": 2
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/15018455955353320405/3966EFBAF9048ECE6D8542E99CE89E7040C2607B/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/15018455955353320405/3966EFBAF9048ECE6D8542E99CE89E7040C2607B/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/15384329075756902352/AB5043EC765C5310833FFE16B27B1EFB4BEE340D/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/15384329075756902352/AB5043EC765C5310833FFE16B27B1EFB4BEE340D/",
     "WidthScale": 0
   },
   "Description": "",
@@ -55,7 +55,7 @@
     "posY": 0.6,
     "posZ": 26.978,
     "rotX": 0,
-    "rotY": 0,
+    "rotY": 180,
     "rotZ": 0,
     "scaleX": 1.7,
     "scaleY": 1,

@@ -960,10 +960,9 @@ function selectCharacter(clickerColor, _, object)
 
   -- gold XP (0 indexed)
   local goldXPCount = characterStatistics[cardName]["GoldXP"]
-  local posGoldXP = posCharacterBoard[clickerColor]["Experience"]["Gold"][goldXPCount + 1]
-  local cubeGoldXP = getObjectbyNameAndNotes("Universal Experience Marker", clickerColor)
-  if cubeGoldXP ~= nil then
-    placeObject(cubeGoldXP, rotCube, posGoldXP, false, false)
+  local counterGoldXP = getObjectbyNameAndNotes("XP Gold Counter", clickerColor)
+  if counterGoldXP ~= nil then
+    counterGoldXP.call("setValue", goldXPCount)
   end
 
   -- Lucia / Peter – A Monastery Foundling 1 XP of each color

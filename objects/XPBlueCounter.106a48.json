@@ -6,9 +6,9 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 0.07451,
-    "g": 0.1098,
-    "r": 0.14902
+    "b": 0.19608,
+    "g": 0.14902,
+    "r": 0.00784
   },
   "CustomImage": {
     "CustomTile": {
@@ -18,14 +18,14 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9722978430266491195/44916CA205E0027F276DCC9E9B0E90D9D58ADE8C/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9722978430266491195/44916CA205E0027F276DCC9E9B0E90D9D58ADE8C/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
-  "GMNotes": "Brown",
-  "GUID": "c2ac26",
+  "GMNotes": "Blue",
+  "GUID": "106a48",
   "Grid": false,
   "GridProjection": false,
   "Hands": false,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
-  "Nickname": "Pad Base Experience Brown",
+  "Nickname": "XP Blue Counter",
   "Snap": true,
   "Sticky": true,
   "Tags": [
@@ -45,9 +45,9 @@
   ],
   "Tooltip": false,
   "Transform": {
-    "posX": 18.223,
-    "posY": 1.303,
-    "posZ": -36.441,
+    "posX": -31.765,
+    "posY": 1.302,
+    "posZ": -38.253,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

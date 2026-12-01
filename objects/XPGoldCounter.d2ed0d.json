@@ -6,9 +6,9 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 0.19608,
-    "g": 0.14902,
-    "r": 0.00784
+    "b": 0.01176,
+    "g": 0.23922,
+    "r": 0.34118
   },
   "CustomImage": {
     "CustomTile": {
@@ -18,14 +18,14 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9743499283505854894/DEABEAE7BCF3CCC62D05ED42E24E4114593A595A/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9743499283505854894/DEABEAE7BCF3CCC62D05ED42E24E4114593A595A/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
-  "GMNotes": "Blue",
-  "GUID": "106a48",
+  "GMNotes": "Green",
+  "GUID": "d2ed0d",
   "Grid": false,
   "GridProjection": false,
   "Hands": false,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
-  "Nickname": "Pad Base Experience Blue",
+  "Nickname": "XP Gold Counter",
   "Snap": true,
   "Sticky": true,
   "Tags": [
@@ -45,9 +45,9 @@
   ],
   "Tooltip": false,
   "Transform": {
-    "posX": -31.765,
-    "posY": 1.302,
-    "posZ": -38.253,
+    "posX": -81.77,
+    "posY": 1.308,
+    "posZ": -31.058,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

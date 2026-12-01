@@ -6,8 +6,8 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 0.06667,
-    "g": 0.18824,
+    "b": 0.19608,
+    "g": 0.14902,
     "r": 0.00784
   },
   "CustomImage": {
@@ -18,14 +18,14 @@
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/14468031522811701900/1BBA664211ED2F5A6D7789D7A4F5DB28DECADC39/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/14468031522811701900/1BBA664211ED2F5A6D7789D7A4F5DB28DECADC39/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16523213559619049416/A7CD40C9314384A3254A870934110418D597890A/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
-  "GMNotes": "Green",
-  "GUID": "f10c2e",
+  "GMNotes": "Brown",
+  "GUID": "87cd14",
   "Grid": false,
   "GridProjection": false,
   "Hands": false,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
-  "Nickname": "Pad Base Experience Green",
+  "Nickname": "XP Blue Counter",
   "Snap": true,
   "Sticky": true,
   "Tags": [
@@ -45,9 +45,9 @@
   ],
   "Tooltip": false,
   "Transform": {
-    "posX": -31.765,
-    "posY": 1.302,
-    "posZ": -34.653,
+    "posX": 18.222,
+    "posY": 1.303,
+    "posZ": -38.251,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

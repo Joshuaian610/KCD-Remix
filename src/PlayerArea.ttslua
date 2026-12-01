@@ -598,6 +598,7 @@ function trackMarkerDrop(obj)
 
   if change.timer then Wait.stop(change.timer) end
   change.timer = Wait.time(function()
+
     markerChanges[guid] = nil
     if obj == nil then return end
 
@@ -622,13 +623,25 @@ function trackMarkerDrop(obj)
       return
     end
 
+    local playerColor = obj.getGMNotes()
     local difference = finish - start
     if difference ~= 0 then
-      local playerStr = getPlayerStr(obj.getGMNotes())
+      local playerStr = getPlayerStr(playerColor)
       local action = difference > 0 and "gained" or "lost"
       broadcastToAll(string.format("%s has %s %d %s (%d > %d).",
         playerStr, action, math.abs(difference), marker.label, start, finish), "White")
+
+      -- adjust counter
+      local markerName = marker.label == "Hunger" and "Hunger Marker" or "Movement Point Marker"
+      local markerType = marker.label == "Hunger" and "Hunger" or "Movement"
+      local counterName = marker.label == "Hunger" and "Hunger Counter" or "Movement Counter"
+      local counter = getObjectbyNameAndNotes(counterName, playerColor)
+
+      if counter ~= nil then
+        counter.call("setValue", tostring(finish))
+      end
     end
+
   end, 1)
 end
 
@@ -921,24 +934,28 @@ function selectCharacter(clickerColor, _, object)
   local rotFacedown = { 0.00, 180.00, 180.00 }
 
   -- groschen
-  local counter = getObjectbyNameAndNotes("Groschen Counter", clickerColor)
+  local groschenCounter = getObjectbyNameAndNotes("Groschen Counter", clickerColor)
   local groschenVal = characterStatistics[cardName]["Groschen"]
-  counter.call("setValue", groschenVal)
+  groschenCounter.call("setValue", groschenVal)
 
   -- hunger (1 indexed)
   local hungerCount = characterStatistics[cardName]["Hunger"]
   local posHunger = posCharacterBoard[clickerColor]["Hunger"][hungerCount]
   local cubeHunger = getObjectbyNameAndNotes("Hunger Marker", clickerColor)
+  local hungerCounter = getObjectbyNameAndNotes("Hunger Counter", clickerColor)
   if cubeHunger ~= nil then
     placeObject(cubeHunger, rotCube, posHunger, false, false)
+    hungerCounter.call("setValue", hungerCount)
   end
 
   -- movement (0 indexed)
   local movementCount = characterStatistics[cardName]["Movement"]
   local posMovement = posCharacterBoard[clickerColor]["Movement"][movementCount + 1]
   local cubeMovement = getObjectbyNameAndNotes("Movement Point Marker", clickerColor)
+  local movementCounter = getObjectbyNameAndNotes("Movement Counter", clickerColor)
   if cubeMovement ~= nil then
     placeObject(cubeMovement, rotCube, posMovement, false, false)
+    movementCounter.call("setValue", movementCount)
   end
 
   -- gold XP (0 indexed)

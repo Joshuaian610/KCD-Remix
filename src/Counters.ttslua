@@ -13,7 +13,15 @@ function updateSave()
 end
 
 
-function doInitCounter()
+function getCounterType()
+  -- helper that returns string of type of counter
+
+  local counterName = self.getName()
+  return string.match(counterName, "^(%w+%s?%w*) Counter$")
+end
+
+
+function doinitCounter()
   initCounter(self)
 end
 
@@ -23,18 +31,34 @@ function initCounter(obj)
   local maxVal = 999
 
   local counterGUID = self.getGUID()
+  local counterType = getCounterType()
+
+  local counterIDs = {
+    ["Groschen"] = "groschen",
+    ["Hunger"]   = "hunger",
+    ["Movement"] = "movement",
+    ["XP Gold"]  = "xpGold",
+    ["XP Red"]   = "xpRed",
+    ["XP Green"] = "xpGreen",
+    ["XP Brown"] = "xpBrown",
+    ["XP Blue"]  = "xpBlue",
+  }
+  local counterID = counterIDs[counterType]
 
   local counterSize = "175"
   local color = "#00000000"
   local textColor = "#FFFFFF"
   local fontSize = (val < 10 and "150") or (val > 9 and val < 100 and "125") or "90"
   local rotation = "0 0 180"
-  local position = "0 0 -61"
+  local position = (counterType == "Groschen" and "0 0 -61") or
+                   (counterType == "Movement" and "0 0 -41") or
+                   (counterType == "Hunger" and "0 0 -45")
+
   local xmlTable = {
     {
       tag        = "Panel",
       attributes = {
-        id       = "groschenPanel",
+        id       = counterID .. "Panel",
         width    = counterSize,
         height   = counterSize,
         rotation = rotation,
@@ -47,7 +71,7 @@ function initCounter(obj)
         {
           tag    = "Button",
           attributes       = {
-            id             = "groschenCounter",
+            id             = counterID .. "Counter",
             text           = tostring(val),
             -- font           = "Global/fontMikadanRegular",
             fontSize       = fontSize,
@@ -70,8 +94,11 @@ function onLoad(savedData)
   val = tonumber(savedData) or 0
   minVal = 0
   maxVal = 999
+
   Wait.time(function()
-   initCounter(self)
+
+    initCounter(self)
+
   end, 1)
 end
 
@@ -80,13 +107,31 @@ function updateVal(newVal)
     newVal = tonumber(newVal)
     if not newVal then return end
 
-    val = math.max(minVal, math.min(maxVal, newVal))
+    local counterType = getCounterType()
 
-    self.UI.setAttribute("groschenCounter", "text", tostring(val))
+    val = math.max(minVal, math.min(maxVal, newVal))
+    local attributeIDs = {
+      ["Groschen"] = "groschenCounter",
+      ["Hunger"]   = "hungerCounter",
+      ["Movement"] = "movementCounter",
+      ["XP Gold"]  = "xpGoldCounter",
+      ["XP Red"]   = "xpRedCounter",
+      ["XP Green"] = "xpGreenCounter",
+      ["XP Brown"] = "xpBrownCounter",
+      ["XP Blue"]  = "xpBlueCounter",
+    }
+    local attributeID = attributeIDs[counterType]
+
+    self.UI.setAttribute(attributeID, "text", tostring(val))
     local fontSize = (val < 10 and "150") or (val > 9 and val < 100 and "125") or "90"
-    self.UI.setAttribute("groschenCounter", "fontSize", fontSize)
+    self.UI.setAttribute(attributeID, "fontSize", fontSize)
     local textColor = "#FFFFFF"
-    self.UI.setAttribute("groschenCounter", "textColor", textColor)
+    self.UI.setAttribute(attributeID, "textColor", textColor)
+
+    -- handle cube animation
+    if counterType == "Hunger" or counterType == "Movement" then
+      animateTrackCube(counterType, val)
+    end
 
     updateSave()
 end
@@ -115,6 +160,19 @@ function modifyValue(mod, clickerColor)
   local oldVal = val
   updateVal(val + mod)
 
+  local counterType = getCounterType()
+  local broadcastTypes = {
+    ["Groschen"] = "Groschen",
+    ["Hunger"]   = "Hunger",
+    ["Movement"] = "Movement",
+    ["XP Gold"]  = "Universal Experience",
+    ["XP Red"]   = "Strength Experience",
+    ["XP Green"] = "Perception Experience",
+    ["XP Brown"] = "Dexterity Experience",
+    ["XP Blue"]  = "Speech Experience",
+  }
+  local broadcastType = broadcastTypes[counterType]
+
   if not pendingBroadcast and oldVal == val then return end
   if pendingBroadcast then
     Wait.stop(pendingBroadcast)
@@ -123,16 +181,18 @@ function modifyValue(mod, clickerColor)
   end
 
   pendingBroadcast = Wait.time(function()
+
     local change = val - broadcastStartVal
     if change ~= 0 then
       local playerStr = Global.call("getPlayerStr", self.getGMNotes())
       local action = change > 0 and "gained" or "lost"
-      local broadcastStr = string.format("%s has %s %d Groschen (%d > %d).",
-        playerStr, action, math.abs(change), broadcastStartVal, val)
+      local broadcastStr = string.format("%s has %s %d %s (%d > %d).",
+        playerStr, action, math.abs(change), broadcastType, broadcastStartVal, val)
       broadcastToAll(broadcastStr, "White")
     end
     pendingBroadcast = nil
     broadcastStartVal = nil
+
   end, 1)
 end
 
@@ -145,4 +205,40 @@ function setValue(newVal)
     broadcastStartVal = nil
   end
   updateVal(newVal)
+end
+
+
+function animateTrackCube(counterType, val)
+  -- handles animation of track cube markers per track and value
+
+  local playerColor = self.getGMNotes()
+
+  local rotCube = { 0.00, 180.00, 0.00 }
+  local posCharacterBoard = Global.getTable("posCharacterBoard")
+  local posTrack = counterType == "Hunger" and posCharacterBoard[playerColor]["Hunger"][val] or posCharacterBoard[playerColor]["Movement"][val+1]
+  local cubeName = counterType == "Hunger" and "Hunger Marker" or "Movement Point Marker"
+  local cube = getObjectbyNameAndNotes(cubeName, playerColor)
+  if cube == nil then return end
+
+  cube.setRotation(rotCube)
+  cube.setPositionSmooth(posTrack, false, true)
+
+end
+
+
+function getObjectbyNameAndNotes(objName, objNotes)
+
+  local returnObj = nil
+
+  if objName == nil or objNotes == nil then
+    return nil
+  end
+
+  for _, object in pairs(getObjects()) do
+    if object.getName() == objName and object.getGMNotes() == objNotes then
+      returnObj = object
+    end
+  end
+
+  return returnObj
 end

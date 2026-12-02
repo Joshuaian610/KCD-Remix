@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "Spawn Card S 01",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [

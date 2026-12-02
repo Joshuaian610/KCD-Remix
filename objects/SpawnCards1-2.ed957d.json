@@ -52,7 +52,7 @@
   "MeasureMovement": false,
   "Name": "Deck",
   "Nickname": "Spawn Cards 1-2",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tooltip": true,

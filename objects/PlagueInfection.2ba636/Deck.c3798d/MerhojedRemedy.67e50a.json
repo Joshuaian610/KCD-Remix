@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "Merhojed Remedy",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [],

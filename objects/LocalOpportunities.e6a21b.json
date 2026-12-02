@@ -54,7 +54,7 @@
   "MeasureMovement": false,
   "Name": "Deck",
   "Nickname": "Local Opportunities",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tooltip": true,

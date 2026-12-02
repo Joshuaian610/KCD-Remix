@@ -42,7 +42,6 @@
     "AnimalTiles.140544",
     "HerbTiles.eae1d4",
     "TimeBoard.3c0ce9",
-    "ScoreSheet.7f3834",
     "SunToken.1de4e6",
     "DayToken.27570e",
     "BoardCabinet.e2b080",
@@ -140,7 +139,6 @@
     "FromtheAshes.a142d2",
     "AtYourServiceMyLady.aca425",
     "NeuhofMassacre.8c3102",
-    "MapBoard.dc3a0d",
     "MoneyforOldRope.6b5410",
     "SoloHenry.c8c633",
     "BlockSquare.515c9f",
@@ -407,7 +405,13 @@
     "XPRedCounter.41142d",
     "XPRedCounter.c4fe7d",
     "ButtonTakeGoodCard.3d27fc",
-    "ButtonTakeBadCard.a95023"
+    "ButtonTakeBadCard.a95023",
+    "WoundTokens.29ae1f",
+    "TimeBoard.31984b",
+    "SunToken.091f94",
+    "DayToken.c1e2b4",
+    "MapBoard.dc3a0d",
+    "ScoreSheet.eda22b"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

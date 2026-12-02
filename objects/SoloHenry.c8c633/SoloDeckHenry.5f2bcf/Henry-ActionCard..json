@@ -32,7 +32,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "Henry - Action Card",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [

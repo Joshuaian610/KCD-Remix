@@ -213,28 +213,28 @@
       "normalized": "starttoken"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "RaubritterTile",
+      "normalized": "raubrittertile"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "BanditTile",
+      "normalized": "bandittile"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "CumanTile",
+      "normalized": "cumantile"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "TimeBoard",
+      "normalized": "timeboard"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SunToken",
+      "normalized": "suntoken"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "DayToken",
+      "normalized": "daytoken"
     },
     {
       "displayed": "",

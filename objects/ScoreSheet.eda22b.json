@@ -11,46 +11,46 @@
     "r": 1
   },
   "CustomImage": {
-    "CustomTile": {
+    "CustomToken": {
+      "MergeDistancePixels": 15,
       "Stackable": false,
-      "Stretch": true,
-      "Thickness": 0.1,
-      "Type": 0
+      "StandUp": false,
+      "Thickness": 0.2
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/12208730249502895970/FBD41B62EFE3D837DF01741EA2657222BD778AD1/",
+    "ImageSecondaryURL": "",
     "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/12208730249502895970/FBD41B62EFE3D837DF01741EA2657222BD778AD1/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "7f3834",
+  "GUID": "eda22b",
   "Grid": true,
   "GridProjection": false,
   "Hands": false,
   "HideWhenFaceDown": false,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
-  "Locked": false,
-  "LuaScript": "",
+  "Locked": true,
   "LuaScriptState": "",
+  "LuaScript_path": "ScoreSheet.eda22b.ttslua",
   "MeasureMovement": false,
-  "Name": "Custom_Tile",
+  "Name": "Custom_Token",
   "Nickname": "Score Sheet",
   "Snap": true,
   "Sticky": true,
-  "Tooltip": false,
+  "Tooltip": true,
   "Transform": {
-    "posX": 88.905,
-    "posY": 0.608,
-    "posZ": -5.027,
+    "posX": 88.99,
+    "posY": 0.708,
+    "posZ": -5.584,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 5,
+    "scaleX": 3.55,
     "scaleY": 1,
-    "scaleZ": 5
+    "scaleZ": 3.55
   },
   "Value": 0,
   "XmlUI": ""

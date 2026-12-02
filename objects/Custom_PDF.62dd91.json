@@ -11,7 +11,7 @@
     "r": 0.443
   },
   "CustomPDF": {
-    "PDFPage": 15,
+    "PDFPage": 0,
     "PDFPageOffset": 0,
     "PDFPassword": "",
     "PDFUrl": "https://steamusercontent-a.akamaihd.net/ugc/11705610991532356326/4DB1E33771EC2470E8C6E21B141850761CDABCD9/"
@@ -36,9 +36,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": -61.145,
-    "posY": 22.231,
-    "posZ": 67.608,
+    "posX": -71.911,
+    "posY": 21.874,
+    "posZ": 67.4,
     "rotX": 60,
     "rotY": 180,
     "rotZ": 0,

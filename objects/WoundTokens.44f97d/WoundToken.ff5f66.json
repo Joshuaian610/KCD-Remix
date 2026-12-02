@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Extra [b]defense[/b] to overcome.[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Concussion[/b][/i]:\r\nIn all Dexterity and Speech tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "ff5f66",
@@ -46,9 +46,9 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 47.712,
-    "posY": 7.628,
-    "posZ": -15.747,
+    "posX": 47.75,
+    "posY": 0.769,
+    "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,

@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Immediately take [b]dirt[/b].[/i]\n\nHit Lands: [b]Chest[/b]\n\n[b][i]Internal Injury[/b][/i]:\r\nAt the end of your night turn, and whenever you take a face-up wound tile, take one minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "7f3638",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 2.535,
+    "posY": 0.774,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

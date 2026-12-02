@@ -49,6 +49,9 @@
   "Nickname": "Pad Day Noon",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "nonInteractive"
+  ],
   "Tooltip": false,
   "Transform": {
     "posX": 54.455,

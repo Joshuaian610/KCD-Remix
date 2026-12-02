@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Chest[/b]\n\n[b][i]Internal Injury[/b][/i]:\r\nAt the end of your night turn, and whenever you take a face-up wound tile, take one minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "ac56b5",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.777,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

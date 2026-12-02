@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Extra [b]defense[/b] to overcome.[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Broken Jaw[/b][/i]:\r\nWhenever you gain on the Hunger Track, spend 1 Movement Point for each.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "49e3c6",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 4.999,
+    "posY": 0.779,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

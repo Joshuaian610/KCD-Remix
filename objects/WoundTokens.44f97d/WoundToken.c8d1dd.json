@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Immediately take [b]dirt[/b].[/i]\n\nHit Lands: [b]Weapon[/b]\n\n[b][i]Broken Wrist[/b][/i]:\r\nEach depicted action costs you an extra 1 Movement Point.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "c8d1dd",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.774,
+    "posY": 0.779,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

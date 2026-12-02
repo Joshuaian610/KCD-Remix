@@ -6,7 +6,7 @@ require("PlayerArea")
 
 function onLoad()
 
-  local makeNonInteractive = true
+  local makeNonInteractive = false
 
   for _, object in pairs(getObjects()) do
 
@@ -226,6 +226,16 @@ function onObjectSpawn(obj)
   if obj.hasTag("HorseTile") then
     obj.addContextMenuItem("Return Card", returnToDeck)
   end
+
+   -- take good card button
+   if obj.getName() == "Button Take Good Card" then
+    initButtonTakeGoodCard(obj)
+   end
+
+   -- take bad card button
+   if obj.getName() == "Button Take Bad Card" then
+    initButtonTakeBadCard(obj)
+   end
 end
 
 

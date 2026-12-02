@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Player Choice[/b]\n\n[b][i]Bleeding[/b][/i]:\r\nEvery time you play a card for its bottom effect, take one minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "f4faf2",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.764,
+    "posY": 0.775,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

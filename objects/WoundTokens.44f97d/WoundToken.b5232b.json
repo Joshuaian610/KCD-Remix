@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Immediately take [b]dirt[/b].[/i]\n\nHit Lands: [b]Legs[/b]\n\n[b][i]Broken Leg[/b][/i]:\r\n-2 Move penalty. It's a negative Movement bonus.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "b5232b",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.783,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

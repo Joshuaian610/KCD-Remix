@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Weapon[/b]\n\n[b][i]Broken Wrist[/b][/i]:\r\nEach depicted action costs you an extra 1 Movement Point.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "0fd373",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.776,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

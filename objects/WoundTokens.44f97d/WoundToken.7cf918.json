@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i][b]Can't be blocked[/b] by Shields.[/i]\n\nHit Lands: [b]Legs[/b]\n\n[b][i]Broken Leg[/b][/i]:\r\n-2 Move penalty. It's a negative Movement bonus.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "7cf918",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.775,
+    "posY": 0.78,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

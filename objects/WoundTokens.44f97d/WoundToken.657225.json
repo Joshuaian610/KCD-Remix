@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Weapon[/b]\n\n[b][i]Broken Arm[/b][/i]:\r\nIn all Strength and Perception tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "657225",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.775,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

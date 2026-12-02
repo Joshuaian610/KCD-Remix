@@ -93,6 +93,48 @@ function initButtonRefreshCards(buttonObj)
 end
 
 
+function initButtonTakeGoodCard(buttonObj)
+
+  buttonObj.clearButtons()
+
+  buttonObj.createButton({
+    click_function = "takeGoodCard",
+    function_owner = self,
+    label          = "",
+    position       = { 0.00, 0.41, 0.00 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1500,
+    height         = 530,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2, 2, 2 },
+    tooltip        = "Left Click to Take Good Card to Discard.\n\nRight Click to take Good Card to Hand."
+  })
+
+end
+
+
+function initButtonTakeBadCard(buttonObj)
+
+  buttonObj.clearButtons()
+
+  buttonObj.createButton({
+    click_function = "takeBadCard",
+    function_owner = self,
+    label          = "",
+    position       = { 0.00, 0.41, 0.00 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 1500,
+    height         = 530,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 2, 2, 2 },
+    tooltip        = "Left Click to Take Bad Card to Discard.\n\nRight Click to take Bad Card to Hand."
+  })
+
+end
+
+
 function initButtonsCardStand(buttonObj)
   -- take buttons on advanced skills card stand
   buttonObj.clearButtons()
@@ -1121,4 +1163,54 @@ function takeShopCard(clickerColor, cardSlotIndex, cardType)
   if card ~= nil then
     placeObject(card, rotFaceup, posPlacement, true, false)
   end
+end
+
+
+function takeGoodCard(buttonObj, clickerColor, altClick)
+  -- handles take of good card to player discard or hand
+
+  local posCard = altClick == false and posPlayerDiscard[clickerColor] or posCharacterBoard[clickerColor]["Handzone"]
+  local rotFaceup = { 0.00, 180.00, 0.00 }
+  local posDeck = { 36.75, 0.88, -15.77 }
+
+  local takeCard
+  local deck = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
+
+  if deck == nil then
+    takeCard = getObjectbyXandZ("Card", posDeck[1], posDeck[3])
+  else
+    takeCard = deck.takeObject()
+  end
+  if takeCard == nil then return end
+
+  placeObject(takeCard, rotFaceup, posCard, true, false)
+
+  local playerStr = getPlayerStr(clickerColor)
+  local takeBroadcastStr = string.format("%s has Taken [%s]Good Card[-] to %s: %s", playerStr, Color.fromString("Yellow"):toHex(), altClick and "Hand" or "Discard", takeCard.getName())
+  broadcastToAll(takeBroadcastStr, "White")
+end
+
+
+function takeBadCard(buttonObj, clickerColor, altClick)
+  -- handles take of bad card to player discard or hand
+
+  local posCard = altClick == false and posPlayerDiscard[clickerColor] or posCharacterBoard[clickerColor]["Handzone"]
+  local rotFaceup = { 0.00, 180.00, 0.00 }
+  local posDeck = { 42.25, 0.88, -15.77 }
+
+  local takeCard
+  local deck = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
+
+  if deck == nil then
+    takeCard = getObjectbyXandZ("Card", posDeck[1], posDeck[3])
+  else
+    takeCard = deck.takeObject()
+  end
+  if takeCard == nil then return end
+
+  placeObject(takeCard, rotFaceup, posCard, true, false)
+
+  local playerStr = getPlayerStr(clickerColor)
+  local takeBroadcastStr = string.format("%s has Taken [%s]Bad Card[-] to %s: %s", playerStr, Color.fromString("Grey"):toHex(), altClick and "Hand" or "Discard", takeCard.getName())
+  broadcastToAll(takeBroadcastStr, "White")
 end

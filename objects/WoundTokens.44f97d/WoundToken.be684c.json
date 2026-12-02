@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Extra [b]defense[/b] to overcome.[/i]\n\nHit Lands: [b]Chest[/b]\n\n[b][i]Broken Ribs[/b][/i]:\r\nWhen taking this wound, flip it face down, and take one more minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "be684c",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.769,
+    "posY": 0.775,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

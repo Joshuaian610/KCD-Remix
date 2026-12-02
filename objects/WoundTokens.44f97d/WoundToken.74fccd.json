@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Concussion[/b][/i]:\r\nIn all Dexterity and Speech tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "74fccd",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.782,
+    "posY": 0.769,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

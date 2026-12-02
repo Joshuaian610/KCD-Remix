@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Broken Jaw[/b][/i]:\r\nWhenever you gain on the Hunger Track, spend 1 Movement Point for each.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "1b31ce",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.776,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

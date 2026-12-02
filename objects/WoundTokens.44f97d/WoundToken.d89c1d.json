@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Extra [b]defense[/b] to overcome.[/i]\n\nHit Lands: [b]Legs[/b]\n\n[b][i]Infected Cut[/b][/i]:\r\nEvery time you take dirt, also take one minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "d89c1d",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.769,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

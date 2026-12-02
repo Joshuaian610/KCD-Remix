@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i][b]Can't be blocked[/b] by Shields.[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Concussion[/b][/i]:\r\nIn all Dexterity and Speech tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "92989b",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.776,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

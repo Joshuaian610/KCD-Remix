@@ -4,15 +4,6 @@
     "y": 0,
     "z": 0
   },
-  "AttachedSnapPoints": [
-    {
-      "Position": {
-        "x": -0.011,
-        "y": 0.3,
-        "z": 0
-      }
-    }
-  ],
   "Autoraise": true,
   "ColorDiffuse": {
     "b": 0.62004,
@@ -49,6 +40,9 @@
   "Nickname": "Pad Day Morning",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "nonInteractive"
+  ],
   "Tooltip": false,
   "Transform": {
     "posX": 46.074,

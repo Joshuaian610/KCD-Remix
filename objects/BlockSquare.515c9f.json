@@ -28,6 +28,9 @@
   "Nickname": "",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "nonInteractive"
+  ],
   "Tooltip": true,
   "Transform": {
     "posX": 46.534,

@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Extra [b]defense[/b] to overcome.[/i]\n\nHit Lands: [b]Weapon[/b]\n\n[b][i]Broken Arm[/b][/i]:\r\nIn all Strength and Perception tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "377403",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.768,
+    "posY": 0.766,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

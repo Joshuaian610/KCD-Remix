@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i][b]Can't be blocked[/b] by Shields.[/i]\n\nHit Lands: [b]Player Choice[/b]\n\n[b][i]Bleeding[/b][/i]:\r\nEvery time you play a card for its bottom effect, take one minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "3cd3d2",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.778,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

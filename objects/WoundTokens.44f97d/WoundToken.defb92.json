@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Immediately take [b]dirt[/b].[/i]\n\nHit Lands: [b]Chest[/b]\n\n[b][i]Broken Ribs[/b][/i]:\r\nWhen taking this wound, flip it face down, and take one more minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "defb92",
@@ -46,12 +46,12 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 47.75,
-    "posY": 0.773,
-    "posZ": -15.759,
+    "posX": 47.747,
+    "posY": 0.925,
+    "posZ": -15.761,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 185,
     "scaleX": 0.8,
     "scaleY": 1,
     "scaleZ": 0.8

@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Player Choice[/b]\n\n[b][i]High Fever[/b][/i]:\r\nIn all tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "f6b19f",
@@ -46,12 +46,12 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 47.75,
-    "posY": 0.763,
-    "posZ": -15.759,
+    "posX": 47.519,
+    "posY": 1.333,
+    "posZ": -15.974,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 161,
     "scaleX": 0.8,
     "scaleY": 1,
     "scaleZ": 0.8

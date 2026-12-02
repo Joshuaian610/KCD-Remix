@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i][b]Can't be blocked[/b] by Shields.[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Broken Jaw[/b][/i]:\r\nWhenever you gain on the Hunger Track, spend 1 Movement Point for each.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "7f6629",
@@ -46,9 +46,9 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 47.712,
-    "posY": 2.819,
-    "posZ": -15.747,
+    "posX": 47.75,
+    "posY": 0.775,
+    "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,

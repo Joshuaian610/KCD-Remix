@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i][b]Can't be blocked[/b] by Shields.[/i]\n\nHit Lands: [b]Legs[/b]\n\n[b][i]Infected Cut[/b][/i]:\r\nEvery time you take dirt, also take one minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "6802ac",
@@ -47,11 +47,11 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.805,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 181,
     "scaleX": 0.8,
     "scaleY": 1,
     "scaleZ": 0.8

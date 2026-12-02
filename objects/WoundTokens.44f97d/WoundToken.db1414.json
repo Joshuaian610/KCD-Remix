@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Immediately take [b]dirt[/b].[/i]\n\nHit Lands: [b]Head[/b]\n\n[b][i]Concussion[/b][/i]:\r\nIn all Dexterity and Speech tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "db1414",
@@ -46,12 +46,12 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 47.75,
-    "posY": 0.764,
-    "posZ": -15.759,
+    "posX": 47.747,
+    "posY": 0.801,
+    "posZ": -15.758,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 181,
     "scaleX": 0.8,
     "scaleY": 1,
     "scaleZ": 0.8

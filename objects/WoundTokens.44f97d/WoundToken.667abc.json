@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Extra [b]defense[/b] to overcome.[/i]\n\nHit Lands: [b]Player Choice[/b]\n\n[b][i]High Fever[/b][/i]:\r\nIn all tests, cancel one success.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "667abc",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.763,
+    "posY": 0.769,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

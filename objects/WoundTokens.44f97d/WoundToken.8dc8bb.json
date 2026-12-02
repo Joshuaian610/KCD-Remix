@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Legs[/b]\n\n[b][i]Broken Leg[/b][/i]:\r\n-2 Move penalty. It's a negative Movement bonus.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "8dc8bb",
@@ -46,9 +46,9 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 47.694,
-    "posY": 3.994,
-    "posZ": -15.742,
+    "posX": 47.75,
+    "posY": 0.781,
+    "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,

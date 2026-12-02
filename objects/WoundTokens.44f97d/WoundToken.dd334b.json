@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i]Add a second [b]chained[/b] hit.[/i]\n\nHit Lands: [b]Chest[/b]\n\n[b][i]Broken Ribs[/b][/i]:\r\nWhen taking this wound, flip it face down, and take one more minor injury.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "dd334b",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 2.489,
+    "posY": 0.779,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

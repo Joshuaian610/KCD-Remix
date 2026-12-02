@@ -22,7 +22,7 @@
       "UniqueBack": false
     }
   },
-  "Description": "",
+  "Description": "[i][b]Can't be blocked[/b] by Shields.[/i]\n\nHit Lands: [b]Weapon[/b]\n\n[b][i]Broken Wrist[/b][/i]:\r\nEach depicted action costs you an extra 1 Movement Point.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "144144",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 47.75,
-    "posY": 0.764,
+    "posY": 0.775,
     "posZ": -15.759,
     "rotX": 0,
     "rotY": 180,

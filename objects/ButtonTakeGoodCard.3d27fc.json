@@ -6,51 +6,54 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 1,
-    "g": 1,
-    "r": 1
+    "b": 0.172,
+    "g": 0.898,
+    "r": 0.905
   },
   "CustomImage": {
     "CustomTile": {
       "Stackable": false,
       "Stretch": true,
-      "Thickness": 0.1,
-      "Type": 0
+      "Thickness": 0.3962546,
+      "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/12208730249502895970/FBD41B62EFE3D837DF01741EA2657222BD778AD1/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/12208730249502895970/FBD41B62EFE3D837DF01741EA2657222BD778AD1/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/14472291804412501792/5D67513CA4CF7D0BE718DDE0725506D28263270A/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/14472291804412501792/5D67513CA4CF7D0BE718DDE0725506D28263270A/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "7f3834",
+  "GUID": "3d27fc",
   "Grid": true,
   "GridProjection": false,
   "Hands": false,
   "HideWhenFaceDown": false,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
-  "Locked": false,
+  "Locked": true,
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
-  "Nickname": "",
+  "Nickname": "Button Take Good Card",
   "Snap": true,
   "Sticky": true,
-  "Tooltip": true,
+  "Tags": [
+    "nonInteractive"
+  ],
+  "Tooltip": false,
   "Transform": {
-    "posX": 88.905,
+    "posX": 36.75,
     "posY": 0.608,
-    "posZ": -5.027,
+    "posZ": -20,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 5,
+    "scaleX": 0.33,
     "scaleY": 1,
-    "scaleZ": 5
+    "scaleZ": 0.33
   },
   "Value": 0,
   "XmlUI": ""

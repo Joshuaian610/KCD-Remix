@@ -1031,6 +1031,12 @@ function selectCharacter(clickerColor, _, object)
   local posCharacter = posCharacterBoard[clickerColor]["Character"]
   placeObject(characterCard, rotFaceup, posCharacter, false, true)
 
+  -- place character figure to start space
+  local figureObj = getObjectbyNameAndNotes("Figure", clickerColor)
+  local rotObj = { 0.00, 180.00, 0.00 }
+  local posObj = characterStatistics[cardName]["posFigure"]
+  placeObject(figureObj, rotObj, posObj, true, false)
+
   -- broadcast
   local broadcastStr = string.format("%s has selected Character: %s", clickerStr, cardName)
   broadcastToAll(broadcastStr, "White")

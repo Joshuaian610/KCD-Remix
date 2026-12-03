@@ -17,10 +17,10 @@ posPlayerDiscard = {
 
 
 posPlayerRefreshReturn = {
-  ["Green"]  = { -68.24, 1.00, -23.75 },
-  ["Blue"]   = { -18.24, 1.00, -23.75 },
-  ["Brown"]  = { 31.80, 1.00, -23.75 },
-  ["Orange"] = { 81.77, 1.00, -23.75 },
+  ["Green"]  = { -73.52, 1.25, -22.08 },
+  ["Blue"]   = { -23.52, 1.25, -22.08 },
+  ["Brown"]  = { 26.52, 1.25, -22.08 },
+  ["Orange"] = { 76.48, 0.94, -22.08 },
 }
 
 
@@ -844,7 +844,7 @@ characterStatistics = {
     ["GoldXP"]      = 1,
     ["Hunger"]      = 13,
     ["Movement"]    = 5,
-    ["posFigure"]   = {-8.10, 0.81, -0.57},
+    ["posFigure"]   = { -8.10, 0.81, -0.57 },
   },
   ["Marianna / Pavel – A Street Urchin"] = {
     ["firstPlayer"] = 4,

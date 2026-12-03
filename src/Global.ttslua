@@ -236,6 +236,11 @@ function onObjectSpawn(obj)
    if obj.getName() == "Button Take Bad Card" then
     initButtonTakeBadCard(obj)
    end
+
+   -- stolen/guard tile return context menu
+   if obj.getName() == "Stolen" then
+    obj.addContextMenuItem("Remove Item", removeItem)
+   end
 end
 
 

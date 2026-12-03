@@ -22,7 +22,7 @@
     "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/12208730249502895970/FBD41B62EFE3D837DF01741EA2657222BD778AD1/",
     "WidthScale": 0
   },
-  "Description": "",
+  "Description": "Left Click the - or + Counter buttons to add or subtract by 1.\n\nRight Click the - or + Counter buttons to add or subtract by 0.5.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "eda22b",

@@ -38,6 +38,9 @@
   "Nickname": "Movement Point Marker",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "PlayerCube"
+  ],
   "Tooltip": false,
   "Transform": {
     "posX": -3.443,

@@ -38,13 +38,16 @@
   "Nickname": "Movement Point Marker",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "PlayerCube"
+  ],
   "Tooltip": false,
   "Transform": {
-    "posX": -53.44,
+    "posX": -53.443,
     "posY": 1.383,
-    "posZ": -41.47,
+    "posZ": -41.474,
     "rotX": 0,
-    "rotY": 180,
+    "rotY": 0,
     "rotZ": 0,
     "scaleX": 1.2,
     "scaleY": 0.75,

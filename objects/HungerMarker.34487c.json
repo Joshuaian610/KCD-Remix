@@ -38,6 +38,9 @@
   "Nickname": "Hunger Marker",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "PlayerCube"
+  ],
   "Tooltip": false,
   "Transform": {
     "posX": -14.1,

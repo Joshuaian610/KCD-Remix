@@ -38,13 +38,16 @@
   "Nickname": "Hunger Marker",
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "PlayerCube"
+  ],
   "Tooltip": false,
   "Transform": {
-    "posX": -64.1,
+    "posX": -64.095,
     "posY": 1.383,
-    "posZ": -27.91,
+    "posZ": -27.914,
     "rotX": 0,
-    "rotY": 180,
+    "rotY": 0,
     "rotZ": 0,
     "scaleX": 1.2,
     "scaleY": 0.75,

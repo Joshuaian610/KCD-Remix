@@ -129,7 +129,6 @@
     "FocusTile.f618b1",
     "FocusTile.8b57d9",
     "FocusTile.9d7e5c",
-    "TheCumanMenace.b58388",
     "BoardCabinet.2fa11f",
     "ScatteredLives.bf4938",
     "MiraclesWhileYouWait.821970",
@@ -411,7 +410,8 @@
     "Deck.87e289",
     "Deck.9c6c59",
     "Deck.42a4dd",
-    "ButtonSetupGame.5d8d74"
+    "ButtonSetupGame.5d8d74",
+    "TheCumanMenace.b58388"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

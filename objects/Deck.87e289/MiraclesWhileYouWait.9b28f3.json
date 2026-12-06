@@ -38,7 +38,7 @@
   "MeasureMovement": false,
   "Name": "Card",
   "Nickname": "Miracles While You Wait",
-  "SidewaysCard": true,
+  "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [

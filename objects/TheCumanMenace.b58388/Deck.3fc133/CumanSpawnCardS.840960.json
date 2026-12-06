@@ -5,44 +5,30 @@
     "z": 0
   },
   "Autoraise": true,
+  "CardID": 3092000,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
-  "ContainedObjects_order": [
-    "CumanSpawnCard4.648bca",
-    "CumanSpawnCard3.5f666f",
-    "CumanSpawnCard2.1e38c4",
-    "CumanSpawnCard1.5102c2",
-    "CumanSpawnCardS.840960"
-  ],
-  "ContainedObjects_path": "Deck.786c3b",
   "CustomDeck": {
-    "7012": {
+    "30920": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18155527083931925495/0D90FAA98556E574E3EF122AD01B96BB6F2C0D5B/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15516033493062055339/95009F8DDFB08F0C8FEEC5FC5BB5A07441548C89/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13701869927533556700/653E4E6B2FB405501552366A3F676165F90DC359/",
       "NumHeight": 4,
       "NumWidth": 5,
       "Type": 0,
       "UniqueBack": true
     }
   },
-  "DeckIDs": [
-    701204,
-    701203,
-    701202,
-    701201,
-    701200
-  ],
-  "Description": "",
+  "Description": "Part of 'The Cuman Menace' scenario",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "786c3b",
+  "GUID": "840960",
   "Grid": true,
   "GridProjection": false,
-  "Hands": false,
+  "Hands": true,
   "HideWhenFaceDown": true,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
@@ -50,19 +36,23 @@
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
-  "Name": "Deck",
-  "Nickname": "",
+  "Name": "Card",
+  "Nickname": "Cuman Spawn Card S",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "SpawnCard",
+    "SpawnCardCuman"
+  ],
   "Tooltip": true,
   "Transform": {
-    "posX": 40.865,
-    "posY": 0.758,
+    "posX": 40.864,
+    "posY": 0.879,
     "posZ": 18.946,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 0,
+    "rotZ": 359,
     "scaleX": 2.21,
     "scaleY": 1,
     "scaleZ": 2.21

@@ -337,180 +337,180 @@
       "normalized": "troughlidplaced"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SpawnCard",
+      "normalized": "spawncard"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SpawnCard_S",
+      "normalized": "spawncard_s"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "AnimalBox",
+      "normalized": "animalbox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EnemyBox",
+      "normalized": "enemybox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EnemyBox_bandit",
+      "normalized": "enemybox_bandit"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EnemyBox_cuman",
+      "normalized": "enemybox_cuman"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "EnemyBox_raubritter",
+      "normalized": "enemybox_raubritter"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "HerbBox",
+      "normalized": "herbbox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "GuardTokenBox",
+      "normalized": "guardtokenbox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StartingPlayerToken",
+      "normalized": "startingplayertoken"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerBowl",
+      "normalized": "flowerbowl"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerBowl_White",
+      "normalized": "flowerbowl_white"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerBowl_Orange",
+      "normalized": "flowerbowl_orange"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerBowl_Yellow",
+      "normalized": "flowerbowl_yellow"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerBowl_Red",
+      "normalized": "flowerbowl_red"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "FlowerBowl_Blue",
+      "normalized": "flowerbowl_blue"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "ShieldBowl",
+      "normalized": "shieldbowl"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox",
+      "normalized": "smallbox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_Lids",
+      "normalized": "smallbox_lids"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_Refresh",
+      "normalized": "smallbox_refresh"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_Entrances",
+      "normalized": "smallbox_entrances"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_Portraits",
+      "normalized": "smallbox_portraits"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_GuardTracks",
+      "normalized": "smallbox_guardtracks"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_Trainers",
+      "normalized": "smallbox_trainers"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_LocalOpp",
+      "normalized": "smallbox_localopp"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StoryCardBox",
+      "normalized": "storycardbox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "CardStandBoard",
+      "normalized": "cardstandboard"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_Spawn",
+      "normalized": "smallbox_spawn"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "CardStandDisplay",
+      "normalized": "cardstanddisplay"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "CoinBowl",
+      "normalized": "coinbowl"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StoryBox",
+      "normalized": "storybox"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StoryBox_Service",
+      "normalized": "storybox_service"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StoryBox_Scattered",
+      "normalized": "storybox_scattered"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "Set15Card",
+      "normalized": "set15card"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SetupController",
+      "normalized": "setupcontroller"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_BasicSkills",
+      "normalized": "smallbox_basicskills"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SmallBox_CharCards",
+      "normalized": "smallbox_charcards"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StoryBox_Neuhof",
+      "normalized": "storybox_neuhof"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "StoryBox_Cuman",
+      "normalized": "storybox_cuman"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "TrayGrid",
+      "normalized": "traygrid"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "TrayGrid_Middle",
+      "normalized": "traygrid_middle"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "Story_Cuman",
+      "normalized": "story_cuman"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SpawnDeckCuman",
+      "normalized": "spawndeckcuman"
     },
     {
-      "displayed": "",
-      "normalized": ""
+      "displayed": "SpawnCardCuman",
+      "normalized": "spawncardcuman"
     },
     {
       "displayed": "",

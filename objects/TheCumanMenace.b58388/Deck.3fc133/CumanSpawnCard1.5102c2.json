@@ -5,17 +5,17 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 701200,
+  "CardID": 3092001,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
   "CustomDeck": {
-    "7012": {
+    "30920": {
       "BackIsHidden": true,
       "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/18155527083931925495/0D90FAA98556E574E3EF122AD01B96BB6F2C0D5B/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/15516033493062055339/95009F8DDFB08F0C8FEEC5FC5BB5A07441548C89/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/13701869927533556700/653E4E6B2FB405501552366A3F676165F90DC359/",
       "NumHeight": 4,
       "NumWidth": 5,
       "Type": 0,
@@ -25,7 +25,7 @@
   "Description": "Part of 'The Cuman Menace' scenario",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "840960",
+  "GUID": "5102c2",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,15 +37,19 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "Cuman Spawn Card S",
+  "Nickname": "Cuman Spawn Card 1",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
+  "Tags": [
+    "SpawnCard",
+    "SpawnCardCuman"
+  ],
   "Tooltip": true,
   "Transform": {
-    "posX": -88.221,
-    "posY": 0.717,
-    "posZ": 42.469,
+    "posX": 40.864,
+    "posY": 0.814,
+    "posZ": 18.946,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

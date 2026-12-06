@@ -15,8 +15,8 @@
   },
   "ContainedObjects_order": [
     "BlockSquare.275570",
-    "BanditsDie.b7f6d1",
-    "TheBanditArmyII.cc3428"
+    "TheBanditArmyII.cc3428",
+    "BanditsDie.b7f6d1"
   ],
   "ContainedObjects_path": "CardII.749dfd",
   "CustomMesh": {

@@ -311,7 +311,6 @@
     "ButtonRefreshHerbs.09a0ac",
     "ButtonRefreshCards.dc4780",
     "ButtonRefreshShop.b51a0e",
-    "ButtonSetupGame.5d8d74",
     "ItemMarketCards.325d48",
     "ItemBowCards.5a39b1",
     "HorseTiles.6c6f42",
@@ -408,7 +407,11 @@
     "ButtonTakeBadCard.a95023",
     "DayToken.c1e2b4",
     "MapBoard.dc3a0d",
-    "ScoreSheet.eda22b"
+    "ScoreSheet.eda22b",
+    "Deck.87e289",
+    "Deck.9c6c59",
+    "Deck.42a4dd",
+    "ButtonSetupGame.5d8d74"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

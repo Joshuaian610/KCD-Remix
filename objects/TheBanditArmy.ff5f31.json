@@ -14,9 +14,9 @@
     "r": 1
   },
   "ContainedObjects_order": [
+    "BlockSquare.c9f75c",
     "TheBanditArmyI.39e9c7",
-    "CardII.749dfd",
-    "BlockSquare.c9f75c"
+    "CardII.749dfd"
   ],
   "ContainedObjects_path": "TheBanditArmy.ff5f31",
   "CustomMesh": {
@@ -39,7 +39,7 @@
   "HideWhenFaceDown": false,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
-  "Locked": true,
+  "Locked": false,
   "LuaScriptState_path": "TheBanditArmy.ff5f31.luascriptstate",
   "LuaScript_path": "TheBanditArmy.ff5f31.ttslua",
   "MaterialIndex": -1,
@@ -52,9 +52,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 88.987,
+    "posX": 88.99,
     "posY": 0.608,
-    "posZ": 11.085,
+    "posZ": 11.09,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

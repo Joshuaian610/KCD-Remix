@@ -46,12 +46,12 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": -29.585,
-    "posY": 4.211,
-    "posZ": -70,
+    "posX": 72.334,
+    "posY": 0.884,
+    "posZ": 14.091,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 0,
+    "rotZ": 180,
     "scaleX": 2.4,
     "scaleY": 1,
     "scaleZ": 2.4

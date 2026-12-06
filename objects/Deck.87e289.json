@@ -1,0 +1,75 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "LocalOpportunity.653803",
+    "PlagueInfection.20d81b",
+    "TheBanditArmy.672f4a",
+    "MiraclesWhileYouWait.9b28f3"
+  ],
+  "ContainedObjects_path": "Deck.87e289",
+  "CustomDeck": {
+    "7004": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15255869776115153731/CF3D9BCF82882781713160E5B51355EDA65E726D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18160954518482051694/8D77930CF19A4CB394EE52C25FC302C333694B6C/",
+      "NumHeight": 4,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    700411,
+    700410,
+    700408,
+    700409
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "87e289",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "",
+  "SidewaysCard": true,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "Set11Card",
+    "Storyline",
+    "Storyline_Sasau"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 83.56,
+    "posY": 1.737,
+    "posZ": 47.011,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 2.27,
+    "scaleY": 1,
+    "scaleZ": 2.27
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

@@ -110,7 +110,7 @@ function initButtonRefreshMap(buttonObj)
     color          = { 1, 1, 1, 0 },
     hover_color    = { 1, 1, 1, 0.4 },
     scale          = { 4, 4, 4 },
-    tooltip        = "Click to refill any currently empty Animal/Herb spaces on the board, flip any face down Trainers or Town Encounters, and clean dirt from troughs."
+    tooltip        = "Click to refill any currently empty Animal/Herb spaces on the board, flip any face down Trainers or Town Encounters, and clean dirt from troughs.\n\nUsed most often during Pre-Dawn steps."
   })
 end
 
@@ -1221,4 +1221,25 @@ function takeBadCard(buttonObj, clickerColor, altClick)
   local playerStr = getPlayerStr(clickerColor)
   local takeBroadcastStr = string.format("%s has Taken [%s]Bad Card[-] to %s: %s", playerStr, Color.fromString("Grey"):toHex(), altClick and "Hand" or "Discard", takeCard.getName())
   broadcastToAll(takeBroadcastStr, "White")
+end
+
+
+function setStoryPDF(storyBagName)
+  -- called from story memory bags, handles setting story PDF to selected story page
+
+  local storyPages = {
+    ["The Cuman Menace"]         = 3,
+    ["At Your Service, My Lady"] = 9,
+    ["From the Ashes"]           = 11,
+    ["Siege of Talmberg"]        = 15,
+    ["Neuhof Massacre"]          = 19,
+    ["Money for Old Rope"]       = 23,
+    ["Scattered Lives"]          = 27,
+    ["Plague Infection"]         = 31,
+    ["The Bandit Army"]          = 33,
+    ["Miracles While You Wait"]  = 37,
+  }
+  local storyPage = storyPages[storyBagName]
+  getObjectbyName("Storybook").Book.setPage(storyPage)
+
 end

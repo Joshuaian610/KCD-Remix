@@ -225,6 +225,7 @@ function buttonClick_place()
     end
 
     broadcastToAll("Objects Placed", {1,1,1})
+    Global.call("setStoryPDF", self.getName())
 end
 
 

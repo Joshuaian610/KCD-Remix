@@ -16,45 +16,6 @@ function initButtonSetupGame(buttonObj)
   })
 end
 
-
-function initButtonRefreshHerbs(buttonObj)
-  buttonObj.clearButtons()
-
-  buttonObj.createButton({
-    click_function = "doRefreshTiles",
-    function_owner = self,
-    label          = "",
-    position       = { 0.00, 1.01, 0.00 },
-    rotation       = { 0.00, 180.00, 0.00 },
-    width          = 995,
-    height         = 265,
-    color          = { 1, 1, 1, 0 },
-    hover_color    = { 1, 1, 1, 0.4 },
-    scale          = { 4, 4, 4 },
-    tooltip        = "Click to refill any currently empty Herb spaces on the board."
-  })
-end
-
-
-function initButtonRefreshAnimals(buttonObj)
-  buttonObj.clearButtons()
-
-  buttonObj.createButton({
-    click_function = "doRefreshTiles",
-    function_owner = self,
-    label          = "",
-    position       = { 0.00, 1.01, 0.00 },
-    rotation       = { 0.00, 180.00, 0.00 },
-    width          = 995,
-    height         = 265,
-    color          = { 1, 1, 1, 0 },
-    hover_color    = { 1, 1, 1, 0.4 },
-    scale          = { 4, 4, 4 },
-    tooltip        = "Click to refill any currently empty Animal spaces on the board."
-  })
-end
-
-
 function initButtonRefreshShop(buttonObj)
   buttonObj.clearButtons()
 
@@ -132,6 +93,25 @@ function initButtonTakeBadCard(buttonObj)
     tooltip        = "Left Click to Take Bad Card to Discard.\n\nRight Click to take Bad Card to Hand."
   })
 
+end
+
+
+function initButtonRefreshMap(buttonObj)
+  buttonObj.clearButtons()
+
+  buttonObj.createButton({
+    click_function = "refreshMap",
+    function_owner = self,
+    label          = "",
+    position       = { -0.015, 0.41, 0.00 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 995,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 4, 4, 4 },
+    tooltip        = "Click to refill any currently empty Animal/Herb spaces on the board, flip any face down Trainers or Town Encounters, and clean dirt from troughs."
+  })
 end
 
 
@@ -619,6 +599,34 @@ function refreshTiles(_, _, obj)
       placeObject(tile, rotFaceup, pos, true, false)
     end
   end
+end
+
+
+function refreshMap()
+  -- handles menial map board refresh tasks:
+  -- clear dirt from troughs, flip trainers & town encounters, and refresh animal/herb tiles
+
+  -- clear dirt via positional check below -2.50 Z axis
+  for _, object in pairs(getObjects()) do
+    if object.getName() == "Dirt Token" then
+      local posDirt = object.getPosition()
+      if posDirt[3] > -2.50 then
+        object.destruct()
+      end
+    end
+  end
+
+  -- flip trainers & town encounters faceup
+  for _, object in pairs(getObjects()) do
+    if (object.hasTag("Trainer") or object.hasTag("TownEntrance")) and object.is_face_down then
+      object.flip()
+    end
+  end
+
+  -- refresh herb & animal tiles
+  doRefreshTiles(getObjectbyName("Herb Tiles"))
+  doRefreshTiles(getObjectbyName("Animal Tiles"))
+
 end
 
 

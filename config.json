@@ -306,8 +306,6 @@
     "Log.5f193c",
     "Log.6e3298",
     "Log.b7fa64",
-    "ButtonRefreshAnimals.339cb9",
-    "ButtonRefreshHerbs.09a0ac",
     "ButtonRefreshCards.dc4780",
     "ButtonRefreshShop.b51a0e",
     "ItemMarketCards.325d48",
@@ -411,7 +409,8 @@
     "Deck.9c6c59",
     "Deck.42a4dd",
     "ButtonSetupGame.5d8d74",
-    "TheCumanMenace.b58388"
+    "TheCumanMenace.b58388",
+    "ButtonRefreshMap.bd9986"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

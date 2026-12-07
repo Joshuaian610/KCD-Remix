@@ -121,17 +121,6 @@ function onObjectSpawn(obj)
 
   end, 0.5)
 
-  -- refresh herb context menu on herb, animal tile bags
-  if obj.getName() == "Herb Tiles" or obj.getName() == "Animal Tiles" then
-    obj.addContextMenuItem("Refresh Tiles", refreshTiles)
-  end
-  if obj.getName() == "Button Refresh Herbs" then
-    initButtonRefreshHerbs(obj)
-  end
-  if obj.getName() == "Button Refresh Animals" then
-    initButtonRefreshAnimals(obj)
-  end
-
   -- refresh advanced cards context menu/button on card stand
   if obj.getName() == "Card Stand" then
     obj.addContextMenuItem("Refresh Cards", refreshAdvancedCards)
@@ -227,20 +216,30 @@ function onObjectSpawn(obj)
     obj.addContextMenuItem("Return Card", returnToDeck)
   end
 
-   -- take good card button
-   if obj.getName() == "Button Take Good Card" then
-    initButtonTakeGoodCard(obj)
-   end
+  -- take good card button
+  if obj.getName() == "Button Take Good Card" then
+   initButtonTakeGoodCard(obj)
+  end
 
-   -- take bad card button
-   if obj.getName() == "Button Take Bad Card" then
-    initButtonTakeBadCard(obj)
-   end
+  -- take bad card button
+  if obj.getName() == "Button Take Bad Card" then
+   initButtonTakeBadCard(obj)
+  end
 
-   -- stolen/guard tile return context menu
-   if obj.getName() == "Stolen" then
+  -- stolen/guard tile return context menu
+  if obj.getName() == "Stolen" then
+   obj.addContextMenuItem("Remove Item", removeItem)
+  end
+
+  -- refresh map button
+  if obj.getName() == "Button Refresh Map" then
+   initButtonRefreshMap(obj)
+  end
+
+  -- return context menus on town marks
+  if obj.getName() == "Sasau Mark" or obj.getName() == "Rattay Mark" or obj.getName() == "Talmberg Mark" then
     obj.addContextMenuItem("Remove Item", removeItem)
-   end
+  end
 end
 
 

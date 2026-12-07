@@ -6,26 +6,26 @@
   },
   "Autoraise": true,
   "ColorDiffuse": {
-    "b": 0.09,
-    "g": 0.231,
-    "r": 0.443
+    "b": 1,
+    "g": 1,
+    "r": 1
   },
   "CustomImage": {
     "CustomTile": {
       "Stackable": false,
       "Stretch": true,
-      "Thickness": 1,
+      "Thickness": 0.39625442,
       "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/12407028038280472322/1D52606A0F64BEC9EF337D2766BC9694514D78CD/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/12407028038280472322/1D52606A0F64BEC9EF337D2766BC9694514D78CD/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/9427365152644279956/8C5B5D5111FEF73DE4048CAC8B1B10F470047CD6/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/9427365152644279956/8C5B5D5111FEF73DE4048CAC8B1B10F470047CD6/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "09a0ac",
+  "GUID": "bd9986",
   "Grid": true,
   "GridProjection": false,
   "Hands": false,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
-  "Nickname": "Button Refresh Herbs",
+  "Nickname": "Button Refresh Map",
   "Snap": true,
   "Sticky": true,
   "Tags": [
@@ -45,15 +45,15 @@
   ],
   "Tooltip": false,
   "Transform": {
-    "posX": 36.97,
+    "posX": 49.629,
     "posY": 0.608,
-    "posZ": 32,
+    "posZ": 16.134,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 0.3,
+    "scaleX": 0.8,
     "scaleY": 1,
-    "scaleZ": 0.3
+    "scaleZ": 0.8
   },
   "Value": 0,
   "XmlUI": ""

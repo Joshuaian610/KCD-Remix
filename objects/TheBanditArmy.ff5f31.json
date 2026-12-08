@@ -15,10 +15,10 @@
   },
   "ContainedObjects_order": [
     "TheBanditArmyI.39e9c7",
+    "TheBanditArmy.672f4a",
     "CardII.749dfd",
     "BlockSquare.c9f75c",
-    "TheBanditArmyHenry.d04203",
-    "TheBanditArmy.672f4a"
+    "TheBanditArmyHenry.d04203"
   ],
   "ContainedObjects_path": "TheBanditArmy.ff5f31",
   "CustomMesh": {

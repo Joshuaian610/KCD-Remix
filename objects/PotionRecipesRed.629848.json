@@ -12,8 +12,8 @@
   },
   "ContainedObjects_order": [
     "LetheanWater.9604eb",
-    "DollmakerPotion.865ecc",
-    "BivojsRage.8c7183"
+    "BivojsRage.8c7183",
+    "DollmakerPotion.865ecc"
   ],
   "ContainedObjects_path": "PotionRecipesRed.629848",
   "CustomDeck": {
@@ -29,8 +29,8 @@
   },
   "DeckIDs": [
     2350105,
-    2350104,
-    2350103
+    2350103,
+    2350104
   ],
   "Description": "",
   "DragSelectable": true,

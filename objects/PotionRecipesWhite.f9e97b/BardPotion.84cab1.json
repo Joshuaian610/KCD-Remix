@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use in a test[/b]:\nGain 2 Speech Successes and 1 Speech Experience.\n",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "84cab1",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.91,
-    "posY": 1.625,
+    "posY": 1.669,
     "posZ": 8.529,
     "rotX": 0,
     "rotY": 180,

@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use in a fight:[/b]:\nDraw +2 Cards. Add 1 Strength Success if you played a red card Strength Symbol as the main action. Then take a Bad Card to Hand as a hangover.\n",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "e62bd6",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.927,
-    "posY": 1.659,
+    "posY": 1.667,
     "posZ": 0.486,
     "rotX": 0,
     "rotY": 180,

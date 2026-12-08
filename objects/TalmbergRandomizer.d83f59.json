@@ -1,0 +1,75 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "FromtheAshes.1fe0bc",
+    "LocalOpportunity.5abf02",
+    "SiegeofTalmberg.a4dd41",
+    "AtYourServiceMyLady.f662b7"
+  ],
+  "ContainedObjects_path": "TalmbergRandomizer.d83f59",
+  "CustomDeck": {
+    "7004": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15255869776115153731/CF3D9BCF82882781713160E5B51355EDA65E726D/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18160954518482051694/8D77930CF19A4CB394EE52C25FC302C333694B6C/",
+      "NumHeight": 4,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": true
+    }
+  },
+  "DeckIDs": [
+    700412,
+    700413,
+    700414,
+    700415
+  ],
+  "Description": "Shuffle \u0026 Flip to determine a random Talmberg goal.",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "d83f59",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Name": "Deck",
+  "Nickname": "Talmberg Randomizer",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "Set12Card",
+    "Storyline",
+    "Storyline_Talmberg"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 95.159,
+    "posY": 0.648,
+    "posZ": 4.59,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 0.9,
+    "scaleY": 1,
+    "scaleZ": 0.9
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

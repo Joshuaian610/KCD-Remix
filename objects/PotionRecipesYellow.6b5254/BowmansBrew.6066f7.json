@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use after drawing cards for a test that uses a bow:[/b]:\nDraw additional cards equal to your bow's draw value.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "6066f7",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.927,
-    "posY": 1.58,
+    "posY": 1.668,
     "posZ": 0.486,
     "rotX": 0,
     "rotY": 180,

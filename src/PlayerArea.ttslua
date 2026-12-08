@@ -1059,3 +1059,60 @@ function selectCharacter(clickerColor, _, object)
 end
 
 
+function assignPotionTooltip(potionObj)
+  -- handles query of current flipped up potion per color to obtain tooltip and place to potion obj
+
+  local flowerName = potionObj.getName()
+  local flowerColor = string.match(flowerName, "%((%w+)%)")
+
+  local posPotions = {
+    ["White"]  = { -43.91, 1.61, 8.53 },
+    ["Orange"] = { -43.91, 1.61, 4.48 },
+    ["Yellow"] = { -43.93, 1.61, 0.49 },
+    ["Red"]    = { -43.91, 1.61, -3.54 },
+    ["Blue"]   = { -43.92, 1.65, -7.54 },
+  }
+  local posPotion = posPotions[flowerColor]
+
+  local potionDeck = getObjectbyXandZ("Deck", posPotion[1], posPotion[3])
+  if potionDeck == nil then return end
+
+  local deckCards = potionDeck.getObjects()
+  local potionCard = deckCards[#deckCards]
+
+  local potionName = potionCard.name
+  local potionDesc = potionCard.description
+
+  potionObj.setName(potionName)
+  potionObj.setDescription(potionDesc)
+end
+
+
+function assignFlowerTooltip(flowerObj)
+  -- handles the tooltip re-creation for a potion flipped up to flower
+
+  local potionName = flowerObj.getName()
+
+  local potionNames = {
+    ["Saviour Schnapps"]   = {"Flower Token (Blue)", "Belladona"},
+    ["Nighthawk"]          = {"Flower Token (Blue)", "Belladona"},
+    ["Bane Potion"]        = {"Flower Token (Blue)", "Belladona"},
+    ["Lethean Water"]      = {"Flower Token (Red)", "Poppy"},
+    ["Bivoj's Rage"]       = {"Flower Token (Red)", "Poppy"},
+    ["Dollmaker Potion"]   = {"Flower Token (Red)", "Poppy"},
+    ["Bowman's Brew"]      = {"Flower Token (Yellow)", "St. John's Wort"},
+    ["Aesop Potion"]       = {"Flower Token (Yellow)", "St. John's Wort"},
+    ["Artemisia"]          = {"Flower Token (Yellow)", "St. John's Wort"},
+    ["Moonshine"]          = {"Flower Token (Orange)", "Marigold"},
+    ["Marigold Decoction"] = {"Flower Token (Orange)", "Marigold"},
+    ["Lazarus Potion"]     = {"Flower Token (Orange)", "Marigold"},
+    ["Padfoot"]            = {"Flower Token (White)", "Chamomile"},
+    ["Bard Potion"]        = {"Flower Token (White)", "Chamomile"},
+    ["Amor"]               = {"Flower Token (White)", "Chamomile"},
+  }
+  local flowerName = potionNames[potionName][1]
+  local flowerDesc = potionNames[potionName][2]
+
+  flowerObj.setName(flowerName)
+  flowerObj.setDescription(flowerDesc)
+end

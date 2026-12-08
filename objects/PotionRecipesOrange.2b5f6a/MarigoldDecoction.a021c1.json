@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use outside of tests:[/b]\nDiscard a card from Hand to heal 2 Wounds.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "a021c1",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.914,
-    "posY": 1.58,
+    "posY": 1.668,
     "posZ": 4.483,
     "rotX": 0,
     "rotY": 180,

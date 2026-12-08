@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use before a fight:[/b]:\nReduce the number of Wounds drawn by a number rqual to your weapon's draw value.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "865ecc",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.905,
-    "posY": 1.625,
+    "posY": 1.668,
     "posZ": -3.538,
     "rotX": 0,
     "rotY": 180,

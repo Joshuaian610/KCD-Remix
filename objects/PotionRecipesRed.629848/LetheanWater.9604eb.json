@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use before your morning turn:[/b]: \nRetire a card from your hand (Draw a card as usual). If it was a basic skill, gain 2 Universal Experience. If advanced, gain a new one of any color to your hand.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "9604eb",
@@ -46,9 +46,9 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": -43.905,
-    "posY": 1.659,
-    "posZ": -3.538,
+    "posX": -43.906,
+    "posY": 1.664,
+    "posZ": -3.546,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 180,

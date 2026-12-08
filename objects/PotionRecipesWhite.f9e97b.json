@@ -11,9 +11,9 @@
     "r": 0.71324
   },
   "ContainedObjects_order": [
-    "Amor.a240ef",
+    "Padfoot.73a6d6",
     "BardPotion.84cab1",
-    "Padfoot.73a6d6"
+    "Amor.a240ef"
   ],
   "ContainedObjects_path": "PotionRecipesWhite.f9e97b",
   "CustomDeck": {
@@ -28,9 +28,9 @@
     }
   },
   "DeckIDs": [
-    2350102,
+    2350100,
     2350101,
-    2350100
+    2350102
   ],
   "Description": "",
   "DragSelectable": true,

@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use in a test[/b]:\nGain a Good Card. Add a Universal Success for each blue card Speech Symbol in the test or played as the main action.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "a240ef",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.91,
-    "posY": 1.659,
+    "posY": 1.668,
     "posZ": 8.529,
     "rotX": 0,
     "rotY": 180,

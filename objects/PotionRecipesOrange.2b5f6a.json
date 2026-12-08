@@ -12,8 +12,8 @@
   },
   "ContainedObjects_order": [
     "Moonshine.6a9708",
-    "LazarusPotion.ccd664",
-    "MarigoldDecoction.a021c1"
+    "MarigoldDecoction.a021c1",
+    "LazarusPotion.ccd664"
   ],
   "ContainedObjects_path": "PotionRecipesOrange.2b5f6a",
   "CustomDeck": {
@@ -29,8 +29,8 @@
   },
   "DeckIDs": [
     2350111,
-    2350110,
-    2350109
+    2350109,
+    2350110
   ],
   "Description": "",
   "DragSelectable": true,

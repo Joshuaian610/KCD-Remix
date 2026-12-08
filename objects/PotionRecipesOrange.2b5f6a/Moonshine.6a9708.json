@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use before a test[/b]:\nAll successes on cards count as a Strength Success, Perception Success, or Dexterity Success. Then take a Bad Card to hand as a hangover.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "6a9708",
@@ -47,11 +47,11 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.914,
-    "posY": 1.659,
+    "posY": 2.26,
     "posZ": 4.483,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 193,
     "scaleX": 1.1,
     "scaleY": 1,
     "scaleZ": 1.1

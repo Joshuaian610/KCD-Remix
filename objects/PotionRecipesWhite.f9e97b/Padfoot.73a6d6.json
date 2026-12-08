@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use in a test[/b]:\nGain 2 Dexterity Successes and 1 Dexterity Experience.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "73a6d6",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.91,
-    "posY": 1.58,
+    "posY": 1.671,
     "posZ": 8.529,
     "rotX": 0,
     "rotY": 180,

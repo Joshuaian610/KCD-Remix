@@ -11,9 +11,9 @@
     "r": 0.71324
   },
   "ContainedObjects_order": [
-    "BanePotion.",
-    "Nighthawk.",
-    "SaviourSchnapps."
+    "SaviourSchnapps.f12793",
+    "Nighthawk.b6e831",
+    "BanePotion.8a627e"
   ],
   "ContainedObjects_path": "PotionRecipesBlue.a21b37",
   "CustomDeck": {
@@ -28,9 +28,9 @@
     }
   },
   "DeckIDs": [
-    2350112,
+    2350114,
     2350113,
-    2350114
+    2350112
   ],
   "Description": "",
   "DragSelectable": true,

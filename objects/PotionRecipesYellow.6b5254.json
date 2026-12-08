@@ -11,9 +11,9 @@
     "r": 0.71324
   },
   "ContainedObjects_order": [
-    "Artemisia.e62bd6",
+    "BowmansBrew.6066f7",
     "AesopPotion.c5d64e",
-    "BowmansBrew.6066f7"
+    "Artemisia.e62bd6"
   ],
   "ContainedObjects_path": "PotionRecipesYellow.6b5254",
   "CustomDeck": {
@@ -28,9 +28,9 @@
     }
   },
   "DeckIDs": [
-    2350108,
+    2350106,
     2350107,
-    2350106
+    2350108
   ],
   "Description": "",
   "DragSelectable": true,

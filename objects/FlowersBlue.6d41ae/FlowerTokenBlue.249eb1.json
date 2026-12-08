@@ -20,7 +20,7 @@
     "NormalURL": "",
     "TypeIndex": 0
   },
-  "Description": "",
+  "Description": "Belladona",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "249eb1",
@@ -44,9 +44,9 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": -12.654,
+    "posX": -12.554,
     "posY": 1.248,
-    "posZ": -23.142,
+    "posZ": -23.174,
     "rotX": 0,
     "rotY": 0,
     "rotZ": 0,

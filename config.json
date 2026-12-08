@@ -410,7 +410,10 @@
     "Deck.42a4dd",
     "ButtonSetupGame.5d8d74",
     "TheCumanMenace.b58388",
-    "ButtonRefreshMap.bd9986"
+    "ButtonRefreshMap.bd9986",
+    "SasauRandomizer.41fb3a",
+    "RattayRandomizer.35dbd8",
+    "TalmbergRandomizer.d83f59"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

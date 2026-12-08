@@ -22,7 +22,7 @@
       "UniqueBack": true
     }
   },
-  "Description": "",
+  "Description": "[b]Use outside of tests:[/b]\nHeal 2 Wounds. If you have no active wound: Take Good Card.",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "ccd664",
@@ -47,7 +47,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": -43.914,
-    "posY": 1.625,
+    "posY": 1.668,
     "posZ": 4.483,
     "rotX": 0,
     "rotY": 180,

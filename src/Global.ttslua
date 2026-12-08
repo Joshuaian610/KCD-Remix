@@ -244,9 +244,32 @@ end
 
 
 function onObjectRotate(obj, spin, flip, _, oldSpin, oldFlip)
+  -- handle town encounter flips
   local rotation = obj.getRotation()
   if obj.hasTag("TownEntrance") then
     obj.setRotationSmooth({ rotation.x, (rotation.y + 180) % 360, (rotation.z + 180) % 360 })
+  end
+
+  -- handle flower token rename to potion
+  if obj.getName():find("Flower Token") then
+    Wait.time(function()
+
+      if obj.is_face_down then
+        assignPotionTooltip(obj)
+      end
+
+    end, 1)
+  end
+
+  -- handle rename back to flower token
+  if obj.hasTag("FlowerToken") and not obj.getName():find("Flower Token") then
+    Wait.time(function()
+
+      if not obj.is_face_down then
+        assignFlowerTooltip(obj)
+      end
+
+    end, 1)
   end
 end
 

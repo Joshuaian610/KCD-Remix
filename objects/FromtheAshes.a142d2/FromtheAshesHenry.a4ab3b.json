@@ -5,7 +5,7 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700121,
+  "CardID": 700116,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
@@ -22,10 +22,10 @@
       "UniqueBack": true
     }
   },
-  "Description": "Part of the 'Plague Infection' Storyline - solo game, Henry's card",
+  "Description": "Part of the 'From the Ashes' Storyline - solo game, Henry's card",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "e5103d",
+  "GUID": "a4ab3b",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "Plague Infection (Henry)",
+  "Nickname": "From the Ashes (Henry)",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
@@ -47,11 +47,11 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 135,
-    "posY": 2.051,
-    "posZ": 76,
+    "posX": 61,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
-    "rotY": 90,
+    "rotY": 180,
     "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,

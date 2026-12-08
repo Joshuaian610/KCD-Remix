@@ -28,7 +28,9 @@
     "LordsofLeipaCuirass.cee3c5",
     "NeuhofMassacreII.d5d9ef",
     "Witnesscards.e5e1c8",
-    "Jakub.fbece0"
+    "Jakub.fbece0",
+    "NeuhofMassacreHenry.e3b93d",
+    "NeuhofMassacre.3b6895"
   ],
   "ContainedObjects_path": "NeuhofMassacre.8c3102",
   "CustomMesh": {
@@ -66,7 +68,7 @@
   "Transform": {
     "posX": 83.396,
     "posY": 0.608,
-    "posZ": 17.585,
+    "posZ": 11.085,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

@@ -20,7 +20,9 @@
     "PlagueInfectionI.69a664",
     "PlagueInfectionII.8d5fc6",
     "BlockSquare.b75f5f",
-    "Deck.c3798d"
+    "Deck.c3798d",
+    "PlagueInfection.20d81b",
+    "PlagueInfectionHenry.e5103d"
   ],
   "ContainedObjects_path": "PlagueInfection.2ba636",
   "CustomMesh": {
@@ -58,7 +60,7 @@
   "Transform": {
     "posX": 83.396,
     "posY": 0.608,
-    "posZ": 11.085,
+    "posZ": 4.585,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

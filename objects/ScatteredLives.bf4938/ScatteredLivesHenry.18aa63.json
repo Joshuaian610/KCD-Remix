@@ -5,7 +5,7 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700122,
+  "CardID": 700119,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
@@ -22,10 +22,10 @@
       "UniqueBack": true
     }
   },
-  "Description": "Part of the 'The Bandit Army' Storyline - solo game, Henry's card",
+  "Description": "Part of the 'Scattered Lives' Storyline - solo game, Henry's card",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "d04203",
+  "GUID": "18aa63",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "The Bandit Army (Henry)",
+  "Nickname": "Scattered Lives (Henry)",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
@@ -47,11 +47,11 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 69.75,
-    "posY": 5.028,
-    "posZ": 64.325,
+    "posX": 49,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
-    "rotY": 90,
+    "rotY": 180,
     "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,

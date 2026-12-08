@@ -22,7 +22,9 @@
     "SiegeCamp.429865",
     "SiegeofTalmbergI.c9bcde",
     "BlockSquare.db4cce",
-    "SiegeofTalmbergIII.f36940"
+    "SiegeofTalmbergIII.f36940",
+    "SiegeofTalmberg.a4dd41",
+    "SiegeofTalmbergHenry.a8a046"
   ],
   "ContainedObjects_path": "SiegeofTalmberg.4bccd6",
   "CustomMesh": {
@@ -58,9 +60,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 90.899,
+    "posX": 90.896,
     "posY": 0.608,
-    "posZ": 4.59,
+    "posZ": 17.59,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

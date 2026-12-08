@@ -31,7 +31,9 @@
     "BlockSquare.a3fcee",
     "BlockSquare.b0e499",
     "Buildings.b6a310",
-    "BlockSquare.c1d8ff"
+    "BlockSquare.c1d8ff",
+    "FromtheAshes.1fe0bc",
+    "FromtheAshesHenry.a4ab3b"
   ],
   "ContainedObjects_path": "FromtheAshes.a142d2",
   "CustomMesh": {
@@ -69,7 +71,7 @@
   "Transform": {
     "posX": 87.149,
     "posY": 0.608,
-    "posZ": 4.585,
+    "posZ": 17.59,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

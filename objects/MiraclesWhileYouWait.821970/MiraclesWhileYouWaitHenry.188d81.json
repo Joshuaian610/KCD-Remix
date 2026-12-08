@@ -5,7 +5,7 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700116,
+  "CardID": 700123,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
@@ -22,10 +22,10 @@
       "UniqueBack": true
     }
   },
-  "Description": "Part of the 'From the Ashes' Storyline - solo game, Henry's card",
+  "Description": "Part of the 'Miracles While You Wait' Storyline - solo game, Henry's card",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "a4ab3b",
+  "GUID": "188d81",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "From the Ashes (Henry)",
+  "Nickname": "Miracles While You Wait (Henry)",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
@@ -47,11 +47,11 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 76.5,
-    "posY": 4.957,
-    "posZ": 64.6,
+    "posX": 37,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
-    "rotY": 90,
+    "rotY": 180,
     "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,

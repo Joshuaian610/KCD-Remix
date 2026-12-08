@@ -5,18 +5,12 @@
     "z": 0
   },
   "Autoraise": true,
+  "CardID": 700417,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
-  "ContainedObjects_order": [
-    "NeuhofMassacre.3b6895",
-    "LocalOpportunity.4117db",
-    "ScatteredLives.9ee356",
-    "MoneyforOldRope.b2766a"
-  ],
-  "ContainedObjects_path": "Deck.42a4dd",
   "CustomDeck": {
     "7004": {
       "BackIsHidden": true,
@@ -28,19 +22,13 @@
       "UniqueBack": true
     }
   },
-  "DeckIDs": [
-    700419,
-    700418,
-    700417,
-    700416
-  ],
-  "Description": "",
+  "Description": "Rattay storyline",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "42a4dd",
+  "GUID": "9ee356",
   "Grid": true,
   "GridProjection": false,
-  "Hands": false,
+  "Hands": true,
   "HideWhenFaceDown": true,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
@@ -48,8 +36,8 @@
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
-  "Name": "Deck",
-  "Nickname": "",
+  "Name": "Card",
+  "Nickname": "Scattered Lives",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
@@ -60,15 +48,15 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 73.34,
-    "posY": 1.737,
-    "posZ": 47.011,
+    "posX": 0,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
-    "scaleX": 2.27,
+    "rotZ": 0,
+    "scaleX": 2.52,
     "scaleY": 1,
-    "scaleZ": 2.27
+    "scaleZ": 2.52
   },
   "Value": 0,
   "XmlUI": ""

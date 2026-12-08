@@ -5,27 +5,27 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700411,
+  "CardID": 700122,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
   "CustomDeck": {
-    "7004": {
+    "7001": {
       "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15255869776115153731/CF3D9BCF82882781713160E5B51355EDA65E726D/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18160954518482051694/8D77930CF19A4CB394EE52C25FC302C333694B6C/",
-      "NumHeight": 4,
-      "NumWidth": 7,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11874591486587055660/0E8E6803D2B26FFFE6A41E9DBE0CF014DB74018A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16625597616365499596/D2BF519C039B64E797FFC85944360581CAE35312/",
+      "NumHeight": 7,
+      "NumWidth": 4,
       "Type": 0,
       "UniqueBack": true
     }
   },
-  "Description": "Sasau storyline",
+  "Description": "Part of the 'The Bandit Army' Storyline - solo game, Henry's card",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "653803",
+  "GUID": "d04203",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,24 +37,22 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "Local Opportunity",
+  "Nickname": "The Bandit Army (Henry)",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [
-    "Set11Card",
-    "Storyline",
-    "Storyline_Sasau",
-    "StorylineLocalOpportunity"
+    "HenryCard",
+    "Story_Solo"
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 34.665,
-    "posY": 3.469,
-    "posZ": 46.862,
+    "posX": 37,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 198,
+    "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,
     "scaleZ": 2.52

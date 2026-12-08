@@ -25,7 +25,20 @@ end
 
 
 function createSetupButton()
+    if self.getGMNotes() ~= "Setup" then return end
+    self.createButton({
+        label="Setup", click_function="buttonClick_setup", function_owner=self,
+        position={0,0.3,3}, rotation={0,0,0}, height=350, width=800,
+        font_size=250, color={0,0,0}, font_color={1,1,1}
+    })
 
+end
+
+function buttonClick_setup_add()
+    memoryListBackup = duplicateTable(memoryList)
+    self.clearButtons()
+    createButtonsOnAllObjects()
+    createSetupActionButtons()
 end
 
 function buttonClick_setup()
@@ -64,6 +77,11 @@ function createButtonsOnAllObjects()
                 position=objPos, rotation=rot, height=1000, width=1000,
                 color={0.75,0.25,0.25,0.6},
             })
+
+            if memoryList[obj.getGUID()] ~= nil then
+                self.editButton({index=dummyIndex, width=1, height=1})
+                obj.highlightOn({0,1,0})
+            end
 
             howManyButtons = howManyButtons + 1
         end
@@ -165,6 +183,18 @@ end
 
 
 function createMemoryActionButtons()
+    if self.getGMNotes() == "Setup" then
+        self.createButton({
+            label="Setup", click_function="buttonClick_setup", function_owner=self,
+            position={2.5,0.3,0}, rotation={0,90,0}, height=350, width=800,
+            font_size=250, color={0,0,0}, font_color={1,1,1}
+        })
+        self.createButton({
+            label="Add", click_function="buttonClick_setup_add", function_owner=self,
+            position={3.3,0.3,0}, rotation={0,90,0}, height=350, width=800,
+            font_size=250, color={0,0,0}, font_color={1,1,1}
+        })
+    end
     self.createButton({
         label="Place", click_function="buttonClick_place", function_owner=self,
         position={0,0.3,3}, rotation={0,0,0}, height=350, width=800,

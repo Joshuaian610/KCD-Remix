@@ -27,7 +27,9 @@
     "Deck.9cb8e5",
     "FlowersfortheBride.b3b900",
     "BlockSquare.e18dc1",
-    "AtYourServiceMyLadyI.ebba01"
+    "AtYourServiceMyLadyI.ebba01",
+    "AtYourServiceMyLadyHenry.733c71",
+    "AtYourServiceMyLady.f662b7"
   ],
   "ContainedObjects_path": "AtYourServiceMyLady.aca425",
   "CustomMesh": {
@@ -65,7 +67,7 @@
   "Transform": {
     "posX": 83.396,
     "posY": 0.608,
-    "posZ": 4.585,
+    "posZ": 17.585,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

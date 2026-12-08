@@ -5,7 +5,7 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700409,
+  "CardID": 700414,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
@@ -22,10 +22,10 @@
       "UniqueBack": true
     }
   },
-  "Description": "Sasau storyline",
+  "Description": "Talmberg storyline",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "9b28f3",
+  "GUID": "a4dd41",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,23 +37,23 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "Miracles While You Wait",
+  "Nickname": "Siege of Talmberg",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [
-    "Set11Card",
+    "Set12Card",
     "Storyline",
-    "Storyline_Sasau"
+    "Storyline_Talmberg"
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 39.252,
+    "posX": 12,
     "posY": 1.711,
-    "posZ": 47.394,
+    "posZ": 47.65,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,
     "scaleZ": 2.52

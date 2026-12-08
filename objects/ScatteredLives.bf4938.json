@@ -21,7 +21,9 @@
     "BlockSquare.9d08c2",
     "Deck.d39d65",
     "ScatteredLivesI.d55d59",
-    "BlockSquare.fcd8ef"
+    "BlockSquare.fcd8ef",
+    "ScatteredLivesHenry.18aa63",
+    "ScatteredLives.9ee356"
   ],
   "ContainedObjects_path": "ScatteredLives.bf4938",
   "CustomMesh": {
@@ -57,9 +59,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 90.896,
+    "posX": 90.899,
     "posY": 0.608,
-    "posZ": 17.59,
+    "posZ": 11.09,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

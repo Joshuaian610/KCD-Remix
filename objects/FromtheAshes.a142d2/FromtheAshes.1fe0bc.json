@@ -5,18 +5,12 @@
     "z": 0
   },
   "Autoraise": true,
+  "CardID": 700412,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
-  "ContainedObjects_order": [
-    "LocalOpportunity.653803",
-    "PlagueInfection.20d81b",
-    "TheBanditArmy.672f4a",
-    "MiraclesWhileYouWait.9b28f3"
-  ],
-  "ContainedObjects_path": "Deck.87e289",
   "CustomDeck": {
     "7004": {
       "BackIsHidden": true,
@@ -28,19 +22,13 @@
       "UniqueBack": true
     }
   },
-  "DeckIDs": [
-    700411,
-    700410,
-    700408,
-    700409
-  ],
-  "Description": "",
+  "Description": "Talmberg storyline",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "87e289",
+  "GUID": "1fe0bc",
   "Grid": true,
   "GridProjection": false,
-  "Hands": false,
+  "Hands": true,
   "HideWhenFaceDown": true,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
@@ -48,27 +36,27 @@
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
-  "Name": "Deck",
-  "Nickname": "",
+  "Name": "Card",
+  "Nickname": "From the Ashes",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [
-    "Set11Card",
+    "Set12Card",
     "Storyline",
-    "Storyline_Sasau"
+    "Storyline_Talmberg"
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 83.56,
-    "posY": 1.737,
-    "posZ": 47.011,
+    "posX": 12,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
-    "scaleX": 2.27,
+    "rotZ": 0,
+    "scaleX": 2.52,
     "scaleY": 1,
-    "scaleZ": 2.27
+    "scaleZ": 2.52
   },
   "Value": 0,
   "XmlUI": ""

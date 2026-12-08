@@ -14,9 +14,11 @@
     "r": 1
   },
   "ContainedObjects_order": [
-    "BlockSquare.c9f75c",
     "TheBanditArmyI.39e9c7",
-    "CardII.749dfd"
+    "CardII.749dfd",
+    "BlockSquare.c9f75c",
+    "TheBanditArmyHenry.d04203",
+    "TheBanditArmy.672f4a"
   ],
   "ContainedObjects_path": "TheBanditArmy.ff5f31",
   "CustomMesh": {
@@ -54,7 +56,7 @@
   "Transform": {
     "posX": 87.149,
     "posY": 0.608,
-    "posZ": 11.09,
+    "posZ": 4.585,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

@@ -5,7 +5,7 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700412,
+  "CardID": 700415,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
@@ -25,7 +25,7 @@
   "Description": "Talmberg storyline",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "1fe0bc",
+  "GUID": "f662b7",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,7 +37,7 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "From the Ashes",
+  "Nickname": "At Your Service, My Lady",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
@@ -48,12 +48,12 @@
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 15.389,
+    "posX": 12,
     "posY": 1.711,
-    "posZ": 45.987,
+    "posZ": 47.65,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,
     "scaleZ": 2.52

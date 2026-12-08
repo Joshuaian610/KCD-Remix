@@ -5,27 +5,27 @@
     "z": 0
   },
   "Autoraise": true,
-  "CardID": 700410,
+  "CardID": 700118,
   "ColorDiffuse": {
     "b": 0.71324,
     "g": 0.71324,
     "r": 0.71324
   },
   "CustomDeck": {
-    "7004": {
+    "7001": {
       "BackIsHidden": true,
-      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15255869776115153731/CF3D9BCF82882781713160E5B51355EDA65E726D/",
-      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18160954518482051694/8D77930CF19A4CB394EE52C25FC302C333694B6C/",
-      "NumHeight": 4,
-      "NumWidth": 7,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/11874591486587055660/0E8E6803D2B26FFFE6A41E9DBE0CF014DB74018A/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/16625597616365499596/D2BF519C039B64E797FFC85944360581CAE35312/",
+      "NumHeight": 7,
+      "NumWidth": 4,
       "Type": 0,
       "UniqueBack": true
     }
   },
-  "Description": "Sasau storyline",
+  "Description": "Part of the 'Neuhof Massacre' Storyline - solo game, Henry's card",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "20d81b",
+  "GUID": "e3b93d",
   "Grid": true,
   "GridProjection": false,
   "Hands": true,
@@ -37,23 +37,22 @@
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Card",
-  "Nickname": "Plague Infection",
+  "Nickname": "Neuhof Massacre (Henry)",
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
   "Tags": [
-    "Set11Card",
-    "Storyline",
-    "Storyline_Sasau"
+    "HenryCard",
+    "Story_Solo"
   ],
   "Tooltip": true,
   "Transform": {
-    "posX": 34.57,
-    "posY": 1.771,
-    "posZ": 46.937,
+    "posX": 49,
+    "posY": 1.711,
+    "posZ": 47.65,
     "rotX": 0,
     "rotY": 180,
-    "rotZ": 180,
+    "rotZ": 0,
     "scaleX": 2.52,
     "scaleY": 1,
     "scaleZ": 2.52

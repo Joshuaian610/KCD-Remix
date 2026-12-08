@@ -11,6 +11,7 @@
     "r": 0.71324
   },
   "ContainedObjects_order": [
+    "LocalOpportunityHenry.0f9cd6",
     "TalesandAles.2e0705",
     "ATrustedAssistant.0497b6",
     "ATrueConnoisseur.8473c4",
@@ -31,6 +32,7 @@
     }
   },
   "DeckIDs": [
+    700124,
     700105,
     700100,
     700104,
@@ -60,7 +62,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 73.987,
-    "posY": 0.657,
+    "posY": 0.662,
     "posZ": 24.085,
     "rotX": 0,
     "rotY": 180,

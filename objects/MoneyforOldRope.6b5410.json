@@ -33,7 +33,9 @@
     "ExecutorHeinz.c10bf4",
     "BlockSquare.de4bd9",
     "PoisoningtheTongs.e91c6b",
-    "TheRottenRope.f69acc"
+    "TheRottenRope.f69acc",
+    "MoneyforOldRopeHenry.b8a9e0",
+    "MoneyforOldRope.b2766a"
   ],
   "ContainedObjects_path": "MoneyforOldRope.6b5410",
   "CustomMesh": {
@@ -70,8 +72,8 @@
   "Tooltip": true,
   "Transform": {
     "posX": 87.149,
-    "posY": 0.61,
-    "posZ": 17.59,
+    "posY": 0.608,
+    "posZ": 11.09,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

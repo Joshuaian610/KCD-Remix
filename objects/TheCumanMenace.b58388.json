@@ -14,8 +14,9 @@
     "r": 1
   },
   "ContainedObjects_order": [
+    "TheCumanMenacecont.05410e",
     "Deck.3fc133",
-    "TheCumanMenacecont.05410e"
+    "TheCumanMenaceHenry.cd3724"
   ],
   "ContainedObjects_path": "TheCumanMenace.b58388",
   "CustomMesh": {
@@ -51,9 +52,9 @@
   "Sticky": true,
   "Tooltip": true,
   "Transform": {
-    "posX": 83.436,
+    "posX": 83.435,
     "posY": 0.608,
-    "posZ": 24.084,
+    "posZ": 24.083,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,

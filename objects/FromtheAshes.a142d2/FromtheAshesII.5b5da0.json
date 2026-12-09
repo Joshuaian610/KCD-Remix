@@ -32,7 +32,7 @@
   "HideWhenFaceDown": true,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
-  "Locked": true,
+  "Locked": false,
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
@@ -44,7 +44,7 @@
   "Tooltip": true,
   "Transform": {
     "posX": 12.79,
-    "posY": 0.735,
+    "posY": 0.733,
     "posZ": 31.044,
     "rotX": 0,
     "rotY": 180,

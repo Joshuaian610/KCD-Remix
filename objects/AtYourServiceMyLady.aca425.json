@@ -22,13 +22,13 @@
     "WinefortheWedding.1e5c5a",
     "BlockSquare.3d3b73",
     "FursfortheFeast.4864b4",
+    "AtYourServiceMyLadyHenry.733c71",
     "TheSnow-WhiteStallion.876bbf",
     "Snow-WhiteStallion.8d6f87",
     "Deck.9cb8e5",
     "FlowersfortheBride.b3b900",
     "BlockSquare.e18dc1",
     "AtYourServiceMyLadyI.ebba01",
-    "AtYourServiceMyLadyHenry.733c71",
     "AtYourServiceMyLady.f662b7"
   ],
   "ContainedObjects_path": "AtYourServiceMyLady.aca425",
@@ -42,7 +42,7 @@
     "NormalURL": "",
     "TypeIndex": 6
   },
-  "Description": "Part of the 'At Your Service, My Lady' Storyline",
+  "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "aca425",

@@ -135,7 +135,6 @@
     "TheBanditArmy.ff5f31",
     "PlagueInfection.2ba636",
     "SiegeofTalmberg.4bccd6",
-    "FromtheAshes.a142d2",
     "AtYourServiceMyLady.aca425",
     "NeuhofMassacre.8c3102",
     "MoneyforOldRope.6b5410",
@@ -405,7 +404,8 @@
     "SasauRandomizer.41fb3a",
     "RattayRandomizer.35dbd8",
     "TalmbergRandomizer.d83f59",
-    "SoloHenry.c8c633"
+    "SoloHenry.c8c633",
+    "FromtheAshes.a142d2"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

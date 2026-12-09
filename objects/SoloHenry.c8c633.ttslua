@@ -54,7 +54,7 @@ function createButtonsOnAllObjects()
     for _, obj in ipairs(getAllObjects()) do
         if obj ~= self then
             local dummyIndex = howManyButtons
-            globalScaleFactor = 1.25 * 1/self.getScale().x
+            globalScaleFactor = 1/self.getScale().x
 
             local selfPos = self.getPosition()
             local objPos = obj.getPosition()

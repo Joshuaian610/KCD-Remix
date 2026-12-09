@@ -14,14 +14,14 @@
     "r": 1
   },
   "ContainedObjects_order": [
+    "MiraclesWhileYouWaitHenry.188d81",
     "MiraclesWhileYouWaitCharlatansQuests.82f261",
     "CardII.88b142",
     "Charlatan.98d19e",
+    "MiraclesWhileYouWait.9b28f3",
     "BlockSquare.c2e2dd",
     "MiraclesWhileYouWaitI.da8e32",
-    "BlockSquare.f1a546",
-    "MiraclesWhileYouWaitHenry.188d81",
-    "MiraclesWhileYouWait.9b28f3"
+    "BlockSquare.f1a546"
   ],
   "ContainedObjects_path": "MiraclesWhileYouWait.821970",
   "CustomMesh": {
@@ -34,7 +34,7 @@
     "NormalURL": "",
     "TypeIndex": 6
   },
-  "Description": "Part of the 'Miracles While You Wait' Storyline",
+  "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "821970",

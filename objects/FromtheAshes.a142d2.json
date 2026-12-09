@@ -17,6 +17,7 @@
     "BlockSquare.0ade44",
     "BlockSquare.1889e3",
     "BlockSquare.1b8d35",
+    "FromtheAshes.1fe0bc",
     "FromtheAshesI.280e08",
     "BlockSquare.37b1c1",
     "BlockSquare.46884a",
@@ -29,11 +30,10 @@
     "BlockSquare.72f4e8",
     "BlockSquare.7b71d5",
     "BlockSquare.a3fcee",
+    "FromtheAshesHenry.a4ab3b",
     "BlockSquare.b0e499",
     "Buildings.b6a310",
-    "BlockSquare.c1d8ff",
-    "FromtheAshes.1fe0bc",
-    "FromtheAshesHenry.a4ab3b"
+    "BlockSquare.c1d8ff"
   ],
   "ContainedObjects_path": "FromtheAshes.a142d2",
   "CustomMesh": {
@@ -46,7 +46,7 @@
     "NormalURL": "",
     "TypeIndex": 6
   },
-  "Description": "Part of the 'From The Ashes' Storyline",
+  "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
   "GUID": "a142d2",

@@ -14,16 +14,16 @@
     "r": 1
   },
   "ContainedObjects_order": [
+    "ScatteredLivesHenry.18aa63",
     "Deck.565783",
     "BlockSquare.5be14c",
     "BlockSquare.75b2cf",
     "BlockSquare.871e5d",
     "BlockSquare.9d08c2",
+    "ScatteredLives.9ee356",
     "Deck.d39d65",
     "ScatteredLivesI.d55d59",
-    "BlockSquare.fcd8ef",
-    "ScatteredLivesHenry.18aa63",
-    "ScatteredLives.9ee356"
+    "BlockSquare.fcd8ef"
   ],
   "ContainedObjects_path": "ScatteredLives.bf4938",
   "CustomMesh": {

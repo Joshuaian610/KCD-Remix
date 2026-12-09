@@ -60,7 +60,7 @@
   "HideWhenFaceDown": true,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
-  "Locked": false,
+  "Locked": true,
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
@@ -69,7 +69,6 @@
   "SidewaysCard": false,
   "Snap": true,
   "Sticky": true,
-  "Tags": [],
   "Tooltip": true,
   "Transform": {
     "posX": 10.733,

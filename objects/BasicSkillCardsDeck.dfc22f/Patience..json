@@ -1,0 +1,62 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "CardID": 3020103,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "CustomDeck": {
+    "30201": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15633690267578133994/1200C5D1FEABF9F2308DA7FAD9E418575CCE0509/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18193173176371153116/38B8F80D511E9207854CD211335EE5820CEDA4DB/",
+      "NumHeight": 5,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "",
+  "GUID": "",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": true,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScriptState": "",
+  "LuaScript_path": "BasicSkillCardsDeck.dfc22f/Patience..ttslua",
+  "MeasureMovement": false,
+  "Name": "Card",
+  "Nickname": "Patience",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "Set18Card",
+    "CardFrames"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 125.112,
+    "posY": 2.109,
+    "posZ": 131.554,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 0,
+    "scaleX": 2.43,
+    "scaleY": 1,
+    "scaleZ": 2.43
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

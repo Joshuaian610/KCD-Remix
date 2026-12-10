@@ -1,0 +1,81 @@
+{
+  "AltLookAngle": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "Autoraise": true,
+  "ColorDiffuse": {
+    "b": 0.71324,
+    "g": 0.71324,
+    "r": 0.71324
+  },
+  "ContainedObjects_order": [
+    "Courage.",
+    "Perception.",
+    "Curiosity.",
+    "Patience.",
+    "Determination.",
+    "Endurance.",
+    "Luck."
+  ],
+  "ContainedObjects_path": "BasicSkillCardsDeck.bfb3c2",
+  "CustomDeck": {
+    "30201": {
+      "BackIsHidden": true,
+      "BackURL": "https://steamusercontent-a.akamaihd.net/ugc/15633690267578133994/1200C5D1FEABF9F2308DA7FAD9E418575CCE0509/",
+      "FaceURL": "https://steamusercontent-a.akamaihd.net/ugc/18193173176371153116/38B8F80D511E9207854CD211335EE5820CEDA4DB/",
+      "NumHeight": 5,
+      "NumWidth": 7,
+      "Type": 0,
+      "UniqueBack": false
+    }
+  },
+  "DeckIDs": [
+    3020106,
+    3020105,
+    3020104,
+    3020103,
+    3020102,
+    3020101,
+    3020100
+  ],
+  "Description": "",
+  "DragSelectable": true,
+  "GMNotes": "Brown",
+  "GUID": "bfb3c2",
+  "Grid": true,
+  "GridProjection": false,
+  "Hands": false,
+  "HideWhenFaceDown": true,
+  "IgnoreFoW": false,
+  "LayoutGroupSortIndex": 0,
+  "Locked": false,
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "MeasureMovement": false,
+  "Memo": "kcdPlayerSetup",
+  "Name": "Deck",
+  "Nickname": "Basic Skill Cards Deck",
+  "SidewaysCard": false,
+  "Snap": true,
+  "Sticky": true,
+  "Tags": [
+    "PlayerDeck_Blue",
+    "Set18Card"
+  ],
+  "Tooltip": true,
+  "Transform": {
+    "posX": 5.129,
+    "posY": 0.858,
+    "posZ": -29.73,
+    "rotX": 0,
+    "rotY": 180,
+    "rotZ": 180,
+    "scaleX": 2.4,
+    "scaleY": 1,
+    "scaleZ": 2.4
+  },
+  "Value": 0,
+  "XmlUI": ""
+}

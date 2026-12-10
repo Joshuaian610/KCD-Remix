@@ -1,134 +1,13 @@
 {
   "0": {
-    "body": "",
+    "body": "- To Set Up:\nSetup Game button on board performs generic board setup tasks\n\nPlacing a Memory Box for any given story will set up for selected Box's story. Randomizer decks may be used to randomize selections. Local Opportunities are drawn and placed near their selected towns manually.\n\nSpawn decks are constructed manually, or, manually replaced with the Cuman Menace spawn deck if playing the Cuman Menace scenario.\n\n\n\n- All Counters are incremented with left click, and decremented with right click. The Groschen +-5, +-10, and +-20 buttons are exceptions to this, they will always perform their specified action. Groschen Counters may be incremented or decremented by 1 via left or right click on the Counter itself.\n\n\n\n\n- Focus Tiles can be clicked to change it's state from Ready to Not and vice versa. Meeting tiles can be left clicked to rotate if Ready, and right clicked to be flipped to it's opposite side. There is no automatic scripting that refreshes or handles any of this, it is up to the player to manage their Focus \u0026 Meeting Tiles.\n\n\n\n\n- Right Click Context Menu Actions can be found on many cards, tokens, or objects\n\nExamples:\n\nRight Click Player Board \u003e Cleanup Unused: Clears an unused Player area for any given color\n\nRight Click Character Card In Hand \u003e Select Character: Sets up Player area for selected character card, returns unselected\n\nRight Click Token \u003e Remove Item: Deletes object from game\n\nRight Click Card \u003e Retire Card: Retires Card to Player area Log bag\n\nRight Click Card \u003e Return Card: sends card to the bottom of it's respective deck\n\nRight Click Test Card \u003e Discard: sends selected card from Test Card pad to Player area Discard\n\netc\n\n\n\n\n- Non Setup Button Descriptions:\nRefresh Shop \u0026 Refresh Cards button will refresh any open gaps in their respective board slots, however, scripting should automatically handle most times this will be required for either board.\n\nShop Take buttons will drop the taken card to the Player area bottom miscellaneous pad, to be placed as desired by the player. Advanced, Good, and Bad Card Take buttons will take to Discard if left clicked, and to Hand if right clicked.\n\nTests are initiated by dropping a card onto the respective pad. (All this does is place the card and broadcast, it's not actually required for any other scripting)\n\nDraw Test Card button simply draws the next test card to the test card pad, it will automatically reshuffle a new player deck from discard first if required.\n\nCleanup Test will clean up any test or initiate test cards after a player's test, and send all to discard.\n\nReshuffle Deck will simply perform the action of reshuffling a player's Discard pile into a new Deck, if the action is not happening during a test card draw.\n\n\n\n\n- Scoring is simply a matter of filling in the fields for any given score category, each column's total is summed up at the bottom\n\n\n\nEverything is is simply a matter of leaving it up to standard TTS functionality and control. Good luck, have fun!\n\n\n",
     "color": "Grey",
     "id": 0,
-    "title": "Rules",
+    "title": "Mod Tips \u0026 Tricks",
     "visibleColor": {
       "b": 0.5,
       "g": 0.5,
       "r": 0.5
-    }
-  },
-  "1": {
-    "body": "",
-    "color": "White",
-    "id": 1,
-    "title": "White",
-    "visibleColor": {
-      "b": 1,
-      "g": 1,
-      "r": 1
-    }
-  },
-  "10": {
-    "body": "",
-    "color": "Pink",
-    "id": 10,
-    "title": "Pink",
-    "visibleColor": {
-      "b": 0.807,
-      "g": 0.439,
-      "r": 0.96
-    }
-  },
-  "11": {
-    "body": "",
-    "color": "Black",
-    "id": 11,
-    "title": "Black",
-    "visibleColor": {
-      "b": 0.25,
-      "g": 0.25,
-      "r": 0.25
-    }
-  },
-  "2": {
-    "body": "",
-    "color": "Brown",
-    "id": 2,
-    "title": "Brown",
-    "visibleColor": {
-      "b": 0.09,
-      "g": 0.231,
-      "r": 0.443
-    }
-  },
-  "3": {
-    "body": "",
-    "color": "Red",
-    "id": 3,
-    "title": "Red",
-    "visibleColor": {
-      "b": 0.094,
-      "g": 0.1,
-      "r": 0.856
-    }
-  },
-  "4": {
-    "body": "",
-    "color": "Orange",
-    "id": 4,
-    "title": "Orange",
-    "visibleColor": {
-      "b": 0.113,
-      "g": 0.392,
-      "r": 0.956
-    }
-  },
-  "5": {
-    "body": "",
-    "color": "Yellow",
-    "id": 5,
-    "title": "Yellow",
-    "visibleColor": {
-      "b": 0.172,
-      "g": 0.898,
-      "r": 0.905
-    }
-  },
-  "6": {
-    "body": "",
-    "color": "Green",
-    "id": 6,
-    "title": "Green",
-    "visibleColor": {
-      "b": 0.168,
-      "g": 0.701,
-      "r": 0.192
-    }
-  },
-  "7": {
-    "body": "",
-    "color": "Blue",
-    "id": 7,
-    "title": "Blue",
-    "visibleColor": {
-      "b": 1,
-      "g": 0.53,
-      "r": 0.118
-    }
-  },
-  "8": {
-    "body": "",
-    "color": "Teal",
-    "id": 8,
-    "title": "Teal",
-    "visibleColor": {
-      "b": 0.607,
-      "g": 0.694,
-      "r": 0.129
-    }
-  },
-  "9": {
-    "body": "",
-    "color": "Purple",
-    "id": 9,
-    "title": "Purple",
-    "visibleColor": {
-      "b": 0.941,
-      "g": 0.125,
-      "r": 0.627
     }
   }
 }

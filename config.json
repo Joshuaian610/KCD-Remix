@@ -293,10 +293,6 @@
     "MovementPointMarker.6484dd",
     "MovementPointMarker.0c9a4f",
     "WoundTokens.44f97d",
-    "BasicSkillCardsDeck.a725da",
-    "BasicSkillCardsDeck.2036a8",
-    "BasicSkillCardsDeck.ba56ac",
-    "BasicSkillCardsDeck.3d168a",
     "Log.d624cf",
     "Log.5f193c",
     "Log.6e3298",
@@ -405,7 +401,13 @@
     "RattayRandomizer.35dbd8",
     "TalmbergRandomizer.d83f59",
     "SoloHenry.c8c633",
-    "FromtheAshes.a142d2"
+    "FromtheAshes.a142d2",
+    "BasicSkillCardsDeck.10462b",
+    "BasicSkillCardsDeck.dfc22f",
+    "BasicSkillCardsDeck.bfb3c2",
+    "BasicSkillCardsDeck.2b3773",
+    "MushroomToken.5d5429",
+    "Resourcefulness.3391a1"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

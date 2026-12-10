@@ -4,6 +4,27 @@
     "y": 0,
     "z": 0
   },
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/14340878045150046916/B74978AEE13687C04D052C2EE877986F4AB6DF2A/",
+        "Name": "decal_from_the_ashes",
+        "Size": 0.3
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": 0.0125349369,
+        "posY": 1.1099999,
+        "posZ": 1.81014442,
+        "rotX": 90,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 2.94893551,
+        "scaleY": 0.3,
+        "scaleZ": 0.3
+      }
+    }
+  ],
   "Autoraise": true,
   "Bag": {
     "Order": 0

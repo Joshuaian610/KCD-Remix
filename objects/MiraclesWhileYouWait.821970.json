@@ -4,6 +4,27 @@
     "y": 0,
     "z": 0
   },
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16106245338781378046/775EF48DA110CBABB22BDAD6B19551F5D516ECE6/",
+        "Name": "decal_miracles_wait",
+        "Size": 0.3
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": 0.00579055073,
+        "posY": 1.1099999,
+        "posZ": 1.82501411,
+        "rotX": 90,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 2.94893551,
+        "scaleY": 0.3,
+        "scaleZ": 0.3
+      }
+    }
+  ],
   "Autoraise": true,
   "Bag": {
     "Order": 0

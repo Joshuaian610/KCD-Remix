@@ -14,46 +14,46 @@
     "CustomTile": {
       "Stackable": false,
       "Stretch": true,
-      "Thickness": 0.02,
-      "Type": 2
+      "Thickness": 0.39625442,
+      "Type": 3
     },
     "ImageScalar": 1,
-    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/14511825940031445257/624A3CC5BB7B18B76E4DEFB1F22E5F33D13F56CC/",
-    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16809006026296634372/4D21B3957FED1D01D575BA6FD513FBD2DC50E4D6/",
+    "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/16811954571504890238/1CF23EA7FAECEC846562A843DBD661D032B72337/",
+    "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/16811954571504890238/1CF23EA7FAECEC846562A843DBD661D032B72337/",
     "WidthScale": 0
   },
   "Description": "",
   "DragSelectable": true,
   "GMNotes": "",
-  "GUID": "5d5429",
+  "GUID": "b3bf39",
   "Grid": true,
   "GridProjection": false,
   "Hands": false,
   "HideWhenFaceDown": false,
   "IgnoreFoW": false,
   "LayoutGroupSortIndex": 0,
-  "Locked": false,
+  "Locked": true,
   "LuaScript": "",
   "LuaScriptState": "",
   "MeasureMovement": false,
   "Name": "Custom_Tile",
-  "Nickname": "Mushroom Token",
+  "Nickname": "Button Refresh Tokens",
   "Snap": true,
   "Sticky": true,
   "Tags": [
-    "SmallInventory"
+    "nonInteractive"
   ],
-  "Tooltip": true,
+  "Tooltip": false,
   "Transform": {
-    "posX": 40.586,
-    "posY": 1.394,
-    "posZ": -32.189,
+    "posX": 66.355,
+    "posY": 0.608,
+    "posZ": 29.505,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 0.86,
+    "scaleX": 0.8,
     "scaleY": 1,
-    "scaleZ": 0.86
+    "scaleZ": 0.8
   },
   "Value": 0,
   "XmlUI": ""

@@ -24,6 +24,18 @@ function onLoad()
     end
   end
 
+  -- if setup button exists in world, broadcast welcome instructions
+  if getObjectbyName("Button Setup Game") then
+    local broadcastStr = "Welcome to Kingdom Come Deliverance: The Board Game!"
+    broadcastToAll(broadcastStr, "White")
+    Wait.time(function()
+
+      local followupStr = "New to the mod players should check out Mod Tips & Tricks in the Notebook!"
+      broadcastToAll(followupStr, "White")
+
+    end, 1)
+  end
+
 end
 
 
@@ -236,6 +248,11 @@ function onObjectSpawn(obj)
    initButtonRefreshMap(obj)
   end
 
+  -- refresh tokens button
+  if obj.getName() == "Button Refresh Tokens" then
+   initButtonRefreshTokens(obj)
+  end
+
   -- return context menus on town marks
   if obj.getName() == "Sasau Mark" or obj.getName() == "Rattay Mark" or obj.getName() == "Talmberg Mark" then
     obj.addContextMenuItem("Remove Item", removeItem)
@@ -349,9 +366,37 @@ function tryObjectEnterContainer(container, obj)
 end
 
 
-function onPlayerTurn(_, _)
-  -- idempotently refresh Shop at start (end) of every player's turn
-  refreshShop(_, _, getObjectbyName("Shop Board"))
+function onPlayerTurn(player, _)
+
+  if getObjectbyName("Button Setup Game") == nil then
+
+    -- idempotently refresh Shop at start (end) of every player's turn
+    refreshShop(_, _, getObjectbyName("Shop Board"))
+
+
+    -- check if new player is starting player, broadcast reminder to move day token if so
+    local playerColor = player.color
+    local startingPlayerColor = getCurrentStartingPlayer()
+    if startingPlayerColor == nil then return end
+
+    if playerColor == startingPlayerColor then
+      local playerStr = getPlayerStr(playerColor)
+      local broadcastStr = string.format("It is now Starting Player's Turn: %s", playerStr)
+      broadcastToAll(broadcastStr, "White")
+      Wait.time(function()
+
+        local followupStr = "Reminder: Move the Sun Token to the next slot on the Time Board!"
+        broadcastToAll(followupStr, "Yellow")
+        getObjectbyName("Sun Token").highlightOn("Yellow")
+        Wait.time(function()
+
+          getObjectbyName("Sun Token").highlightOff()
+
+        end, 10)
+
+      end, 1)
+    end
+  end
 end
 
 

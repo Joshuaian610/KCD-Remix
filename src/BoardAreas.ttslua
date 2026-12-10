@@ -115,6 +115,25 @@ function initButtonRefreshMap(buttonObj)
 end
 
 
+function initButtonRefreshTokens(buttonObj)
+  buttonObj.clearButtons()
+
+  buttonObj.createButton({
+    click_function = "refreshTokens",
+    function_owner = self,
+    label          = "",
+    position       = { -0.015, 0.41, 0.00 },
+    rotation       = { 0.00, 180.00, 0.00 },
+    width          = 995,
+    height         = 265,
+    color          = { 1, 1, 1, 0 },
+    hover_color    = { 1, 1, 1, 0.4 },
+    scale          = { 4, 4, 4 },
+    tooltip        = "Click to Refresh the rows or columns of all placed Player Refresh Tokens."
+  })
+end
+
+
 function initButtonsCardStand(buttonObj)
   -- take buttons on advanced skills card stand
   buttonObj.clearButtons()
@@ -579,24 +598,27 @@ function refreshTiles(_, _, obj)
   local posMapTiles = posMapBoardTiles[tileType]
   local rotFaceup = { 0.00, 180.00, 0.00 }
   local tolerance = 0.50
+  local hasPribyslavitz = getObjectbyName("Pribyslavitz") ~= nil
 
-  for _, pos in ipairs(posMapTiles) do
-    local tileFound = false
+  for i, pos in ipairs(posMapTiles) do
+    if not (tileType == "Animal" and i == 4 and hasPribyslavitz) then
+      local tileFound = false
 
-    for _, boardObj in ipairs(getObjects()) do
-      local posObj = boardObj.getPosition()
+      for _, boardObj in ipairs(getObjects()) do
+        local posObj = boardObj.getPosition()
 
-      if boardObj.type == "Generic" and
-        math.abs(posObj.x - pos[1]) <= tolerance and
-        math.abs(posObj.z - pos[3]) <= tolerance then
-        tileFound = true
-        break
+        if boardObj.type == "Generic" and
+          math.abs(posObj.x - pos[1]) <= tolerance and
+          math.abs(posObj.z - pos[3]) <= tolerance then
+          tileFound = true
+          break
+        end
       end
-    end
 
-    if not tileFound then
-      local tile = obj.takeObject()
-      placeObject(tile, rotFaceup, pos, true, false)
+      if not tileFound then
+        local tile = obj.takeObject()
+        placeObject(tile, rotFaceup, pos, true, false)
+      end
     end
   end
 end
@@ -627,6 +649,17 @@ function refreshMap()
   refreshTiles(_, _, getObjectbyName("Herb Tiles"))
   refreshTiles(_, _, getObjectbyName("Animal Tiles"))
 
+end
+
+
+function refreshTokens(_, _, _)
+  -- handles the run of the refresh token context menu for every refresh token found in game world
+
+  for _, object in pairs(getObjects()) do
+    if object.getName() == "Refresh Token" then
+      refreshLine(_, _, object)
+    end
+  end
 end
 
 
@@ -968,6 +1001,15 @@ function shuffleSetup(_, _, obj)
 
   -- if seatedPlayers < 1, enable turns
   if #seatedPlayers > 1 then Turns.enable = true end
+
+  local broadcastStr = "Map, Shop, & Advanced Card Boards have been set up."
+  broadcastToAll(broadcastStr, "White")
+  Wait.time(function()
+
+    local followupStr = "Right Click Cards in Hand to Return unwanted, or, Select Character. Good luck, have fun!"
+    broadcastToAll(followupStr, "White")
+
+  end, 1)
 end
 
 

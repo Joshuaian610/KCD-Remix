@@ -27,11 +27,11 @@ end
 
 
 function initCounter(obj)
-  local minVal = 0
-  local maxVal = 999
-
   local counterGUID = self.getGUID()
   local counterType = getCounterType()
+  local minVal = (counterType == "Hunger" and 1) or 0
+  local maxVal = (counterType == "Hunger" and 15) or
+                 (counterType == "Movement" and 12) or 999
 
   local counterIDs = {
     ["Groschen"] = "groschen",
@@ -92,8 +92,10 @@ end
 
 function onLoad(savedData)
   val = tonumber(savedData) or 0
-  minVal = 0
-  maxVal = 999
+  local counterType = getCounterType()
+  minVal = (counterType == "Hunger" and 1) or 0
+  maxVal = (counterType == "Hunger" and 15) or
+           (counterType == "Movement" and 12) or 999
 
   Wait.time(function()
 

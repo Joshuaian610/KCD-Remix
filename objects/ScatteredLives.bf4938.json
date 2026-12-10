@@ -4,6 +4,27 @@
     "y": 0,
     "z": 0
   },
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/14211791703902059518/7CE19003F7E1111C6D4E09559084BB856181DFAF/",
+        "Name": "decal_scattered_lives",
+        "Size": 0.3
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": -0.00400559,
+        "posY": 1.1099999,
+        "posZ": 1.80356789,
+        "rotX": 90,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 2.94893551,
+        "scaleY": 0.300000072,
+        "scaleZ": 0.300000072
+      }
+    }
+  ],
   "Autoraise": true,
   "Bag": {
     "Order": 0

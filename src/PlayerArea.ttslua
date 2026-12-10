@@ -1036,7 +1036,7 @@ function selectCharacter(clickerColor, _, object)
   placeObject(figureObj, rotObj, posObj, true, false)
 
   -- broadcast
-  local broadcastStr = string.format("%s has selected Character: %s", clickerStr, cardName)
+  local broadcastStr = string.format("%s has selected Character: %s (Starting Player Number: %d)", clickerStr, cardName, characterStatistics[cardName]["firstPlayer"])
   broadcastToAll(broadcastStr, "White")
 
   -- add finished setup tag

@@ -254,7 +254,7 @@ function buttonClick_place()
         end, 3)
     end
 
-    broadcastToAll("Objects Placed", {1,1,1})
+    broadcastToAll("Objects Placed: " .. self.getName(), {1,1,1})
     Global.call("setStoryPDF", self.getName())
 end
 
@@ -268,7 +268,7 @@ function buttonClick_recall()
         if obj ~= nil then self.putObject(obj) end
     end
 
-    broadcastToAll("Objects Recalled", {1,1,1})
+    broadcastToAll("Objects Recalled: " .. self.getName(), {1,1,1})
 end
 
 

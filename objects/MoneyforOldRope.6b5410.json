@@ -4,6 +4,27 @@
     "y": 0,
     "z": 0
   },
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/12761743507917364594/83AC5E76413A02CB3E6D31430A543F6AD816A720/",
+        "Name": "decal_money_old_rope",
+        "Size": 0.3
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": -0.0276261959,
+        "posY": 1.1099999,
+        "posZ": 1.81896019,
+        "rotX": 90,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 2.94893551,
+        "scaleY": 0.3,
+        "scaleZ": 0.3
+      }
+    }
+  ],
   "Autoraise": true,
   "Bag": {
     "Order": 0

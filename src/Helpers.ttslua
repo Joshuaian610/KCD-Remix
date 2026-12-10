@@ -94,6 +94,24 @@ function getPlayerStr(playerColor, isColored)
 end
 
 
+function getCurrentStartingPlayer()
+  -- detects current location of starting player token, returns playerColor of current first player or nil if not found
+
+  local startingPlayerToken = getObjectbyName("Starting Player Token")
+  local posToken = startingPlayerToken.getPosition()
+  local tolerance = 0.50
+
+  for playerColor, pos in pairs(posPlayerStartingToken) do
+    if math.abs(posToken.x - pos[1]) <= tolerance
+    and math.abs(posToken.z - pos[3]) <= tolerance then
+      return playerColor
+    end
+  end
+
+  return nil
+end
+
+
 function placeObject(obj, rotObj, posObj, isSmooth, isLocked)
   -- handles the placement of an object to rot & pos per spec
 

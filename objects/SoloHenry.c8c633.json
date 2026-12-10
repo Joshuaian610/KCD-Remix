@@ -15,11 +15,11 @@
   },
   "ContainedObjects_order": [
     "BlockSquare.515c9f",
-    "BlockSquare.5f6ba9",
     "BlockSquare.5c1299",
-    "PadSoloDeck.e2630a",
+    "SoloDeckHenry.5f2bcf",
+    "BlockSquare.5f6ba9",
     "PadSoloDiscard.a68e4e",
-    "SoloDeckHenry.5f2bcf"
+    "PadSoloDeck.e2630a"
   ],
   "ContainedObjects_path": "SoloHenry.c8c633",
   "CustomMesh": {

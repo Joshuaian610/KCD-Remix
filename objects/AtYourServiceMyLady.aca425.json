@@ -4,6 +4,27 @@
     "y": 0,
     "z": 0
   },
+  "AttachedDecals": [
+    {
+      "CustomDecal": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/18315166482852648537/997317E998C51A62238301FDF1A3BE22785FD5C0/",
+        "Name": "decal_at_your_service",
+        "Size": 0.3
+      },
+      "OwnerSteamID": 76561198048814240,
+      "Transform": {
+        "posX": 0.00531753,
+        "posY": 1.1099999,
+        "posZ": 1.80514336,
+        "rotX": 90,
+        "rotY": 180,
+        "rotZ": 0,
+        "scaleX": 2.94893551,
+        "scaleY": 0.3,
+        "scaleZ": 0.3
+      }
+    }
+  ],
   "Autoraise": true,
   "Bag": {
     "Order": 0

@@ -1,0 +1,21 @@
+[
+  {
+    "CustomDecal": {
+      "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/15454617378790737829/AFC5AC9FBAC83A376B533DFFD87C0AB8A109F4DE/",
+      "Name": "decal_cuman_menace",
+      "Size": 0.3
+    },
+    "OwnerSteamID": 76561198048814240,
+    "Transform": {
+      "posX": 95.1409454,
+      "posY": 0.9711349,
+      "posZ": 8.27386951,
+      "rotX": 90,
+      "rotY": 359.500183,
+      "rotZ": 0,
+      "scaleX": 2.94893622,
+      "scaleY": 0.300000072,
+      "scaleZ": 0.300000072
+    }
+  }
+]

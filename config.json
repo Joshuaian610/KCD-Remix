@@ -8,6 +8,7 @@
     }
   ],
   "DecalPallet_path": "DecalPallet.json",
+  "Decals_path": "Decals.json",
   "GameComplexity": "Low Complexity",
   "GameMode": "Kingdom Come Deliverance",
   "GameType": "Objects",
@@ -406,8 +407,7 @@
     "BasicSkillCardsDeck.dfc22f",
     "BasicSkillCardsDeck.bfb3c2",
     "BasicSkillCardsDeck.2b3773",
-    "MushroomToken.5d5429",
-    "Resourcefulness.3391a1"
+    "ButtonRefreshTokens.b3bf39"
   ],
   "PlayArea": 0.8031858,
   "PlayerCounts": [

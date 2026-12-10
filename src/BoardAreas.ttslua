@@ -624,8 +624,8 @@ function refreshMap()
   end
 
   -- refresh herb & animal tiles
-  doRefreshTiles(getObjectbyName("Herb Tiles"))
-  doRefreshTiles(getObjectbyName("Animal Tiles"))
+  refreshTiles(_, _, getObjectbyName("Herb Tiles"))
+  refreshTiles(_, _, getObjectbyName("Animal Tiles"))
 
 end
 
@@ -982,7 +982,7 @@ end
 
 
 function takeTopGreen(_, clickerColor, altClick)
-  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+  takeAdvancedCard(clickerColor, "Top", "Green", altClick)
 end
 
 
@@ -992,7 +992,7 @@ end
 
 
 function takeTopBrown(_, clickerColor, altClick)
-  takeAdvancedCard(clickerColor, "Top", "Blue", altClick)
+  takeAdvancedCard(clickerColor, "Top", "Brown", altClick)
 end
 
 

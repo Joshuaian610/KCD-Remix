@@ -294,7 +294,7 @@ function reshuffleDeck(buttonObj, _, _, onComplete)
 
   -- rotate facedown, place discard to deck pad
   currentDiscard.setRotation(rotFacedown)
-  currentDiscard.setPositionSmooth(posDeck)
+  currentDiscard.setPosition(posDeck)
 
   local function finishReshuffle(success)
     for _, entry in ipairs(state.objects) do
@@ -310,28 +310,26 @@ function reshuffleDeck(buttonObj, _, _, onComplete)
   end
 
   -- allow the cards to combine before shuffling
-  Wait.time(function()
-    local result
-    Wait.condition(function()
-      protectReshuffleObject(state, result, state.deckInteractable)
-      if result.type == "Deck" then
-        result.shuffle()
-        result.setName(playerStrWhite .. "'s Deck")
-      end
-      Wait.time(function()
-        finishReshuffle(not result.isDestroyed())
-      end, 0.5)
-    end, function()
-      result = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
-        or getObjectbyXandZ("Card", posDeck[1], posDeck[3])
-      if result == nil or not result.resting then return false end
-      if not currentDiscard.isDestroyed() and result ~= currentDiscard then return false end
-      if currentDeck ~= nil and not currentDeck.isDestroyed() and result ~= currentDeck then return false end
-      return true
-    end, 10, function()
-      finishReshuffle(false)
-    end)
-  end, 2)
+  local result
+  Wait.condition(function()
+
+    protectReshuffleObject(state, result, state.deckInteractable)
+    if result.type == "Deck" then
+      result.shuffle()
+      result.setName(playerStrWhite .. "'s Deck")
+    end
+    finishReshuffle(true)
+  end, function()
+    result = getObjectbyXandZ("Deck", posDeck[1], posDeck[3])
+      or getObjectbyXandZ("Card", posDeck[1], posDeck[3])
+    if result == nil or not result.resting then return false end
+    if not currentDiscard.isDestroyed() and result ~= currentDiscard then return false end
+    if currentDeck ~= nil and not currentDeck.isDestroyed() and result ~= currentDeck then return false end
+    return true
+  end, 2, function()
+    finishReshuffle(false)
+  end)
+
 end
 
 
@@ -1106,12 +1104,15 @@ function assignFlowerTooltip(flowerObj)
     ["Moonshine"]          = {"Flower Token (Orange)", "Marigold"},
     ["Marigold Decoction"] = {"Flower Token (Orange)", "Marigold"},
     ["Lazarus Potion"]     = {"Flower Token (Orange)", "Marigold"},
+    ["Merhojed Remedy"]    = {"Flower Token (Orange)", "Marigold"},
     ["Padfoot"]            = {"Flower Token (White)", "Chamomile"},
     ["Bard Potion"]        = {"Flower Token (White)", "Chamomile"},
     ["Amor"]               = {"Flower Token (White)", "Chamomile"},
   }
   local flowerName = potionNames[potionName][1]
   local flowerDesc = potionNames[potionName][2]
+
+  if flowerName == nil or flowerDesc == nil then return end
 
   flowerObj.setName(flowerName)
   flowerObj.setDescription(flowerDesc)

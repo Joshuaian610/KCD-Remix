@@ -1081,6 +1081,10 @@ function assignPotionTooltip(potionObj)
   local potionName = potionCard.name
   local potionDesc = potionCard.description
 
+  if potionName == "Merhojed Remedy" then
+    potionDesc = "Can be brewed only at the monastery.\n\nUse to heal a Merhojed villager.\n\n-OR-\n\nUse outside of tests: Heal 2 Wounds."
+  end
+
   potionObj.setName(potionName)
   potionObj.setDescription(potionDesc)
 end

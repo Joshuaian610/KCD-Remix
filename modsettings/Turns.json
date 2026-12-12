@@ -4,7 +4,7 @@
   "PassTurns": true,
   "Reverse": true,
   "SkipEmpty": false,
-  "TurnColor": "Orange",
+  "TurnColor": "",
   "TurnOrder": [],
   "Type": 0
 }

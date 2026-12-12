@@ -45,15 +45,15 @@
   ],
   "Tooltip": false,
   "Transform": {
-    "posX": 49.629,
+    "posX": 48.63,
     "posY": 0.608,
-    "posZ": 16.134,
+    "posZ": 19.4,
     "rotX": 0,
     "rotY": 180,
     "rotZ": 0,
-    "scaleX": 0.8,
+    "scaleX": 0.5,
     "scaleY": 1,
-    "scaleZ": 0.8
+    "scaleZ": 0.5
   },
   "Value": 0,
   "XmlUI": ""

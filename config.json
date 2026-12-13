@@ -1,4 +1,5 @@
 {
+  "CameraStates": [],
   "ComponentTags_path": "ComponentTags.json",
   "CustomUIAssets": [
     {
@@ -8,6 +9,7 @@
     }
   ],
   "DecalPallet_path": "DecalPallet.json",
+  "Decals": [],
   "GameComplexity": "Low Complexity",
   "GameMode": "Kingdom Come Deliverance",
   "GameType": "Objects",
